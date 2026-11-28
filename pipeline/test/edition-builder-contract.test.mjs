@@ -90,6 +90,12 @@ assert.equal(lintReportText({ text: 'One. Two. Three.', inputs: [], maxSentences
 assert.equal((builder.match(/system: `\$\{DRAFT_GATE_CONTRACT\}/g) || []).length, 2,
   'initial generation and bounded repair must share the actual gate contract');
 
+assert.match(builder, /never subtract two estimates to create an unreported gap/,
+  'do not derive unsupported trade gaps from separately stated estimates');
+const fieldRepairSource = fs.readFileSync(new URL('../lib/edition-field-repair.mjs', import.meta.url), 'utf8');
+assert.match(fieldRepairSource, /watch for official authorization of the named export protocol, without inventing a deadline or export target/);
+assert.match(fieldRepairSource, /whether the rule is renewed or amended before its cited expiry/);
+
 // Replaying a failed slot is a read-only failure, never a misleading green no-op.
 const { spawnSync } = await import('node:child_process');
 const os = await import('node:os');
