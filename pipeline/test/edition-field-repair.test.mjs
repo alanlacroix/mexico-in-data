@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { createFieldRepairPlan, mergeFieldRepairs, STORY_FIELDS } from '../lib/edition-field-repair.mjs';
+import { createFieldRepairPlan, mergeFieldRepairs, repairStrategies, STORY_FIELDS } from '../lib/edition-field-repair.mjs';
 import { deterministicDraftCheck } from '../build-edition.mjs';
 
 // Exact rejected copy from the October 3 attempt. Keep the fixture here because
@@ -147,3 +147,14 @@ assert.ok(deterministicDraftCheck({evidence:rulePlan.inputs[0].evidence},unsuppo
 // November 26: proposed financing and conditional merchant costs are checkable without invented dates.
 assert.match(rulePlan.schema.properties.repairs.properties.s0.properties.watch.description, /proposed financing or policy decision.*signed agreement or final decision.*No firm date is needed/);
 assert.match(rulePlan.schema.properties.repairs.properties.s0.properties.watch.description, /platform changes merchant commissions.*nonempty bilingual watch and at least one exact cited evidence ID/);
+
+// November 29: all three model repairs repeated at least one rejected field.
+// The per-field instructions now explicitly disambiguate direction, negation,
+// semicolons, length, and an available independent context record.
+assert.match(repairStrategies('headline',['semicolon','Spanish semicolon']).join(' '),/single-clause headline.*without a semicolon/);
+assert.match(repairStrategies('dek',['49 words (cap 45)']).join(' '),/one sourced fact.*well below/);
+assert.match(repairStrategies('background',['proposal or draft described as a completed action','increase/decrease direction reversed in Spanish','needs an independent source when one is available']).join(' '),/same explicit subject.*single stage.*backgroundContextIds/);
+assert.match(repairStrategies('background',['negation was introduced in Spanish']).join(' '),/explicit not\/no/);
+assert.deepEqual(repairStrategies('watch',['unsupported number: 2027']),[]);
+assert.ok(plan.inputs[0].repairFields.dek.rewriteStrategies.length > 0);
+assert.ok(datedBackground.inputs[0].repairFields.background.rewriteStrategies.some(s => s.includes('backgroundContextIds')));

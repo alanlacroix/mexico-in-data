@@ -21,6 +21,20 @@ export const FIELD_REPAIR_CONTRACTS = Object.freeze({
 const FIELD_TOKEN_ALLOWANCE = Object.freeze({ headline: 140, dek: 260, background: 300, view: 300, watch: 300 });
 const object = value => Boolean(value && typeof value === 'object' && !Array.isArray(value));
 const owns = (value, key) => Object.prototype.hasOwnProperty.call(value, key);
+// The repair call sometimes copied the rejected English and Spanish verbatim.
+// Make the diagnosed failure actionable without changing the evidence gate or
+// its reference requirements. Use concise, source-grounded replacement clauses.
+export function repairStrategies(field, reasons = []) {
+  const flags = reasons.join(' ');
+  const guidance = [];
+  if (/semicolon/i.test(flags)) guidance.push('Write a new single-clause headline describing the main verified development, without a semicolon or secondary announcement.');
+  if (/words \(cap|sentence|too long|bytes/i.test(flags)) guidance.push('Rebuild from one sourced fact or comparison in a short sentence, omitting secondary details. Aim well below the field limit rather than shortening the rejected text by one word.');
+  if (/direction reversed|negation was/i.test(flags)) guidance.push('Rewrite the English and Spanish together with the same explicit subject, verb, direction and degree of certainty. Prefer rise/increase and subir/aumentar, fall/decrease and caer/disminuir, and explicit not/no for a negative claim. Avoid ambiguous bajo for low or under; use de conformidad con only when source-supported.');
+  if (/proposal or draft described as a completed action/i.test(flags)) guidance.push('State only the verified stage of the named action. If the field mixes a final action and an earlier proposal, replace it with one supported claim at a single stage rather than reusing the mixed clause.');
+  if (field === 'background' && /independent source/i.test(flags)) guidance.push('Choose one concrete context fact from a backgroundContextIds record. Cite that exact record and do not preserve the rejected lead-only claim.');
+  return guidance;
+}
+
 const fieldCopy = (draft, field) => ({
   en: typeof draft?.[field] === 'string' ? draft[field] : '',
   es: typeof draft?.es?.[field] === 'string' ? draft.es[field] : '',
@@ -82,6 +96,7 @@ export function createFieldRepairPlan(entries) {
         current: fieldCopy(draft, field),
         ...(field === 'background' && backgroundContextIds.length ? { backgroundContextIds } : {}),
         reasons: Array.isArray(rejected[field]?.reasons) ? rejected[field].reasons : entry.rejection?.reasons || ['Missing or rejected story unit'],
+        rewriteStrategies: repairStrategies(field, Array.isArray(rejected[field]?.reasons) ? rejected[field].reasons : entry.rejection?.reasons || []),
       }])),
       preservedFields: Object.fromEntries(STORY_FIELDS.filter(field => !fields.includes(field))
         .map(field => [field, fieldCopy(draft, field)])),
