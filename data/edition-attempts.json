@@ -9517,14 +9517,90 @@
       "editorialDate": "2026-11-29",
       "slot": "morning",
       "candidateSignature": "f313905100678931302dfcefc4071a730a269126a001e4d94a02f8539379a1ea",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-11-29T12:11:09.977Z",
-      "completedAt": "",
+      "completedAt": "2026-11-29T12:13:00.075Z",
       "calls": 2,
       "costUSD": 0.052742,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-812f9294ef1f: background: proposal or draft described as a completed action; background: increase/decrease direction reversed in Spanish; watch: increase/decrease direction reversed in Spanish; background: needs an independent source when one is available | n-7cf908c763cd: headline: semicolon; headline: Spanish semicolon | n-3",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-812f9294ef1f",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "Through November 2025, Mexican exporters claiming USMCA tariff benefits jumped from 44.8% to 88.7% of shipments as companies sought protection from broader US tariff increases. August 2025 US policy changes eliminated duty-free entry for non-FTA low-value parcels while preserving advantages for qualifying North American goods.",
+              "es": "Hasta noviembre de 2025, exportadores mexicanos reclamando beneficios arancelarios del T-MEC saltaron de 44.8% a 88.7% de envíos mientras las empresas buscaban protección de incrementos arancelarios estadounidenses más amplios. Los cambios de política estadounidense en agosto de 2025 eliminaron entrada libre de aranceles para paquetes de bajo valor no-TLC mientras preservaban ventajas para bienes norteamericanos que califican.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action",
+                "increase/decrease direction reversed in Spanish",
+                "needs an independent source when one is available"
+              ]
+            },
+            "watch": {
+              "en": "Watch whether Mexican exporters maintain or increase USMCA preferential-access usage before the annual joint review in 2027. Under Article 34.7, the agreement remains in force with yearly reviews through 2036 unless extended or a country withdraws.",
+              "es": "Observe si exportadores mexicanos mantienen o incrementan uso de acceso preferencial del T-MEC antes de la revisión conjunta anual en 2027. Bajo el Artículo 34.7, el acuerdo permanece en vigor con revisiones anuales hasta 2036 a menos que se extienda o un país se retire.",
+              "refs": [
+                "standing:std-usmca-review",
+                "calendar:estimate-a7917a2e5c7905e7"
+              ],
+              "reasons": [
+                "increase/decrease direction reversed in Spanish"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-7cf908c763cd",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "US trade office delays Mexico tariff ruling; Mexico seeks relief on select exports",
+              "es": "Oficina comercial de EE.UU. retrasa decisión arancelaria sobre México; México busca alivio en exportaciones seleccionadas",
+              "refs": [
+                "history:n-eb757c0da7e0"
+              ],
+              "reasons": [
+                "semicolon",
+                "Spanish semicolon"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-33a24f24700b",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "Foreign Minister Roberto Velasco filed a formal complaint with US Ambassador Ronald Johnson after the Drug Enforcement Administration established WhatsApp and Signal hotlines in Sinaloa and Jalisco for anonymous tips on corruption and organized crime. President Sheinbaum said Mexico has its own fiscal and security mechanisms for such intelligence.",
+              "es": "El secretario de Relaciones Exteriores Roberto Velasco presentó queja formal ante el embajador Ronald Johnson después que la Administración para el Control de Drogas estableció líneas de WhatsApp y Signal en Sinaloa y Jalisco para denuncias anónimas sobre corrupción y crimen organizado. La presidenta Sheinbaum dijo que México tiene sus propios mecanismos fiscales y de seguridad para esa inteligencia.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "49 words (cap 45)"
+              ]
+            },
+            "background": {
+              "en": "The channels bypassed Mexican authorities and invited direct communication between Mexican citizens and the US government. Mexico's government characterized the initiative as intervention in Mexican sovereignty and noted that prior disputes had involved unauthorized CIA operations in Chihuahua and an unauthorized police academy in Querétaro.",
+              "es": "Los canales evitaban autoridades mexicanas e invitaban comunicación directa entre ciudadanos mexicanos y el gobierno estadounidense. El gobierno de México caracterizó la iniciativa como intervención en soberanía mexicana y señaló que disputas previas habían implicado operativos de la CIA no autorizados en Chihuahua y una academia de policía no autorizada en Querétaro.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-11-29T12:11:09.977Z",
         "aliveSources": 60,
