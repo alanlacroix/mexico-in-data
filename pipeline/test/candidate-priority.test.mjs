@@ -202,4 +202,14 @@ for (const title of ['México aumenta importaciones de gas.', 'Exportaciones mex
   assert.equal(fallbackImportanceComponents({title,tier:2}).usMexicoStakes, 2, title);
 }
 
+assert.equal(attentionSignal({
+  title: 'Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa que presentó el C. Andrés Saúl Olivan Castro y firmantes de la agrupación denominada Iglesia Cristiana El Decreto',
+  url: 'https://diariooficial.gob.mx/nota_detalle.php?codigo=5805838&fecha=30/11/2026',
+  tier: 'specialist',
+}), -1, 'an individual administrative registration application is not a national story');
+assert.equal(total(fallbackImportanceComponents({
+  title: 'Aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociación religiosa', tier: 'specialist',
+})), 0);
+assert.ok(attentionSignal({ title: 'Congreso aprueba reforma a la Ley de Asociaciones Religiosas', tier: 1 }) >= 0,
+  'consequential changes to religious-association policy remain eligible');
 console.log('candidate-priority tests: ok');
