@@ -36,7 +36,11 @@ function commentaryOnlyCandidate(candidate) {
 function attentionSignal(candidate) {
   const text = candidateText(candidate);
   if (!text) return 0;
-  if (ROUTINE_RX.test(text)) return -1;
+  // Individual DOF religious-registration application notices are administrative
+  // filings, not nationally consequential decisions. Retain the ledger and other
+  // religious-policy news; the public Brief must not spend a story unit here.
+  const routineRegistrationNotice = /^aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociacion religiosa\b/i;
+  if (ROUTINE_RX.test(text) || routineRegistrationNotice.test(text)) return -1;
   return Number(STATE_CHANGE_RX.test(text)) + Number(CONSEQUENCE_RX.test(text) || TRADE_RX.test(text) || hasUsReference(text));
 }
 
