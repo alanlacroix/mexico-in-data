@@ -9646,7 +9646,7 @@
       "startedAt": "2026-11-30T12:08:13.030Z",
       "completedAt": "",
       "calls": 2,
-      "costUSD": 0.136438,
+      "costUSD": 0.06913,
       "artifactHash": "",
       "reason": "",
       "diagnostics": [],
@@ -9691,8 +9691,16 @@
             "period": "2026-11",
             "model": "claude-sonnet-5",
             "reservedUSD": 0.113244,
-            "accountedUSD": 0.113244,
-            "state": "reserved"
+            "accountedUSD": 0.045936,
+            "state": "settled",
+            "usage": {
+              "input_tokens": 11832,
+              "output_tokens": 696,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            },
+            "responseModel": "claude-sonnet-5",
+            "stopReason": "end_turn"
           }
         ]
       }
