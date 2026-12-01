@@ -158,3 +158,10 @@ assert.match(repairStrategies('background',['negation was introduced in Spanish'
 assert.deepEqual(repairStrategies('watch',['unsupported number: 2027']),[]);
 assert.ok(plan.inputs[0].repairFields.dek.rewriteStrategies.length > 0);
 assert.ok(datedBackground.inputs[0].repairFields.background.rewriteStrategies.some(s => s.includes('backgroundContextIds')));
+
+// The December 1 failed repair left three watches without refs, and mixed a
+// committee's intermediate vote with approval of the underlying initiative.
+// Prefer explicit procedural or recurring-measure tests only when evidenced.
+assert.match(repairStrategies('watch',['invalid evidence references','invalid repair evidence references']).join(' '),/receiving committee advances the measure.*ongoing index.*exact article evidence ID.*leave the field empty for rejection/);
+assert.match(repairStrategies('view',['completed action was introduced in Spanish']).join(' '),/approve a fiscal opinion.*without approving the bill itself/);
+assert.match(repairStrategies('dek',['repeats the headline without adding context']).join(' '),/different source-backed fact or comparison/);
