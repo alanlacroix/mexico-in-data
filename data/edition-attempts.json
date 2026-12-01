@@ -9682,14 +9682,83 @@
       "editorialDate": "2026-12-01",
       "slot": "morning",
       "candidateSignature": "7bee06e711cb0c7ea41cfde9b5b42a7340551be40ca053862805058a8bb76193",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-01T12:07:10.160Z",
-      "completedAt": "",
+      "completedAt": "2026-12-01T12:08:05.653Z",
       "calls": 2,
       "costUSD": 0.027258,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-f3778b0c2902: view: completed action was introduced in Spanish; watch: invalid evidence references; watch: invalid repair evidence references | n-c51a9d86ffc4: watch: invalid evidence references; watch: invalid repair evidence references | n-b66ea9124f6c: watch: invalid evidence references; dek: repeats the headline without ad",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-f3778b0c2902",
+          "reasons": [],
+          "fields": {
+            "view": {
+              "en": "If approved by Congress, the law would let IMSS consolidate health delivery through state transfers without seeking fresh federal appropriations. The vote 35 to 9 with zero abstentions suggests legislative support, though the measure still moves to the Health Commission before final passage.",
+              "es": "Si es aprobada por el Congreso, la ley permitiría al IMSS consolidar la prestación de servicios de salud mediante transferencias estatales sin solicitar nuevas asignaciones presupuestarias federales. La votación 35 a favor y 9 en contra con cero abstenciones sugiere apoyo legislativo, aunque la medida aún debe pasar a la Comisión de Salud antes de aprobación final.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "completed action was introduced in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-c51a9d86ffc4",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-b66ea9124f6c",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "Mexico ranked fourth among 37 OCDE nations for lowest energy inflation at 1.6 percent annually as of September 2026. President Claudia Sheinbaum attributed the result to fuel subsidies and voluntary price agreements with businesses.",
+              "es": "México se ubicó en cuarto lugar entre 37 países miembro de la OCDE con la inflación energética más baja de 1.6 por ciento anual a septiembre de 2026. La presidenta Claudia Sheinbaum atribuyó el resultado a subsidios a combustibles y acuerdos voluntarios de precios con empresarios.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "repeats the headline without adding context"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-01T12:07:10.160Z",
         "aliveSources": 65,
