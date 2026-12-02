@@ -9784,47 +9784,16 @@
       "editorialDate": "2026-12-02",
       "slot": "morning",
       "candidateSignature": "f22e35860f3389560de996d724f9fad4a893f4688659dd8c44e3a3ff41d84196",
-      "state": "failed",
-      "startedAt": "2026-12-02T10:57:58.431Z",
-      "completedAt": "2026-12-02T10:59:09.803Z",
-      "calls": 2,
-      "costUSD": 0.037548,
+      "state": "started",
+      "startedAt": "2026-12-02T11:14:42.816Z",
+      "completedAt": "",
+      "calls": 3,
+      "costUSD": 0.083382,
       "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-35a1eb89b58d",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Mexican state oil company Pemex's liquid hydrocarbon production fell 0.2 percent year-over-year in October to 1.638 million barrels daily, while exports plummeted 44.4 percent to their lowest October level in at least 40 years.",
-              "es": "La producción de hidrocarburos líquidos de la empresa estatal mexicana Pemex se redujo 0.2 por ciento interanualmente en octubre a 1.638 millones de barriles diarios, mientras sus exportaciones se desplomaron 44.4 por ciento a su nivel más bajo para un octubre en cuando menos 40 años.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported number: 1638",
-                "Spanish unsupported number: 1638"
-              ]
-            },
-            "watch": {
-              "en": "",
-              "es": "",
-              "refs": [
-                "history:n-f5576af1a909",
-                "article"
-              ],
-              "reasons": [
-                "invalid evidence references",
-                "invalid repair evidence references"
-              ]
-            }
-          }
-        }
-      ],
+      "reason": "",
+      "diagnostics": [],
       "collection": {
-        "collectedAt": "2026-12-02T10:57:58.431Z",
+        "collectedAt": "2026-12-02T11:14:42.816Z",
         "aliveSources": 68,
         "totalSources": 72,
         "wireCount": 60,
@@ -9837,10 +9806,50 @@
           "insightcrime-mx"
         ]
       },
-      "recoveries": [],
+      "recoveries": [
+        {
+          "startedAt": "2026-12-02T10:57:58.431Z",
+          "completedAt": "2026-12-02T10:59:09.803Z",
+          "calls": 2,
+          "costUSD": 0.037548,
+          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+          "diagnostics": [
+            {
+              "stage": "deterministic",
+              "storyId": "n-35a1eb89b58d",
+              "reasons": [],
+              "fields": {
+                "dek": {
+                  "en": "Mexican state oil company Pemex's liquid hydrocarbon production fell 0.2 percent year-over-year in October to 1.638 million barrels daily, while exports plummeted 44.4 percent to their lowest October level in at least 40 years.",
+                  "es": "La producción de hidrocarburos líquidos de la empresa estatal mexicana Pemex se redujo 0.2 por ciento interanualmente en octubre a 1.638 millones de barriles diarios, mientras sus exportaciones se desplomaron 44.4 por ciento a su nivel más bajo para un octubre en cuando menos 40 años.",
+                  "refs": [
+                    "article"
+                  ],
+                  "reasons": [
+                    "unsupported number: 1638",
+                    "Spanish unsupported number: 1638"
+                  ]
+                },
+                "watch": {
+                  "en": "",
+                  "es": "",
+                  "refs": [
+                    "history:n-f5576af1a909",
+                    "article"
+                  ],
+                  "reasons": [
+                    "invalid evidence references",
+                    "invalid repair evidence references"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "modelAccounting": {
         "version": 1,
-        "runId": "46866436699",
+        "runId": "46869227810",
         "runAttempt": "1",
         "receipts": [
           {
@@ -9874,6 +9883,14 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          },
+          {
+            "id": "fab5c636-87db-4c4c-9e02-d184caf461bd",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.045834,
+            "accountedUSD": 0.045834,
+            "state": "reserved"
           }
         ]
       }
