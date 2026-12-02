@@ -9784,14 +9784,87 @@
       "editorialDate": "2026-12-02",
       "slot": "morning",
       "candidateSignature": "f22e35860f3389560de996d724f9fad4a893f4688659dd8c44e3a3ff41d84196",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-02T11:14:42.816Z",
-      "completedAt": "",
+      "completedAt": "2026-12-02T11:15:53.808Z",
       "calls": 4,
       "costUSD": 0.067015,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-35a1eb89b58d",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "Mexican state oil company Pemex's liquid hydrocarbon production dropped to 1.638 million barrels daily in October, down from 1.641 million barrels daily a year earlier. The company aims for 1.8 million barrels daily through 2030 under its 2025-2035 strategic plan.",
+              "es": "La producción de hidrocarburos líquidos de Pemex descendió a un millón 638,000 barriles diarios en octubre, en comparación con un millón 641,000 barriles diarios un año antes. La empresa se propuso alcanzar un millón 800,000 barriles diarios hasta 2030 conforme a su plan estratégico 2025-2035.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported numbers: 1638, 1641",
+                "numbers changed in Spanish",
+                "Spanish unsupported numbers: 641000, 800000"
+              ]
+            },
+            "view": {
+              "en": "Pemex's largest producing asset, Ku-Maloob-Zaap, fell 1.5% to 525,207 barrels daily over the same ten-month span, having shed more than 39% of output over a decade.",
+              "es": "El activo de mayor producción de Pemex, Ku-Maloob-Zaap, retrocedió 1.5% a 525,207 barriles diarios en el mismo período de diez meses, habiendo perdido más de 39% de producción en una década.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "increase/decrease direction reversed in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-456c257278ef",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "The Cutzamala system serving the Mexico City metro area reached 763.021 million cubic meters on November 30, 2026, Conagua's highest storage level in eight years. The national water agency estimates the reservoir will sustain water supply to the valley through February 2028 without considering 2027 rainfall.",
+              "es": "El sistema Cutzamala que abastece la zona metropolitana de la Ciudad de México alcanzó 763.021 millones de metros cúbicos el 30 de noviembre de 2026, el nivel de almacenamiento más alto de Conagua en ocho años. La comisión nacional de agua estima que el embalse sostendrá el suministro de agua al valle hasta febrero de 2028 sin considerar lluvia de 2027.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "46 words (cap 45)"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-02T11:14:42.816Z",
         "aliveSources": 68,
