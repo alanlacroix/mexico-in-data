@@ -155,7 +155,7 @@ assert.match(repairStrategies('headline',['semicolon','Spanish semicolon']).join
 assert.match(repairStrategies('dek',['49 words (cap 45)']).join(' '),/one sourced fact.*well below/);
 assert.match(repairStrategies('background',['proposal or draft described as a completed action','increase/decrease direction reversed in Spanish','needs an independent source when one is available']).join(' '),/same explicit subject.*single stage.*backgroundContextIds/);
 assert.match(repairStrategies('background',['negation was introduced in Spanish']).join(' '),/explicit not\/no/);
-assert.deepEqual(repairStrategies('watch',['unsupported number: 2027']),[]);
+assert.match(repairStrategies('watch',['unsupported number: 2027']).join(' '),/omit the unsupported number/);
 assert.ok(plan.inputs[0].repairFields.dek.rewriteStrategies.length > 0);
 assert.ok(datedBackground.inputs[0].repairFields.background.rewriteStrategies.some(s => s.includes('backgroundContextIds')));
 
@@ -165,3 +165,7 @@ assert.ok(datedBackground.inputs[0].repairFields.background.rewriteStrategies.so
 assert.match(repairStrategies('watch',['invalid evidence references','invalid repair evidence references']).join(' '),/receiving committee advances the measure.*ongoing index.*exact article evidence ID.*leave the field empty for rejection/);
 assert.match(repairStrategies('view',['completed action was introduced in Spanish']).join(' '),/approve a fiscal opinion.*without approving the bill itself/);
 assert.match(repairStrategies('dek',['repeats the headline without adding context']).join(' '),/different source-backed fact or comparison/);
+
+// December 2: repair converted a mixed written-and-digit output measure and reconstructed an unstated prior-year value. Preserve literal evidence gates.
+assert.match(repairStrategies('dek',['unsupported numbers: 1638, 1641','numbers changed in Spanish']).join(' '),/unstated comparison-period quantity.*mixed written-and-digit amount.*year-over-year.*observation period and unit.*not itself evidence/);
+assert.match(repairStrategies('watch',['invalid repair evidence references']).join(' '),/monthly oil production or reservoir storage.*next published reading.*without inferring a date/);
