@@ -169,3 +169,8 @@ assert.match(repairStrategies('dek',['repeats the headline without adding contex
 // December 2: repair converted a mixed written-and-digit output measure and reconstructed an unstated prior-year value. Preserve literal evidence gates.
 assert.match(repairStrategies('dek',['unsupported numbers: 1638, 1641','numbers changed in Spanish']).join(' '),/unstated comparison-period quantity.*mixed written-and-digit amount.*year-over-year.*observation period and unit.*not itself evidence/);
 assert.match(repairStrategies('watch',['invalid repair evidence references']).join(' '),/monthly oil production or reservoir storage.*next published reading.*without inferring a date/);
+
+// December 3: repair introduced unsupported exact calendar days and failed to
+// preserve lexical negation from unreported/unexamined in an explicit pair.
+assert.match(repairStrategies('watch',['calendar date precision or certainty is unsupported']).join(' '),/Remove the rejected day or date range.*only approximate.*named summit without a date.*do not claim signing is scheduled/);
+assert.match(repairStrategies('background',['negation was introduced in Spanish']).join(' '),/unreported or unexamined.*was not reported or investigated.*Do not remove a real negative/);
