@@ -9939,14 +9939,77 @@
       "editorialDate": "2026-12-03",
       "slot": "morning",
       "candidateSignature": "59d668ec67cfa59e9daac91a07db9a95e917e590fe71450aea62524bb6eebdc4",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-03T12:15:12.268Z",
-      "completedAt": "",
+      "completedAt": "2026-12-03T12:16:13.746Z",
       "calls": 2,
       "costUSD": 0.078138,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-492f479812f1: watch: calendar date precision or certainty is unsupported | n-510b8e881575: background: negation was introduced in Spanish; view: negation was introduced in Spanish | n-341d58c06e56: watch: invalid evidence references; watch: invalid repair evidence references",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-492f479812f1",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "Watch whether Trump and Sheinbaum sign an interim deal at the G20 summit December 14-15, and whether it addresses tariffs on steel, aluminum, or autos before the next annual USMCA review in 2027.",
+              "es": "Vigilar si Trump y Sheinbaum firman un acuerdo interino en la cumbre del G20 el 14 y 15 de diciembre, y si aborda aranceles sobre acero, aluminio o automotrices antes de la próxima revisión anual del T-MEC en 2027.",
+              "refs": [
+                "article",
+                "calendar:estimate-a7917a2e5c7905e7"
+              ],
+              "reasons": [
+                "calendar date precision or certainty is unsupported"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-510b8e881575",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "INEGI data show 93.2% of crimes in 2024 went unreported or unexamined. The government reports preliminary daily homicides down 46% from September 2024, but final death certificates arrive later. Extortion and cargo theft hurt small firms most.",
+              "es": "Datos de INEGI muestran que el 93.2% de los delitos en 2024 no se reportaron ni investigaron. El gobierno reporta homicidios diarios preliminares bajaron 46% desde septiembre de 2024, pero certificados de defunción finales llegan después. La extorsión y robo de carga afectan más a pequeñas empresas.",
+              "refs": [
+                "standing:std-security-measures"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "view": {
+              "en": "Large seizures near ports like Lázaro Cárdenas show cartels use Pacific shipping routes. Official seizure totals rose as Sheinbaum increased interdiction, but most drug-related crimes nationally go unreported, limiting what seizure figures alone show about trafficking's total scale.",
+              "es": "Grandes decomisos cerca de puertos como Lázaro Cárdenas muestran que los cárteles usan rutas marítimas en el Pacífico. Los totales de decomisos aumentaron conforme Sheinbaum incrementó la interdicción, pero la mayoría de delitos relacionados con drogas no se reportan, lo que limita lo que revelan los decomisos sobre la escala total del narcotráfico.",
+              "refs": [
+                "article",
+                "standing:std-security-measures"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-341d58c06e56",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-03T12:15:12.268Z",
         "aliveSources": 66,
