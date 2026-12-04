@@ -165,6 +165,7 @@ assert.ok(datedBackground.inputs[0].repairFields.background.rewriteStrategies.so
 assert.match(repairStrategies('watch',['invalid evidence references','invalid repair evidence references']).join(' '),/receiving committee advances the measure.*ongoing index.*exact article evidence ID.*leave the field empty for rejection/);
 assert.match(repairStrategies('view',['completed action was introduced in Spanish']).join(' '),/approve a fiscal opinion.*without approving the bill itself/);
 assert.match(repairStrategies('dek',['repeats the headline without adding context']).join(' '),/different source-backed fact or comparison/);
+assert.match(repairStrategies('dek',['repeats the headline without adding context']).join(' '),/make the new fact the subject of the dek.*which leases qualify or when the rule applies.*Omit the headline’s repeated cap/);
 
 // December 2: repair converted a mixed written-and-digit output measure and reconstructed an unstated prior-year value. Preserve literal evidence gates.
 assert.match(repairStrategies('dek',['unsupported numbers: 1638, 1641','numbers changed in Spanish']).join(' '),/unstated comparison-period quantity.*mixed written-and-digit amount.*year-over-year.*observation period and unit.*not itself evidence/);
