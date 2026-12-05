@@ -2,289 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-20",
-      "slot": "morning",
-      "candidateSignature": "1fd7edac9393cfdc9131805f4a1ccf0852cb03595146031d82c7095b8c5ec801",
-      "state": "failed",
-      "startedAt": "2026-10-20T13:00:37.871Z",
-      "completedAt": "2026-10-20T13:02:00.137Z",
-      "calls": 2,
-      "costUSD": 0.046411,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-b79fe10900fb",
-          "reasons": [],
-          "fields": {
-            "background": {
-              "en": "Healthcare shortages, understaffed hospitals and labor disputes are a growing political liability for Sheinbaum. IMSS workers rejected a 6.8% compensation increase and are demanding a 10% raise, with protests planned October 21.",
-              "es": "Escasez sanitaria, hospitales sin personal suficiente e inestabilidad laboral son una responsabilidad política creciente para Sheinbaum. Trabajadores del IMSS rechazaron un aumento de 6.8% y exigen un alza de 10%, con protestas previstas para el 21 de octubre.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "proposal or draft described as a completed action",
-                "negation was introduced in Spanish"
-              ]
-            },
-            "view": {
-              "en": "New 84 billion peso pharmaceutical contracts have done little to quiet criticism, showing spending alone has not fixed shortages. The dispute raises questions about the future of senior health officials, the article says.",
-              "es": "Nuevos contratos farmacéuticos por 84 mil millones de pesos han hecho poco por calmar las críticas, mostrando que el gasto solo no ha resuelto la escasez. La disputa pone en duda el futuro de funcionarios de salud, según el artículo.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "vague newsroom phrase: \"raises questions\"",
-                "proposal or draft described as a completed action"
-              ]
-            },
-            "watch": {
-              "en": "Watch whether the planned October 21 IMSS protests escalate or ease, a test of whether pressure over pay and shortages keeps growing as a liability for Sheinbaum.",
-              "es": "Vigile si las protestas del IMSS previstas para el 21 de octubre se intensifican o se calman, prueba de si la presión por salarios y escasez sigue creciendo como riesgo para Sheinbaum.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "proposal or draft described as a completed action"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-20T13:00:37.871Z",
-        "aliveSources": 69,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "39426756206",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "27e9a543-9c59-46dc-8283-eee583001486",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.048036,
-            "accountedUSD": 0.020626,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7611,
-              "output_tokens": 2603,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "e0456367-b5e2-44c5-92ea-7588e71cfa81",
-            "period": "2026-10",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.061228,
-            "accountedUSD": 0.025785,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 4775,
-              "output_tokens": 764,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-20",
-      "slot": "noon",
-      "candidateSignature": "5a19488198ddd912192cb80e15ed7c5f7312acdae91b25dd924af97ff7dd68f6",
-      "state": "published",
-      "startedAt": "2026-10-20T17:16:19.741Z",
-      "completedAt": "2026-10-20T17:17:40.293Z",
-      "calls": 5,
-      "costUSD": 0.066174,
-      "artifactHash": "5dc7396f52c3cdc7a6853cbafa78145771aa18a8267b8fe425660e8a15110c61",
-      "reason": "",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-20T17:16:19.741Z",
-        "aliveSources": 68,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "insightcrime-mx",
-          "energiaadebate",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-20T16:00:43.223Z",
-          "completedAt": "2026-10-20T16:01:55.823Z",
-          "calls": 2,
-          "costUSD": 0.031228,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-fff1c2a39b21",
-              "reasons": [],
-              "fields": {
-                "background": {
-                  "en": "El Niño brought drought to Honduras, affecting at least 234 of the country's 298 municipalities. The government adopted cloud-seeding after the private sugar company Azucarera La Grecia proposed the idea as an emergency response.",
-                  "es": "El Niño provocó sequía en Honduras, afectando al menos 234 de los 298 municipios del país. El gobierno adoptó la siembra de nubes después de que la empresa privada azucarera Azucarera La Grecia propusiera la idea como respuesta de emergencia.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "proposal or draft described as a completed action",
-                    "proposal or uncertainty became final in Spanish"
-                  ]
-                },
-                "view": {
-                  "en": "Cloud-seeding does not create rain but uses silver-iodide to encourage precipitation from clouds already present. The technique targets agriculture, livestock, hydropower, and drinking water in the dry corridor, where about 708,000 people in 103 municipalities may need humanitarian aid.",
-                  "es": "La siembra de nubes no crea lluvia sino que usa yoduro de plata para fomentar la precipitación de nubes ya presentes. La técnica se orienta a la agricultura, el ganado, la hidroelectricidad y el agua potable en el corredor seco, donde aproximadamente 708.000 personas en 103 municipios podrían necesitar ayuda humanitaria.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "proposal or draft described as a completed action"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-8aab3a997434",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "39464576893",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "ec5f87ec-7a74-439a-92b2-ce3378cde353",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.050557,
-            "accountedUSD": 0.021409,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8304,
-              "output_tokens": 2621,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "125e8449-8a81-48d9-becd-679ffd79af98",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.034984,
-            "accountedUSD": 0.009819,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7484,
-              "output_tokens": 467,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "b74e923d-ad06-4bab-949f-22f0107c7a6f",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.050641,
-            "accountedUSD": 0.021756,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8326,
-              "output_tokens": 2686,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "68e85f0e-eaf6-4ad7-bb16-1a659a61bd52",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.020129,
-            "accountedUSD": 0.005251,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 4586,
-              "output_tokens": 133,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "80d3ff32-1f5c-4e69-83cf-45834540b752",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.041625,
-            "accountedUSD": 0.007939,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7708,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      },
-      "deploymentRecovery": {
-        "artifactHash": "5dc7396f52c3cdc7a6853cbafa78145771aa18a8267b8fe425660e8a15110c61",
-        "attempts": 1,
-        "claimedAt": "2026-10-20T17:19:51.328Z"
-      }
-    },
-    {
       "editorialDate": "2026-10-21",
       "slot": "morning",
       "candidateSignature": "5a7c81276e29b4cd8e7391968c5144d96ac200d86b6ced88e87412313cd014a1",
@@ -10004,6 +9721,49 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-05",
+      "slot": "morning",
+      "candidateSignature": "8e53508862a6ec8795a0f48746fb0613aba0b0013bc44f5ddc9a17b50aa3aa57",
+      "state": "started",
+      "startedAt": "2026-12-05T12:11:21.933Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.06601,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-05T12:11:21.933Z",
+        "aliveSources": 68,
+        "totalSources": 72,
+        "wireCount": 60,
+        "minimumAlive": 36,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "47518286117",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "6de08076-30eb-46f0-baae-374994f18abf",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.06601,
+            "accountedUSD": 0.06601,
+            "state": "reserved"
           }
         ]
       }
