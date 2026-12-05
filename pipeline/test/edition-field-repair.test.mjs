@@ -175,3 +175,8 @@ assert.match(repairStrategies('watch',['invalid repair evidence references']).jo
 // preserve lexical negation from unreported/unexamined in an explicit pair.
 assert.match(repairStrategies('watch',['calendar date precision or certainty is unsupported']).join(' '),/Remove the rejected day or date range.*only approximate.*named summit without a date.*do not claim signing is scheduled/);
 assert.match(repairStrategies('background',['negation was introduced in Spanish']).join(' '),/unreported or unexamined.*was not reported or investigated.*Do not remove a real negative/);
+
+// December 5: lexical non-conventional resource and mixed hypothetical/tax claims.
+// The targeted rewrite guidance preserves actual negation and stage checks.
+assert.match(repairStrategies('headline',['negation was introduced in Spanish']).join(' '),/non-conventional natural gas \/ gas natural no convencional.*do not remove the resource category/);
+assert.match(repairStrategies('view',['proposal or draft described as a completed action']).join(' '),/hypothetical conversion.*explicitly conditional and attributed.*legally operative status is independently evidenced.*not imply the modeled output or jobs have already occurred/);
