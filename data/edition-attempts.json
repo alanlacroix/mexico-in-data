@@ -2,164 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-21",
-      "slot": "morning",
-      "candidateSignature": "5a7c81276e29b4cd8e7391968c5144d96ac200d86b6ced88e87412313cd014a1",
-      "state": "failed",
-      "startedAt": "2026-10-21T13:00:43.653Z",
-      "completedAt": "2026-10-21T13:01:58.572Z",
-      "calls": 2,
-      "costUSD": 0.08085,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-af6998a02ebc",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Mexico's Senate unanimously passed, with 108 votes, reforms requiring written parental consent before companies process children's personal data and banning profiling for ads, sending the bill to the Chamber of Deputies.",
-              "es": "El Senado de México aprobó por unanimidad, con 108 votos, reformas que exigen consentimiento escrito de los tutores antes de tratar datos de menores y prohíben el perfilado publicitario, y turnó la minuta a la Cámara de Diputados.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "completed action was introduced in Spanish"
-              ]
-            },
-            "watch": {
-              "en": "Watch whether the Chamber of Deputies approves the bill, since once enacted the data protection authority would have 180 days to issue guidelines, and companies another 180 days to comply.",
-              "es": "Habrá que ver si la Cámara de Diputados aprueba la minuta, pues una vez promulgada, la autoridad garante tendría 180 días naturales para emitir lineamientos, y las empresas otros 180 días para cumplir.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "completed action became non-final in Spanish"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-21T13:00:43.653Z",
-        "aliveSources": 65,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "insightcrime-mx",
-          "energiaadebate",
-          "dialogue-earth-es",
-          "border-report",
-          "iad-dialogue",
-          "nexos"
-        ]
-      },
-      "recoveries": [],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "39604214175",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "692eaea4-0023-49a9-9539-a76d849ba347",
-            "period": "2026-10",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.130746,
-            "accountedUSD": 0.06282,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8710,
-              "output_tokens": 2446,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "7493fd63-0ab7-4b8d-8004-b5e9200b9cf9",
-            "period": "2026-10",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.048117,
-            "accountedUSD": 0.01803,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 4215,
-              "output_tokens": 359,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-21",
-      "slot": "noon",
-      "candidateSignature": "4cf3b66b5f09a039646c455eec331fab96f23cf6e9ed2888f824b0a36b828ead",
-      "state": "failed",
-      "startedAt": "2026-10-21T17:19:13.111Z",
-      "completedAt": "2026-10-21T17:19:30.380Z",
-      "calls": 1,
-      "costUSD": 0.020145,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.1010 + 0.0476 > 0.1935)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-21T17:19:13.111Z",
-        "aliveSources": 68,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "insightcrime-mx",
-          "m4ec-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-21T16:00:39.444Z",
-          "completedAt": "2026-10-21T16:01:49.522Z",
-          "calls": 1,
-          "costUSD": 0.020145,
-          "reason": "daily model budget would be exceeded (0.1010 + 0.0416 > 0.1935)",
-          "diagnostics": []
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "39630825000",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "9a8edc16-744c-40e2-8449-05142e86f7be",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.046371,
-            "accountedUSD": 0.020145,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7280,
-              "output_tokens": 2573,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-10-22",
       "slot": "morning",
       "candidateSignature": "16348f3d56597bd7633a2204a9f406e855504988ea9cac94dcbf14c44c4a8192",
@@ -9843,6 +9685,51 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-06",
+      "slot": "morning",
+      "candidateSignature": "8e53508862a6ec8795a0f48746fb0613aba0b0013bc44f5ddc9a17b50aa3aa57",
+      "state": "started",
+      "startedAt": "2026-12-06T12:12:51.578Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.06601,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-06T12:12:51.578Z",
+        "aliveSources": 66,
+        "totalSources": 72,
+        "wireCount": 60,
+        "minimumAlive": 36,
+        "ok": true,
+        "failedSourceIds": [
+          "ceey",
+          "guardian-mx",
+          "mexico-business-news",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "47647959777",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "b945f14c-dfcb-4abb-ab7c-165487530dc9",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.06601,
+            "accountedUSD": 0.06601,
+            "state": "reserved"
           }
         ]
       }
