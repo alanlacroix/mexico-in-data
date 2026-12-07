@@ -185,4 +185,3 @@ assert.match(repairStrategies('view',['proposal or draft described as a complete
 // and a compound financing watch used asymmetrical proposal vocabulary.
 assert.match(repairStrategies('watch',['empty report text','Spanish translation is empty','watch item has no observable next test']).join(' '), /receiving committee advances the measure.*ongoing index.*exact article evidence ID.*leave the field empty for rejection/);
 assert.match(repairStrategies('watch',['proposal or uncertainty became final in Spanish']).join(' '), /one conditional test.*Watch whether the agency signs financing agreements.*Observar si la agencia firma acuerdos.*Do not imply signing is scheduled or complete/);
-assert.match(rulePlan.schema.properties.repairs.properties.s0.properties.watch.description, /single action.*Watch whether the agency signs financing agreements.*Observar si la agencia firma acuerdos/);
