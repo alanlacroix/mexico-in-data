@@ -180,3 +180,9 @@ assert.match(repairStrategies('background',['negation was introduced in Spanish'
 // The targeted rewrite guidance preserves actual negation and stage checks.
 assert.match(repairStrategies('headline',['negation was introduced in Spanish']).join(' '),/non-conventional natural gas \/ gas natural no convencional.*do not remove the resource category/);
 assert.match(repairStrategies('view',['proposal or draft described as a completed action']).join(' '),/hypothetical conversion.*explicitly conditional and attributed.*legally operative status is independently evidenced.*not imply the modeled output or jobs have already occurred/);
+
+// December 7: an empty watch received no specific fallback instruction,
+// and a compound financing watch used asymmetrical proposal vocabulary.
+assert.match(repairStrategies('watch',['empty report text','Spanish translation is empty','watch item has no observable next test']).join(' '), /receiving committee advances the measure.*ongoing index.*exact article evidence ID.*leave the field empty for rejection/);
+assert.match(repairStrategies('watch',['proposal or uncertainty became final in Spanish']).join(' '), /one conditional test.*Watch whether the agency signs financing agreements.*Observar si la agencia firma acuerdos.*Do not imply signing is scheduled or complete/);
+assert.match(rulePlan.schema.properties.repairs.properties.s0.properties.watch.description, /single action.*Watch whether the agency signs financing agreements.*Observar si la agencia firma acuerdos/);
