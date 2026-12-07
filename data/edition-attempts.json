@@ -9552,14 +9552,51 @@
       "editorialDate": "2026-12-07",
       "slot": "morning",
       "candidateSignature": "5a935594199d29c0eddb150780ac0b785da29c273c7742c4e58f92accc97a9de",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-07T12:11:11.606Z",
-      "completedAt": "",
+      "completedAt": "2026-12-07T12:12:13.480Z",
       "calls": 2,
       "costUSD": 0.036382,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-9fa2545db632",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-25d1567554e3",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "Whether the DFC announces signed financing agreements for specific Mexican energy infrastructure or pharmaceutical sector projects, confirming whether proposed investments move from due diligence to implementation.",
+              "es": "Si la DFC anuncia acuerdos de financiamiento firmados para proyectos específicos de infraestructura energética o sector farmacéutico mexicano, confirmando si inversiones propuestas avanzan de debida diligencia a implementación.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or uncertainty became final in Spanish"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-07T12:11:11.606Z",
         "aliveSources": 67,
