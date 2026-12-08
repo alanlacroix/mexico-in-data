@@ -2,256 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-23",
-      "slot": "morning",
-      "candidateSignature": "09fd2a9b1aaaf226acec6fdc7b5122492ae34ba849c580a6fcc025d6b6c67c96",
-      "state": "failed",
-      "startedAt": "2026-10-23T13:01:12.365Z",
-      "completedAt": "2026-10-23T13:02:37.173Z",
-      "calls": 2,
-      "costUSD": 0.068825,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-c689d409cdb7",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Three ratings agencies say state oil company Pemex cannot sustain itself without ongoing Treasury funding, despite reducing debt from $97,600 million in 2024 to $77,500 million by mid-2026.",
-              "es": "Tres agencias calificadoras sostienen que la petrolera estatal Pemex no puede sostenerse sin financiamiento continuo de la Secretaría de Hacienda, a pesar de reducir su deuda de 97,600 millones de dólares en 2024 a 77,500 millones a mediados de 2026.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "hacienda was introduced in Spanish"
-              ]
-            },
-            "background": {
-              "en": "Pemex's financial debt fell to $77,500 million at the close of the first half of 2026, down from $97,600 million in 2024 and $85,200 million in 2025. Moody's and HR Ratings warn that without Treasury backing, Pemex could default and net debt would again exceed $100,000 million.",
-              "es": "La deuda financiera de Pemex cayó a 77,500 millones de dólares al cierre del primer semestre de 2026, desde 97,600 millones en 2024 y 85,200 millones en 2025. Moody's y HR Ratings advierten que sin respaldo de la Secretaría de Hacienda, Pemex podría incumplir pagos y la deuda neta volvería a superar los 100,000 millones de dólares.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "hacienda was introduced in Spanish"
-              ]
-            },
-            "view": {
-              "en": "The debt reduction reflects government transfers rather than improved company operations. Pemex needs to expand projects, increase production, improve fuel quality and generate its own cash flow to reduce reliance on the state. Delayed supplier payments threaten exploration and production work, the company's most profitable business, by raising supplier financing costs and blocking credit access.",
-              "es": "La reducción de deuda refleja transferencias gubernamentales y no una mejora operativa de la empresa. Pemex necesita ampliar proyectos, aumentar producción, mejorar calidad de combustibles y generar flujo de caja propio para reducir su dependencia estatal. Los pagos retrasados a proveedores amenazan trabajos de exploración y producción, el negocio más rentable, al elevar costos de financiamiento de proveedores y bloquear el acceso al crédito.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "negation was introduced in Spanish"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-23T13:01:12.365Z",
-        "aliveSources": 68,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "insightcrime-mx",
-          "m4ec-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "39957751760",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "0490a786-bcc2-48d1-8ecd-d23c314eb665",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.047117,
-            "accountedUSD": 0.021428,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7548,
-              "output_tokens": 2776,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "eb246061-c2e5-4efe-b37f-aa7ec8458eaa",
-            "period": "2026-10",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.106077,
-            "accountedUSD": 0.047397,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9999,
-              "output_tokens": 1160,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-23",
-      "slot": "noon",
-      "candidateSignature": "81928be66ce118aa1589b16900a1adbefcfc7af8f4690d023dc3e91a5b22a40b",
-      "state": "failed",
-      "startedAt": "2026-10-23T17:14:55.428Z",
-      "completedAt": "2026-10-23T17:15:17.187Z",
-      "calls": 3,
-      "costUSD": 0.037018,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.1058 + 0.0476 > 0.1935)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-23T17:14:55.428Z",
-        "aliveSources": 67,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "contxto",
-          "mexico-business-news",
-          "insightcrime-mx",
-          "mexico-evalua",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-23T16:01:32.431Z",
-          "completedAt": "2026-10-23T16:03:23.143Z",
-          "calls": 3,
-          "costUSD": 0.037018,
-          "reason": "only 2 stories passed every editorial gate; need at least 3 without padding",
-          "diagnostics": [
-            {
-              "stage": "independent-audit",
-              "storyId": "n-76a356815f6d",
-              "reasons": [
-                "The dek states '18 journalists died in office during that span' but the evidence says '18 comunicadores asesinados' (18 journalists assassinated/killed), not specifically that they died 'in office.' This mischaracterizes the nature of their deaths.",
-                "The watch field references 'October 2027' for the National Conference on Criminal Prosecution agenda, but the evidence states the conference is 'prevista para 2027' (scheduled for 2027) without specifying October. This adds a specificity not supported by the source.",
-                "The Spanish translation of the watch field says 'octubre de 2027' but the evidence does not specify October, only that it is scheduled for 2027."
-              ],
-              "fields": {
-                "headline": {
-                  "en": "Mexico has advanced only 27% of press freedom commitments made to Reporters Without Borders",
-                  "es": "México ha avanzado solo en 27% de los compromisos de libertad de prensa ante Reporteros Sin Fronteras",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "dek": {
-                  "en": "Two years into Claudia Sheinbaum's term, just 27% of 22 pledges made in 2024 to strengthen journalism showed any progress, while 18 journalists died in office during that span.",
-                  "es": "A dos años del inicio de la administración de Claudia Sheinbaum, solo 27% de 22 promesas hechas en 2024 para fortalecer el periodismo mostró algún avance, mientras 18 periodistas murieron en el cargo durante ese lapso.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "background": {
-                  "en": "In 2024, the Sheinbaum administration made 22 commitments to Reporters Without Borders to improve press freedom. RSF's assessment, released October 22, found one pledge showed positive evolution, five had insufficient progress, and ten showed no substantial verified advances.",
-                  "es": "En 2024, la administración Sheinbaum hizo 22 compromisos a Reporteros Sin Fronteras para mejorar la libertad de prensa. La evaluación de RSF, publicada el 22 de octubre, encontró que una promesa mostró evolución positiva, cinco tuvieron progreso insuficiente, y diez no mostraron avances sustanciales verificables.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "view": {
-                  "en": "Between July 2010 and June 2026, Mexico's Special Prosecutor for Crimes Against Freedom of Expression opened 1,909 investigations but secured only 53 convictions. Just 11 convictions involved journalist murders. RSF counted 169 journalist homicides over two decades, with 168 remaining essentially unsolved because the intellectual author or motive was never established.",
-                  "es": "Entre julio de 2010 y junio de 2026, la Fiscalía Especial para Atención de Delitos Contra Libertad de Expresión abrió 1,909 investigaciones pero aseguró solo 53 condenas. Solo 11 condenas involucraron asesinatos de periodistas. RSF contabilizó 169 homicidios de periodistas en dos décadas, con 168 permaneciendo esencialmente sin esclarecer porque nunca se identificó al autor intelectual o motivo.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "watch": {
-                  "en": "If the government delivers on Godoy's commitment to train prosecutors on press freedom issues and add the topic to the October 2027 National Conference on Criminal Prosecution agenda, that would test whether enforcement capacity can revive. The metrics to confirm stronger action would be increased convictions in journalist cases and faster resolution times.",
-                  "es": "Si el gobierno cumple el compromiso de Godoy de capacitar fiscales en temas de libertad de prensa e incluir el tema en la agenda de octubre de 2027 de la Conferencia Nacional de Procuración de Justicia, eso probaría si la capacidad de ejecución puede revivir. Las métricas para confirmar acción más fuerte serían condenas aumentadas en casos de periodistas y tiempos de resolución más rápidos.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "39983215735",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "3bef63fd-8368-4c4c-bbea-950fed02d07d",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.047122,
-            "accountedUSD": 0.020503,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7548,
-              "output_tokens": 2591,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "cbb68ac1-dc09-4b4e-a281-eaea3a144f38",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.027732,
-            "accountedUSD": 0.008302,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6107,
-              "output_tokens": 439,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "1c8ad243-28e2-49bb-a491-de745abb3011",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.038795,
-            "accountedUSD": 0.008213,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7193,
-              "output_tokens": 204,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-10-24",
       "slot": "morning",
       "candidateSignature": "faa34e19ad52e1505ed14e21e6bf8ce513f5b1718c3ae125c27c7bd8e60f9412",
@@ -9649,6 +9399,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-08",
+      "slot": "morning",
+      "candidateSignature": "3884819f4111127d3758e34c8f5bb4063cdcfb5e17d16f913130079de86e7ffc",
+      "state": "started",
+      "startedAt": "2026-12-08T12:08:22.678Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.050332,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-08T12:08:22.678Z",
+        "aliveSources": 67,
+        "totalSources": 72,
+        "wireCount": 60,
+        "minimumAlive": 36,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "ascoa",
+          "gnews-politics",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "48056538034",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "b8f3f630-5870-4269-b0bf-8ab9017ba972",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.050332,
+            "accountedUSD": 0.050332,
+            "state": "reserved"
           }
         ]
       }
