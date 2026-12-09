@@ -9194,14 +9194,119 @@
       "editorialDate": "2026-12-09",
       "slot": "morning",
       "candidateSignature": "72c10b5b9a274de70bd319db6dd518ef121277887ed50c083613abf2dc7d4292",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-09T12:10:22.396Z",
-      "completedAt": "",
+      "completedAt": "2026-12-09T12:11:35.765Z",
       "calls": 2,
       "costUSD": 0.048405,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: inegi-cpi-2026-12-09: watch: numbers changed in Spanish; watch: december was changed or dropped in Spanish | n-269c6b91f627: dek: em-dash; dek: unsupported number: 4.5; dek: numbers changed in Spanish; dek: Spanish em-dash; watch: empty report text; watch: watch item has no observable next test; watch: Spanish translation is emp",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "inegi-cpi-2026-12-09",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "Watch whether the December 2026 INPC reading shows whether core and non-core inflation rates narrow or widen relative to the November 2026 baseline in the next monthly release.",
+              "es": "Observe en la próxima lectura mensual del INPC si las tasas de inflación subyacente y no subyacente se estrechan o se amplían respecto a la línea base de noviembre de 2026.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "numbers changed in Spanish",
+                "december was changed or dropped in Spanish"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-269c6b91f627",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "The SAT tax agency said the court decision affects firms that applied fiscal planning in 2014–2018 operations with approximately 4.5 billion pesos in tax exposure, recoverable through a regularization program.",
+              "es": "El SAT informó que la decisión de la corte afecta a empresas que aplicaron planeación fiscal en operaciones de 2014–2018 con exposición fiscal aproximada de 4,500 millones de pesos, recuperable a través de un programa de regularización.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "em-dash",
+                "unsupported number: 4.5",
+                "numbers changed in Spanish",
+                "Spanish em-dash"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-ea00ce8e108d",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico's fuel theft losses hit 207 billion pesos from 2013 to September 2026, with illegal imports mounting",
+              "es": "Las pérdidas de robo de combustible de México alcanzan 207 mil millones de pesos de 2013 a septiembre de 2026, con importaciones ilegales aumentando",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 207",
+                "Spanish unsupported number: 207"
+              ]
+            },
+            "dek": {
+              "en": "Illegal gasoline and diesel smuggling cost the government 441.2 billion pesos in lost tax revenue between 2019 and 2024, with 31 million barrels entering Mexico unlawfully from 2019 through June 2026.",
+              "es": "El contrabando ilegal de gasolina y diésel costó al gobierno 441,200 millones de pesos en ingresos fiscales perdidos entre 2019 y 2024, con 31 millones de barriles entrando ilegalmente a México de 2019 a junio de 2026.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 441.2",
+                "numbers changed in Spanish"
+              ]
+            },
+            "background": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "Spanish translation is empty"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-09T12:10:22.396Z",
         "aliveSources": 68,
