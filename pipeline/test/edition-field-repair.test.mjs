@@ -188,3 +188,7 @@ assert.match(repairStrategies('watch',['proposal or uncertainty became final in 
 
 // December 8: repair retained a compound watch and ambiguous directional wording.
 assert.match(repairStrategies('watch',['increase/decrease direction reversed in Spanish']).join(' '),/Discard the compound rejected watch.*single matched verb.*aumenta el número.*disminuye el número.*without inventing a numerical trend or a deadline/);
+
+// December 9: the CPI watch lost the English month/year in translation; the VAT repair retained an em dash.
+assert.match(repairStrategies('watch',['numbers changed in Spanish','december was changed or dropped in Spanish']).join(' '),/one observable conditional test.*without adding a month, year.*preserve the same month and year explicitly.*Do not ask whether twice/);
+assert.match(repairStrategies('dek',['em-dash','Spanish em-dash']).join(' '),/Remove the em dash in both languages.*only when those dates appear in the cited evidence/);
