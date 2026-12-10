@@ -192,3 +192,8 @@ assert.match(repairStrategies('watch',['increase/decrease direction reversed in 
 // December 9: the CPI watch lost the English month/year in translation; the VAT repair retained an em dash.
 assert.match(repairStrategies('watch',['numbers changed in Spanish','december was changed or dropped in Spanish']).join(' '),/one observable conditional test.*without adding a month, year.*preserve the same month and year explicitly.*Do not ask whether twice/);
 assert.match(repairStrategies('dek',['em-dash','Spanish em-dash']).join(' '),/Remove the em dash in both languages.*only when those dates appear in the cited evidence/);
+
+// Exact Dec 10 rejection classes: preserve explicit deadline negation, institution identity and a sourced context field.
+assert.match(repairStrategies('headline',['negation was dropped in Spanish']).join(' '),/days when deadlines do not run \/ días en que no corren los plazos.*not an assertion that the office closes/);
+assert.match(repairStrategies('dek',['cfe was introduced in Spanish']).join(' '),/same source-backed institution acronym in both languages/);
+assert.match(repairStrategies('background',['empty report text','Spanish translation is empty']).join(' '),/independent context record.*article body if no independent record.*exact evidence ID/);
