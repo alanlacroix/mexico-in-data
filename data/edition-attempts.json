@@ -2,250 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-25",
-      "slot": "morning",
-      "candidateSignature": "dda6dc24a6149ddfb20d277790b7ceb9b6f46fcfcfb4578653001ffebc81cdc4",
-      "state": "failed",
-      "startedAt": "2026-10-25T12:20:09.961Z",
-      "completedAt": "2026-10-25T12:22:13.492Z",
-      "calls": 4,
-      "costUSD": 0.114626,
-      "artifactHash": "",
-      "reason": "all story drafts failed the deterministic evidence gate: n-1dc81798ed26: dek: negation was introduced in Spanish; background: needs an independent source when one is available | n-b754cbfb4333: dek: 46 words (cap 45); background: needs an independent source when one is available | n-6d58bfdfe607: dek: unsupported numbers: 21, 2026; dek: Spanish unsupported numbers: 21, 2026; view: pro",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-1dc81798ed26",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Mexico posted a 5.244 billion dollar steel deficit with the United States from January to August 2026, driven by imports rising 14.2% while exports fell 13.5%. U.S. steel importers pay tariffs of 25 to 50% regardless of origin, while Mexican customs charge none.",
-              "es": "México registró un déficit de 5.244 mil millones de dólares en acero con Estados Unidos de enero a agosto de 2026, impulsado por importaciones que subieron 14.2% mientras exportaciones cayeron 13.5%. Los importadores estadounidenses de acero pagan aranceles de 25 a 50% sin importar el origen, mientras aduanas mexicanas no cobran ninguno.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "negation was introduced in Spanish"
-              ]
-            },
-            "background": {
-              "en": "From January to August 2026, Mexico imported 10.311 billion dollars in steel and products from the U.S., a 14.2% annual increase, while Mexican exports fell to 5.067 billion dollars, down 13.5%. The U.S. uses imported steel mainly for construction, automotive manufacturing, energy infrastructure, industrial machinery and consumer goods, according to the U.S. Department of Commerce.",
-              "es": "De enero a agosto de 2026, México importó 10.311 mil millones de dólares en acero y productos de EE.UU., alza de 14.2% anual, mientras exportaciones mexicanas cayeron a 5.067 mil millones, baja de 13.5%. EE.UU. usa acero importado principalmente en construcción, manufactura automotriz, infraestructura energética, maquinaria industrial y bienes de consumo, según datos del Departamento de Comercio estadounidense.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "needs an independent source when one is available"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-b754cbfb4333",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Mexico's agrifood surplus narrowed to 4.283 billion dollars from January to August 2026, down 648 million dollars from the same 2025 period, as imports grew faster than exports. The United States and Canada accounted for 84.5% of Mexican farm exports and supplied 68.8% of farm imports.",
-              "es": "El superávit agroalimentario de México se redujo a 4.283 mil millones de dólares de enero a agosto de 2026, reducción de 648 millones respecto al mismo período de 2025, cuando las importaciones crecieron más rápido que las exportaciones. Estados Unidos y Canadá representaron 84.5% de exportaciones agroalimentarias mexicanas y aportaron 68.8% de importaciones.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "46 words (cap 45)"
-              ]
-            },
-            "background": {
-              "en": "From January to August 2026, Mexican agrifood exports totaled 36.035 billion dollars while imports reached 31.752 billion dollars.",
-              "es": "De enero a agosto de 2026, exportaciones agroalimentarias mexicanas sumaron 36.035 mil millones de dólares e importaciones alcanzaron 31.752 mil millones.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "needs an independent source when one is available"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-6d58bfdfe607",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Mexico suspended chicken and fertile egg imports from Brazil on October 21, 2026 after officials detected a Newcastle disease outbreak in a commercial turkey farm in southern Brazil. Newcastle is a contagious respiratory infection causing nerve damage, reduced egg output and high bird death rates.",
-              "es": "México suspendió importaciones de pollo y huevo fértil de Brasil el 21 de octubre de 2026 después de que funcionarios detectaran un brote de enfermedad de Newcastle en una granja comercial de pavos en el sur de Brasil. Newcastle es una infección respiratoria contagiosa que causa daño nervioso, reducción de producción de huevo y altas tasas de mortalidad aviar.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported numbers: 21, 2026",
-                "Spanish unsupported numbers: 21, 2026",
-                "repeats the headline without adding context"
-              ]
-            },
-            "view": {
-              "en": "This suspension marks Mexico's second poultry halt from Brazil in eighteen months. In May and June 2025, Mexico, China, the European Union and other Latin American countries stopped Brazilian chicken imports during an avian flu outbreak, according to Mexican authorities.",
-              "es": "Esta suspensión es el segundo cierre de importaciones avícolas de Brasil en dieciocho meses. En mayo y junio de 2025, México, China, la Unión Europea y otros países latinoamericanos frenaron importaciones de pollo brasileño durante un brote de gripe aviar, según autoridades mexicanas.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "proposal or uncertainty became final in Spanish"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-25T12:20:09.961Z",
-        "aliveSources": 70,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-25T12:18:17.377Z",
-          "completedAt": "2026-10-25T12:19:48.561Z",
-          "calls": 2,
-          "costUSD": 0.077864,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-b754cbfb4333",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "Watch the USTR consultation deadline of January 12, 2027, to see whether Mexico develops a coordinated position on USMCA that could confirm or weaken the sector's case for preferential market access and reduced unilateral trade restrictions.",
-                  "es": "Habrá que observar la fecha límite de la consulta del USTR el 12 de enero de 2027, para ver si México desarrolla una posición coordinada sobre el T-MEC que pueda confirmar o debilitar el caso del sector por acceso preferencial a mercados y reducción de restricciones comerciales unilaterales.",
-                  "refs": [
-                    "article",
-                    "calendar:2027-07-01"
-                  ],
-                  "reasons": [
-                    "proposal or uncertainty became final in Spanish"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40192591095",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "92ba4e96-ae42-4220-b8c2-0eda3a07cc0a",
-            "period": "2026-10",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.129673,
-            "accountedUSD": 0.067806,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8422,
-              "output_tokens": 2836,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "9912a309-aee6-491d-8ebe-3bbeae232728",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.033541,
-            "accountedUSD": 0.010058,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7813,
-              "output_tokens": 449,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "42fbbe58-38ea-462f-81f3-8fa345b1e5e4",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.043291,
-            "accountedUSD": 0.021318,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6323,
-              "output_tokens": 2999,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "981c9665-13b4-4aa2-9935-350ce3a37cbf",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.042525,
-            "accountedUSD": 0.015444,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8629,
-              "output_tokens": 1363,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-25",
-      "slot": "noon",
-      "candidateSignature": "dda6dc24a6149ddfb20d277790b7ceb9b6f46fcfcfb4578653001ffebc81cdc4",
-      "state": "failed",
-      "startedAt": "2026-10-25T12:44:35.458Z",
-      "completedAt": "2026-10-25T12:45:22.997Z",
-      "calls": 0,
-      "costUSD": 0,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.1146 + 0.0437 > 0.1935)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-25T12:44:35.458Z",
-        "aliveSources": 70,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-25T12:43:27.513Z",
-          "completedAt": "2026-10-25T12:43:59.408Z",
-          "calls": 0,
-          "costUSD": 0,
-          "reason": "daily model budget would be exceeded (0.1146 + 0.0436 > 0.1935)",
-          "diagnostics": []
-        }
-      ]
-    },
-    {
       "editorialDate": "2026-10-26",
       "slot": "morning",
       "candidateSignature": "7d2e5f506cf2576c1382fbcdfdec2d3fe5986a94d97d83d772cbff18e8413dbc",
@@ -9358,6 +9114,49 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-10",
+      "slot": "morning",
+      "candidateSignature": "f463ba9833ae0cf07f36dfd2f5622bdee77df2881dee20449428cd694d35f573",
+      "state": "started",
+      "startedAt": "2026-12-10T12:16:42.052Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.063397,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-10T12:16:42.052Z",
+        "aliveSources": 68,
+        "totalSources": 72,
+        "wireCount": 60,
+        "minimumAlive": 36,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "48543876503",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "c6dc17bc-253b-40c7-b66c-152416b35ccf",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.063397,
+            "accountedUSD": 0.063397,
+            "state": "reserved"
           }
         ]
       }
