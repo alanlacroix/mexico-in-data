@@ -16,6 +16,12 @@ const TRADE_RX = /\b(?:trade agreement|arancel(?:es|ari[oa]s?)?|tariffs?|import(
 // "use" are not United States connections, and English "us" is a pronoun.
 const US_REFERENCE_RX = /\b(?:united states|estados unidos|ee\.?\s*uu\.?|u\.s\.?|usmca|t-?mec)(?![a-z0-9_])/i;
 const ADVOCACY_RX = /\b(?:abog(?:a|o)|consider(?:a|o)|opin(?:a|o)|advierte|advirtio|llam(?:a|o) a|calls? for|urges?|warn(?:s|ed)?|argues?|believes?)\b/i;
+// A reported economic measurement for a past period (including estimates) has
+// business consequence even without an agency name in the headline.
+const ECONOMIC_MEASURE_RX = /\b(?:productividad(?: laboral)?|labor productivity|actividad (?:economica|industrial|manufacturera)|industrial (?:activity|production)|crecimiento economico|economic growth|gross domestic product|producto interno bruto)\b/i;
+const OBSERVED_MEASURE_RX = /\b(?:crecio|crecieron|repunto|repuntaron|subio|subieron|cayo|cayeron|contrajo|contrajeron|aumento|aumentaron|disminuyo|disminuyeron|rose|grew|fell|declined|increased|decreased|fue el sector con el aumento)\b/i;
+const PERIOD_RX = /\b(?:trimestre|quarter|interanual|anual|mensual|year-over-year|monthly|quarterly|annually)\b/i;
+const routineAnnualClosureNotice = /^disposiciones de caracter general que senalan los dias del ano \d{4} en los que las administradoras de fondos para el retiro\b/i;
 const FORMAL_ACTION_RX = /\b(?:introduces?|files?|submits?|approves?|approved|adopts?|signs?|orders?|announces?|presenta (?:iniciativa|reforma)|somete|aprueba|aprobo|ordena|instruye|anuncia|emite|publica|firma|da(?:n)? luz verde|dio luz verde|(?:da|dan|dio) (?:su |el )?visto bueno)\b/i;
 
 function candidateText(candidate) {
@@ -33,6 +39,11 @@ function commentaryOnlyCandidate(candidate) {
   return ADVOCACY_RX.test(text) && !FORMAL_ACTION_RX.test(text);
 }
 
+function observedEconomicRelease(text) {
+  return ECONOMIC_MEASURE_RX.test(text) && OBSERVED_MEASURE_RX.test(text)
+    && PERIOD_RX.test(text) && (/\d+(?:[.,]\d+)?\s*%/.test(text) || /\b(?:banxico|inegi|banco de mexico)\b/i.test(text));
+}
+
 function attentionSignal(candidate) {
   const text = candidateText(candidate);
   if (!text) return 0;
@@ -40,8 +51,8 @@ function attentionSignal(candidate) {
   // filings, not nationally consequential decisions. Retain the ledger and other
   // religious-policy news; the public Brief must not spend a story unit here.
   const routineRegistrationNotice = /^aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociacion religiosa\b/i;
-  if (ROUTINE_RX.test(text) || routineRegistrationNotice.test(text)) return -1;
-  return Number(STATE_CHANGE_RX.test(text)) + Number(CONSEQUENCE_RX.test(text) || TRADE_RX.test(text) || hasUsReference(text));
+  if (ROUTINE_RX.test(text) || routineRegistrationNotice.test(text) || routineAnnualClosureNotice.test(text)) return -1;
+  return Math.max(observedEconomicRelease(text) ? 2 : 0, Number(STATE_CHANGE_RX.test(text)) + Number(CONSEQUENCE_RX.test(text) || TRADE_RX.test(text) || hasUsReference(text)));
 }
 
 function fallbackImportanceComponents(candidate) {
@@ -49,15 +60,16 @@ function fallbackImportanceComponents(candidate) {
   const empty = { nationalConsequence: 0, usMexicoStakes: 0, modelImpact: 0, durability: 0, officialness: 0 };
   if (!text || attentionSignal(candidate) < 0) return empty;
   const publicActor = /\b(?:government|gobierno|congress|congreso|senate|senado|court|corte|tribunal|banxico|banco de m[eé]xico|hacienda|president|secretar[ií]a|regulator|regulad|commission|comisi[oó]n|cofepris|cfe|pemex)\b/i.test(text);
+  const economicRelease = observedEconomicRelease(text);
   const usMexico = hasUsReference(text) || TRADE_RX.test(text);
   const operatingModel = /\b(?:investment|inversion|adquisicion|adquir\w*|acqui\w*|mergers?|plants?|factory|production|produccion|manufactur\w*|energy|energia|infrastructure|infraestructura|banks?|fintech|payments?|technology|tecnologia|artificial intelligence|trade|comercio|export(?:s|acion|aciones)?|import(?:s|acion|aciones)?)\b/i.test(text);
   const companyMove = /\b(?:company|empresa|launch|lanza|starts?|inicia|begins?|acquires?|invierte|invests?)\w*/i.test(text);
   const changed = STATE_CHANGE_RX.test(text);
   return {
-    nationalConsequence: publicActor ? (officialnessEvidence(candidate).score === 2 ? 2 : 1) : 0,
+    nationalConsequence: economicRelease ? 2 : publicActor ? (officialnessEvidence(candidate).score === 2 ? 2 : 1) : 0,
     usMexicoStakes: usMexico ? 2 : 0,
-    modelImpact: operatingModel ? 2 : companyMove ? 1 : 0,
-    durability: changed ? 2 : attentionSignal(candidate) > 0 ? 1 : 0,
+    modelImpact: operatingModel || economicRelease ? 2 : companyMove ? 1 : 0,
+    durability: changed || economicRelease ? 2 : attentionSignal(candidate) > 0 ? 1 : 0,
     officialness: officialnessEvidence(candidate).score,
   };
 }
