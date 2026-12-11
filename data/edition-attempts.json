@@ -2,351 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-26",
-      "slot": "morning",
-      "candidateSignature": "7d2e5f506cf2576c1382fbcdfdec2d3fe5986a94d97d83d772cbff18e8413dbc",
-      "state": "failed",
-      "startedAt": "2026-10-26T12:27:31.935Z",
-      "completedAt": "2026-10-26T12:28:42.259Z",
-      "calls": 4,
-      "costUSD": 0.063458,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-76c763caaaee",
-          "reasons": [],
-          "fields": {
-            "watch": {
-              "en": "",
-              "es": "",
-              "refs": [
-                "article",
-                "standing:std-energy-constraint"
-              ],
-              "reasons": [
-                "empty report text",
-                "watch item has no observable next test",
-                "Spanish translation is empty"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-183b90169e16",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "The government approved operational standards for battery storage integration in April 2024, and 10,501 megawatts of renewable capacity from two permit rounds will require at least 3,150 megawatts-hour of storage over four years.",
-              "es": "El gobierno aprobó estándares operacionales para integración de almacenamiento en baterías en abril 2024, y 10,501 megawatts de capacidad renovable de dos rondas de permisos requerirán al menos 3,150 megawatts-hora de almacenamiento durante cuatro años.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported numbers: 10501, 3150",
-                "Spanish unsupported numbers: 10501, 3150"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-26T12:27:31.935Z",
-        "aliveSources": 69,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "elfin-mercados",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-26T12:25:58.457Z",
-          "completedAt": "2026-10-26T12:27:15.325Z",
-          "calls": 2,
-          "costUSD": 0.033648,
-          "reason": "all story drafts failed the deterministic evidence gate: n-5153251c0658: view: negation was introduced in Spanish | n-e10fca63e113: watch: empty report text; watch: watch item has no observable next test; watch: Spanish translation is empty | n-76c763caaaee: watch: empty report text; watch: watch item has no observable next test; watch: Spanish translation is empty",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-5153251c0658",
-              "reasons": [],
-              "fields": {
-                "view": {
-                  "en": "Industrial users, transporters and farmers depend on affordable diesel for operations, so sustained subsidies reduce immediate cost pressures across the supply chain. However, seven consecutive weeks of uncollected fuel tax revenue strain federal finances and delay the price adjustment that market conditions would otherwise impose.",
-                  "es": "Usuarios industriales, transportistas y agricultores dependen del diésel asequible para sus operaciones, por lo que los subsidios sostenidos reducen presiones de costos inmediatos en toda la cadena de suministro. Sin embargo, siete semanas consecutivas de ingresos fiscales combustibles no recaudados carga las finanzas federales y retrasa el ajuste de precios que las condiciones de mercado de otro modo impondrían.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "negation was introduced in Spanish"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-e10fca63e113",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-76c763caaaee",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40322581252",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "b3ae517f-ae7e-45ec-bcc3-399bf955c9a6",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.046558,
-            "accountedUSD": 0.02256,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7445,
-              "output_tokens": 3023,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "01d55bd9-2443-49b3-9576-0e5163d22132",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.039325,
-            "accountedUSD": 0.011088,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9008,
-              "output_tokens": 416,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "7815b020-07cf-47c8-8b68-5264f9e39cf3",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.044892,
-            "accountedUSD": 0.020275,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6910,
-              "output_tokens": 2673,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "9a5fe71b-0fab-44e5-9483-089dd8a29e9b",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.030803,
-            "accountedUSD": 0.009535,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6975,
-              "output_tokens": 512,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-26",
-      "slot": "noon",
-      "candidateSignature": "7d2e5f506cf2576c1382fbcdfdec2d3fe5986a94d97d83d772cbff18e8413dbc",
-      "state": "failed",
-      "startedAt": "2026-10-26T12:32:37.195Z",
-      "completedAt": "2026-10-26T12:32:48.559Z",
-      "calls": 3,
-      "costUSD": 0.038094,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.1016 + 0.0453 > 0.1935)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-26T12:32:37.195Z",
-        "aliveSources": 69,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "elfin-mercados",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-26T12:30:57.151Z",
-          "completedAt": "2026-10-26T12:32:18.754Z",
-          "calls": 3,
-          "costUSD": 0.038094,
-          "reason": "only 2 stories passed every editorial gate; need at least 3 without padding",
-          "diagnostics": [
-            {
-              "stage": "independent-audit",
-              "storyId": "n-e10fca63e113",
-              "reasons": [
-                "Spanish headline mistranslates 'convicted drug trafficker' as 'campeón olímpico de snowboard traficante de drogas condenado' (Olympic snowboard champion convicted drug trafficker), but the evidence states Wedding 'was convicted' and 'was detenido' (detained/arrested) in Mexico in January 2025, not that he was previously convicted. The English correctly uses 'convicted drug trafficker' as a descriptor of his current status, but the Spanish phrasing suggests a formal conviction before capture.",
-                "The 'view' field claims Wedding 'was accused of directing multiple murders' but the evidence states he was 'presunto responsable de varios asesinatos' (presumed responsible for several murders), which indicates accusation/suspicion rather than the slightly stronger 'accused of directing.' The Spanish version accurately preserves this distinction while the English shifts to 'accused of directing' which, while close, subtly strengthens the claim beyond 'presumed responsible.'",
-                "The watch field makes a prediction about future extraditions ('If Mexican authorities locate and extradite the remaining five') but the evidence does not support discussion of how many remain on the list or whether they are still fugitives. The article discusses five captures from the top ten, but does not enumerate or discuss the status of remaining fugitives."
-              ],
-              "fields": {
-                "headline": {
-                  "en": "Mexico captures five FBI's most-wanted fugitives, including Olympic snowboarder convicted drug trafficker",
-                  "es": "México captura cinco de los fugitivos más buscados del FBI, incluyendo el campeón olímpico de snowboard traficante de drogas condenado",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "dek": {
-                  "en": "The government has detained and extradited 178 people linked to organized crime since January 2025, including five individuals from the FBI's top ten list, as part of security cooperation with the United States.",
-                  "es": "El gobierno ha detenido y extraditado 178 personas vinculadas al crimen organizado desde enero de 2025, incluyendo cinco individuos de la lista de los diez más buscados del FBI, como parte de cooperación de seguridad con Estados Unidos.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "background": {
-                  "en": "The relationship between Mexico and the United States has navigated commercial tensions and security demands over the past two years. President Claudia Sheinbaum cited these captures as evidence of collaboration.",
-                  "es": "La relación entre México y Estados Unidos ha navegado tensiones comerciales y demandas de seguridad durante los últimos dos años. La presidenta Claudia Sheinbaum citó estas capturas como evidencia de colaboración.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "view": {
-                  "en": "Ryan Wedding, a Canadian Olympic snowboarder who competed in parallel giant slalom at the 2002 Winter Games in Salt Lake City at age 21, became a major cocaine trafficker for the Cartel of Sinaloa and was accused of directing multiple murders including of US citizens.",
-                  "es": "Ryan Wedding, esquiador olímpico canadiense que compitió en eslalom gigante paralelo en los Juegos de Invierno de 2002 en Salt Lake City a los 21 años, se convirtió en traficante importante de cocaína para el Cártel de Sinaloa y fue acusado de dirigir múltiples asesinatos incluyendo de ciudadanos estadounidenses.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                },
-                "watch": {
-                  "en": "If Mexican authorities locate and extradite the remaining five fugitives from the FBI's top ten list, it would demonstrate whether cooperation rates can sustain beyond current captures.",
-                  "es": "Si las autoridades mexicanas localizan y extraditan a los cinco fugitivos restantes de la lista de los diez más buscados del FBI, demostraría si las tasas de cooperación pueden sostenerse más allá de las capturas actuales.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": []
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40323081630",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "cfb4698f-3a8c-4895-8a68-34d5269c3b88",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.049402,
-            "accountedUSD": 0.023518,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8158,
-              "output_tokens": 3072,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "45f83bae-ae29-460b-bf58-b84bbbb1ebaf",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.019696,
-            "accountedUSD": 0.005301,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 4691,
-              "output_tokens": 122,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "4e86933f-74eb-490f-a8fe-c31e4440a445",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.040791,
-            "accountedUSD": 0.009275,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7600,
-              "output_tokens": 335,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-10-27",
       "slot": "morning",
       "candidateSignature": "e9381ec95fb727dec11a42c7f51a3dc9c0d49e412795c08f7454da70a74289ab",
@@ -9233,6 +8888,41 @@
           }
         ]
       }
+    },
+    {
+      "editorialDate": "2026-12-11",
+      "slot": "morning",
+      "candidateSignature": "f9fc0ffbc236688985440af40acf0d01b72752d3ec249853dee7ba2f64caa10f",
+      "state": "failed",
+      "startedAt": "2026-12-11T06:06:31.276Z",
+      "completedAt": "2026-12-11T06:06:39.764Z",
+      "calls": 0,
+      "costUSD": 0,
+      "artifactHash": "",
+      "reason": "ranking selected no exact-day development",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-11T06:06:31.276Z",
+        "aliveSources": 61,
+        "totalSources": 72,
+        "wireCount": 60,
+        "minimumAlive": 36,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "ascoa",
+          "gnews-politics",
+          "gnews-markets",
+          "gnews-ustr",
+          "datoz",
+          "insightcrime-mx",
+          "gnews-payments-rails",
+          "gnews-infra",
+          "gnews-ecommerce",
+          "dpl-news"
+        ]
+      },
+      "recoveries": []
     }
   ]
 }
