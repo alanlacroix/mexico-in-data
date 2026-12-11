@@ -8893,14 +8893,125 @@
       "editorialDate": "2026-12-11",
       "slot": "morning",
       "candidateSignature": "f9fc0ffbc236688985440af40acf0d01b72752d3ec249853dee7ba2f64caa10f",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-11T12:12:09.963Z",
-      "completedAt": "",
+      "completedAt": "2026-12-11T12:13:12.236Z",
       "calls": 2,
       "costUSD": 0.036415,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-6c53c96506f0: view: negation was introduced in Spanish; watch: invalid evidence references; watch: invalid repair evidence references | n-dc7af3c5df2d: background: negation was introduced in Spanish; watch: empty report text; watch: watch item has no observable next test; watch: Spanish translation is empty; watch: invalid rep",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-6c53c96506f0",
+          "reasons": [],
+          "fields": {
+            "view": {
+              "en": "Pension account holders cannot transact business on closure dates. Workers and retirees who need to access or modify their retirement accounts must plan around these suspended-operations days. Online services connecting to social security institutes will continue operating on working days.",
+              "es": "Los titulares de cuentas de pensión no pueden realizar transacciones en días de cierre. Los trabajadores y jubilados que necesitan acceder o modificar sus cuentas de retiro deben planificar alrededor de estos días de suspensión de operaciones. Los servicios en línea que se conectan con institutos de seguridad social continuarán operando en días hábiles.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-dc7af3c5df2d",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "Trump said Mexico has paid for the border wall through tariffs, taxes and compensation on imports. He stated the U.S. has achieved 18 months of zero border crossings and attributed this result to the wall. The president reiterated his campaign promise that Mexico would pay for the structure.",
+              "es": "Trump dijo que México ha pagado el muro fronterizo mediante aranceles, impuestos y compensaciones sobre importaciones. Declaró que Estados Unidos ha logrado 18 meses sin cruces fronterizos y atribuyó este resultado al muro. El presidente reiteró su promesa de campaña de que México pagaría la estructura.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-a0be3d1afaaf",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico's daily debt service jumps to 4,055 million pesos in 2027 budget",
+              "es": "El servicio diario de deuda de México salta a 4 mil 55 millones de pesos en 2027",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "numbers changed in Spanish",
+                "Spanish unsupported number: 55"
+              ]
+            },
+            "dek": {
+              "en": "Congress approved 1.480 trillion pesos in new borrowing for 2027, raising daily debt payments to 4,055 million pesos, up 195 percent from 1,374 million in 2018 and reaching 52.3 percent of projected GDP.",
+              "es": "El Congreso aprobó mil 480 mil millones de pesos en nuevo endeudamiento para 2027, elevando los pagos diarios de deuda a 4 mil 55 millones de pesos, aumento de 195 por ciento desde 1 mil 374 millones en 2018, y alcanza 52.3 por ciento del PIB proyectado.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 195",
+                "numbers changed in Spanish",
+                "Spanish unsupported numbers: 480, 55, 195, 374"
+              ]
+            },
+            "background": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "Spanish translation is empty"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-11T12:12:09.963Z",
         "aliveSources": 68,
