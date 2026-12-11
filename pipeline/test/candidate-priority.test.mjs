@@ -213,3 +213,16 @@ assert.equal(total(fallbackImportanceComponents({
 assert.ok(attentionSignal({ title: 'Congreso aprueba reforma a la Ley de Asociaciones Religiosas', tier: 1 }) >= 0,
   'consequential changes to religious-association policy remain eligible');
 console.log('candidate-priority tests: ok');
+
+// December 11: an annual pension-administrator closure calendar and rhetoric
+// crowded out actual economic releases before the bounded draft.
+const pensionClosure = {title:'Disposiciones de carácter general que señalan los días del año 2027 en los que las Administradoras de Fondos para el Retiro, Instituciones Públicas que realicen funciones similares, Sociedades de…',dek:'DOF · PODER EJECUTIVO SECRETARIA DE HACIENDA Y CREDITO PUBLICO',tier:1,url:'https://diariooficial.gob.mx/nota_detalle.php?codigo=5807406&fecha=11/12/2026'};
+const actualProductivity = {title:'Productividad repunta y se acerca a pico precovid',dek:'Creció 0.8% durante el tercer trimestre e hiló cuatro períodos al alza; del 2022 a la fecha ha repuntado 5%',tier:2,url:'https://eleconomista.com.mx/empresas/productividad-repunta-acerca-pico-precovid-20261211-848503.html'};
+const actualRegional = {title:'Centro y sur, las regiones con mayor crecimiento económico',dek:'De acuerdo con Banxico, la construcción fue el sector con el aumento más elevado en el tercer trimestre del año, con 2.9% en el centro.',tier:2};
+const borderRhetoric = {title:'México sí paga el muro fronterizo: Trump',dek:'Donald Trump aseguró que México ha pagado la construcción del muro fronterizo a través de los aranceles e impuestos aplicados por Washington a las importaciones mexicanas.',tier:2};
+assert.equal(attentionSignal(pensionClosure),-1,'routine annual closure calendar should stay on the wire, not displace national business news');
+assert.ok(attentionSignal({title:'Disposiciones de carácter general aplicables a las Administradoras de Fondos para el Retiro: reforma de inversiones'})>=0,'substantive pension regulation remains eligible');
+assert.equal(attentionSignal(actualProductivity),2,'periodic data needs assessment space before the candidate cap');
+assert.ok(total(fallbackImportanceComponents(actualProductivity))>total(fallbackImportanceComponents(borderRhetoric)), 'reported productivity with a quantified period should outrank bare political rhetoric');
+assert.ok(total(fallbackImportanceComponents(actualRegional))>total(fallbackImportanceComponents(borderRhetoric)), 'quantified regional activity release should receive business impact');
+assert.equal(fallbackImportanceComponents({title:'México: se estima que el crecimiento económico sea 2.0% el próximo trimestre',tier:2}).modelImpact,0,'forecast-only text is not an observed economic release');
