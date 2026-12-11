@@ -9080,14 +9080,104 @@
       "editorialDate": "2026-12-11",
       "slot": "noon",
       "candidateSignature": "a10779e5fa8070a02eb9699bddbdbeb00d74cc34ee05d95edcb0a818aab3eaa8",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-11T12:26:11.413Z",
-      "completedAt": "",
+      "completedAt": "2026-12-11T12:27:01.829Z",
       "calls": 2,
       "costUSD": 0.033954,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-6c53c96506f0: view: negation was introduced in Spanish; watch: invalid evidence references; watch: invalid repair evidence references | n-dc7af3c5df2d: dek: 50 words (cap 45); background: sheinbaum was dropped in Spanish; watch: invalid evidence references; watch: invalid repair evidence references | n-a0be3d1afaaf: headline:",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-6c53c96506f0",
+          "reasons": [],
+          "fields": {
+            "view": {
+              "en": "Pension fund members cannot transact business on those seven designated dates. Online services connecting social security institutes to fund operators must remain operational on days the institutes themselves work, ensuring continued access to retirement account information even when physical offices close.",
+              "es": "Los afiliados a fondos de pensiones no pueden realizar transacciones esos siete días designados. Los servicios en línea que conectan a los institutos de seguridad social con operadores de fondos deben permanecer operativos en días que los institutos trabajan, asegurando acceso continuo a la información de cuentas de retiro aun cuando oficinas físicas cierren.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-dc7af3c5df2d",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "The U.S. president stated on December 10 that tariff and tax revenue from Mexican goods exceeds the cost of the border barrier. He asserted the United States has had zero border crossings for 18 months and that Mexico has paid for the wall many times over through tariffs and compensation.",
+              "es": "El presidente estadounidense declaró el 10 de diciembre que los ingresos por aranceles e impuestos sobre bienes mexicanos superan el costo de la barrera fronteriza. Aseveró que Estados Unidos ha tenido cero cruces fronterizos durante 18 meses y que México ha pagado el muro muchas veces mediante aranceles y compensaciones.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "50 words (cap 45)"
+              ]
+            },
+            "background": {
+              "en": "Trump made these remarks during the FBI's National Academy graduation ceremony in Quantico, Virginia. He reiterated his campaign promise that Mexico would pay for a wall along the more than 3,000-kilometer border. The statement comes amid escalating bilateral tensions, as Mexican President Claudia Sheinbaum rejected claims by U.S.",
+              "es": "Trump hizo estas observaciones durante la ceremonia de graduación de la Academia Nacional del Buró Federal de Investigaciones en Quantico, Virginia. Reiteró su promesa de campaña de que México pagaría un muro a lo largo de la frontera de más de 3,000 kilómetros.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "sheinbaum was dropped in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-a0be3d1afaaf",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico authorized 1.48 trillion pesos in public debt for 2027, requiring 4,055 million daily.",
+              "es": "México autorizó 1.48 billones de pesos en deuda pública para 2027, requiriendo 4,055 millones diarios.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 1.48",
+                "Spanish unsupported number: 1.48"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-11T12:26:11.413Z",
         "aliveSources": 67,
