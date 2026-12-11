@@ -90,6 +90,14 @@ assert.match(workflow, /name: Preserve generated edition diagnostics\s+if:.*\s+c
   'diagnostic upload outages must not block an otherwise validated publication');
 assert.match(workflow, /github.event.workflow_run.conclusion == 'success'/);
 assert.match(workflow, /github.event.workflow_run.head_branch == 'main'/);
+// A skipped downstream run from a CF-Pages-Skip request previously entered
+// workflow-level concurrency and replaced a pending reviewed recovery writer.
+assert.doesNotMatch(workflow, /^concurrency:/m, 'only eligible edition jobs may enter the production writer queue');
+assert.match(workflow, /jobs:\s+edition:\s+if:[^\n]+\n(?:\s+#[^\n]+\n)*\s+concurrency:\s+group: mexico-brief-production-write\s+cancel-in-progress: false/, 'preserve the shared writer lock at eligible job scope');
+for (const writer of ['editorial-recovery.yml','approve-edition.yml']) {
+  assert.match(read('.github/workflows/'+writer), /group: mexico-brief-production-write\s+cancel-in-progress: false/, writer+' remains serialized with generation');
+}
+
 assert.match(workflow, /node pipeline\/publication-plan\.mjs/);
 assert.match(workflow, /cron: '20 12 \* \* \*'/);
 assert.match(workflow, /cron: '40 12 \* \* \*'/);

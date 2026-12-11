@@ -36,13 +36,15 @@ on:
 permissions:
   contents: write
 
-concurrency:
-  group: mexico-brief-production-write
-  cancel-in-progress: false
-
 jobs:
   edition:
     if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    # Skipped workflow_run jobs must not enter the writer queue and cancel a
+    # pending editorial-recovery request. Actual production writers still share
+    # exactly the same repository-wide concurrency group.
+    concurrency:
+      group: mexico-brief-production-write
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     # Absolute feed/article/model deadlines plus two bounded deploy verifications fit
     # under this ceiling. The old 15-minute cap could kill a correct recovery run.
