@@ -8893,17 +8893,17 @@
       "editorialDate": "2026-12-11",
       "slot": "morning",
       "candidateSignature": "f9fc0ffbc236688985440af40acf0d01b72752d3ec249853dee7ba2f64caa10f",
-      "state": "failed",
-      "startedAt": "2026-12-11T06:06:31.276Z",
-      "completedAt": "2026-12-11T06:06:39.764Z",
-      "calls": 0,
-      "costUSD": 0,
+      "state": "started",
+      "startedAt": "2026-12-11T12:12:09.963Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.052017,
       "artifactHash": "",
-      "reason": "ranking selected no exact-day development",
+      "reason": "",
       "diagnostics": [],
       "collection": {
-        "collectedAt": "2026-12-11T06:06:31.276Z",
-        "aliveSources": 61,
+        "collectedAt": "2026-12-11T12:12:09.963Z",
+        "aliveSources": 68,
         "totalSources": 72,
         "wireCount": 60,
         "minimumAlive": 36,
@@ -8911,18 +8911,35 @@
         "failedSourceIds": [
           "guardian-mx",
           "ascoa",
-          "gnews-politics",
-          "gnews-markets",
-          "gnews-ustr",
           "datoz",
-          "insightcrime-mx",
-          "gnews-payments-rails",
-          "gnews-infra",
-          "gnews-ecommerce",
-          "dpl-news"
+          "insightcrime-mx"
         ]
       },
-      "recoveries": []
+      "recoveries": [
+        {
+          "startedAt": "2026-12-11T06:06:31.276Z",
+          "completedAt": "2026-12-11T06:06:39.764Z",
+          "calls": 0,
+          "costUSD": 0,
+          "reason": "ranking selected no exact-day development",
+          "diagnostics": []
+        }
+      ],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "48780092182",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "9744b31a-eee4-4541-8403-af4b50d1dace",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.052017,
+            "accountedUSD": 0.052017,
+            "state": "reserved"
+          }
+        ]
+      }
     }
   ]
 }
