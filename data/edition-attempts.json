@@ -9018,75 +9018,83 @@
       "slot": "morning",
       "candidateSignature": "d8f32d1f439e59a632976ce2271dfd6bf65e0c69c92b2b780a9b20e8dbb6fc6d",
       "state": "failed",
-      "startedAt": "2026-12-12T06:05:53.656Z",
-      "completedAt": "2026-12-12T06:07:33.927Z",
+      "startedAt": "2026-12-12T12:06:58.918Z",
+      "completedAt": "2026-12-12T12:07:24.097Z",
       "calls": 2,
       "costUSD": 0.051262,
       "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-10432061eac1",
-          "reasons": [],
-          "fields": {
-            "background": {
-              "en": "Pemex began reducing crude exports at the end of 2021 under former President Andrés Manuel López Obrador's energy independence plan. Sheinbaum significantly accelerated that effort when she took office two years ago. By August, when global crude prices exceeded $94 per barrel, Pemex exports had fallen to a historic low of about 276,000 barrels daily.",
-              "es": "Pemex comenzó a reducir las exportaciones de crudo a finales de 2021 bajo el plan de independencia energética del expresidente Andrés Manuel López Obrador. Sheinbaum aceleró significativamente ese esfuerzo cuando asumió el cargo hace dos años. Para agosto, cuando los precios mundiales del crudo superaron $94 por barril, las exportaciones de Pemex habían caído a un mínimo histórico de aproximadamente 276,000 barriles diarios.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "proposal or draft described as a completed action"
-              ]
-            },
-            "watch": {
-              "en": "",
-              "es": "",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "empty report text",
-                "watch item has no observable next test",
-                "Spanish translation is empty"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-9fa2545db632",
-          "reasons": [],
-          "fields": {
-            "watch": {
-              "en": "",
-              "es": "",
-              "refs": [],
-              "reasons": [
-                "invalid evidence references",
-                "invalid repair evidence references"
-              ]
-            }
-          }
-        }
-      ],
+      "reason": "model budget preflight blocked: spent=0.0513, next-call reserve=0.0792, mandatory audit reserve=0.0790, daily limit=0.1935, monthly remaining=1.7152",
+      "diagnostics": [],
       "collection": {
-        "collectedAt": "2026-12-12T06:05:53.656Z",
-        "aliveSources": 67,
+        "collectedAt": "2026-12-12T12:06:58.918Z",
+        "aliveSources": 68,
         "totalSources": 72,
         "wireCount": 60,
         "minimumAlive": 36,
         "ok": true,
         "failedSourceIds": [
           "guardian-mx",
-          "mexico-business-news",
           "ascoa",
           "datoz",
           "insightcrime-mx"
         ]
       },
-      "recoveries": [],
+      "recoveries": [
+        {
+          "startedAt": "2026-12-12T06:05:53.656Z",
+          "completedAt": "2026-12-12T06:07:33.927Z",
+          "calls": 2,
+          "costUSD": 0.051262,
+          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+          "diagnostics": [
+            {
+              "stage": "deterministic",
+              "storyId": "n-10432061eac1",
+              "reasons": [],
+              "fields": {
+                "background": {
+                  "en": "Pemex began reducing crude exports at the end of 2021 under former President Andrés Manuel López Obrador's energy independence plan. Sheinbaum significantly accelerated that effort when she took office two years ago. By August, when global crude prices exceeded $94 per barrel, Pemex exports had fallen to a historic low of about 276,000 barrels daily.",
+                  "es": "Pemex comenzó a reducir las exportaciones de crudo a finales de 2021 bajo el plan de independencia energética del expresidente Andrés Manuel López Obrador. Sheinbaum aceleró significativamente ese esfuerzo cuando asumió el cargo hace dos años. Para agosto, cuando los precios mundiales del crudo superaron $94 por barril, las exportaciones de Pemex habían caído a un mínimo histórico de aproximadamente 276,000 barriles diarios.",
+                  "refs": [
+                    "article"
+                  ],
+                  "reasons": [
+                    "proposal or draft described as a completed action"
+                  ]
+                },
+                "watch": {
+                  "en": "",
+                  "es": "",
+                  "refs": [
+                    "article"
+                  ],
+                  "reasons": [
+                    "empty report text",
+                    "watch item has no observable next test",
+                    "Spanish translation is empty"
+                  ]
+                }
+              }
+            },
+            {
+              "stage": "deterministic",
+              "storyId": "n-9fa2545db632",
+              "reasons": [],
+              "fields": {
+                "watch": {
+                  "en": "",
+                  "es": "",
+                  "refs": [],
+                  "reasons": [
+                    "invalid evidence references",
+                    "invalid repair evidence references"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "modelAccounting": {
         "version": 1,
         "runId": "48939706047",
