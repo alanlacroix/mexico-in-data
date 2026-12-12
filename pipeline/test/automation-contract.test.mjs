@@ -104,9 +104,16 @@ assert.match(workflow, /cron: '40 12 \* \* \*'/);
 
 const { publicationPlan } = await import('../publication-plan.mjs');
 const date = '2026-09-30';
-const plan = (event, rows = [], extra = {}) => publicationPlan({event, date, attempts: {attempts: rows}, edition: {editorialDate:date,artifactHash:'current'}, ...extra});
+const plan = (event, rows = [], extra = {}) => publicationPlan({event, date, attempts: {attempts: rows}, edition: {editorialDate:date,artifactHash:'current'}, now:new Date('2026-09-30T12:20:00Z'), ...extra});
 const attempt = (state, extra = {}) => ({editorialDate: date, slot: 'morning', state, calls:0, costUSD:0, completedAt:`${date}T12:30:00Z`, artifactHash:'current', ...extra});
 assert.deepEqual(plan('schedule'), {run: true, slot: 'morning', retry: false});
+const midnight = {now:new Date('2026-09-30T06:05:42Z')};
+assert.deepEqual(plan('schedule', [], midnight), {run:false,slot:'morning',retry:false,early:true});
+assert.equal(plan('schedule', [attempt('failed')], midnight).run, false);
+assert.equal(plan('schedule', [attempt('published')], midnight).verify, true);
+assert.equal(plan('workflow_dispatch', [], midnight).run, true);
+assert.equal(plan('schedule', [], {now:new Date('2026-09-30T12:04:59Z')}).run, false);
+assert.equal(plan('schedule', [], {now:new Date('2026-09-30T12:05:00Z')}).run, true);
 assert.equal(plan('workflow_run').run, false, 'a code check alone never starts a new editorial attempt');
 assert.deepEqual(plan('workflow_run', [attempt('failed')]), {run: true, slot: 'morning', retry: true});
 assert.deepEqual(plan('schedule', [attempt('failed', {slot: 'noon'})]), {run: true, slot: 'noon', retry: true});
