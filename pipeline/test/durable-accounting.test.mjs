@@ -178,13 +178,13 @@ try {
   const attempts={attempts:[row]};
   recoverInterruptedAttempts(attempts,row.editorialDate,'102');
   assert.equal(row.state,'failed');assert.equal(row.costUSD,0.1);assert.equal(row.calls,1);
-  assert.equal(publicationPlan({event:'schedule',date:row.editorialDate,attempts}).retry,true);
+  assert.equal(publicationPlan({event:'schedule',date:row.editorialDate,attempts,now:new Date(row.editorialDate+'T12:20:00Z')}).retry,true);
   row.state='started';row.slot='noon';row.recoveries=[{}];
   recoverInterruptedAttempts(attempts,row.editorialDate,'103');
-  assert.throws(()=>publicationPlan({event:'schedule',date:row.editorialDate,attempts}),/Unsettled edition accounting requires diagnosis/);
+  assert.throws(()=>publicationPlan({event:'schedule',date:row.editorialDate,attempts,now:new Date(row.editorialDate+'T12:20:00Z')}),/Unsettled edition accounting requires diagnosis/);
   row.state='started';delete row.modelAccounting;
   recoverInterruptedAttempts(attempts,row.editorialDate,'104');assert.equal(row.state,'started');
-  assert.throws(()=>publicationPlan({event:'schedule',date:row.editorialDate,attempts}),/diagnosis/);
+  assert.throws(()=>publicationPlan({event:'schedule',date:row.editorialDate,attempts,now:new Date(row.editorialDate+'T12:20:00Z')}),/diagnosis/);
 
   const strictRow={editorialDate:'2026-09-30',slot:'morning',state:'failed',calls:1,costUSD:0.1,
     modelAccounting:{version:1,receipts:[{id:'call-1',state:'reserved',reservedUSD:0.1,accountedUSD:0.1}]}};
