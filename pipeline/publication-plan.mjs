@@ -28,11 +28,16 @@ export function recoverInterruptedAttempts(attempts, date, runId, runAttempt = '
   return attempts;
 }
 
-export function morningCollectionWindow(now = new Date()) {
+function mexicoCityMinute(now) {
   const parts = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(now);
-  const minutes = Number(parts.find(part => part.type === 'hour').value) * 60
+  return Number(parts.find(part => part.type === 'hour').value) * 60
     + Number(parts.find(part => part.type === 'minute').value);
-  return minutes >= 6 * 60 + 5 && minutes <= 6 * 60 + 45;
+}
+
+const FIRST_MORNING_MINUTE = 6 * 60 + 5;
+export function morningCollectionWindow(now = new Date()) {
+  const minutes = mexicoCityMinute(now);
+  return minutes >= FIRST_MORNING_MINUTE && minutes <= 6 * 60 + 45;
 }
 
 // A repeat trigger may acknowledge a known failure, never hide unknown charges.
@@ -64,7 +69,7 @@ export function validateRetainedEdition(edition, withdrawals) {
   }
 }
 
-export function publicationPlan({ event, workflow = '', date, attempts, slot = 'morning', retry = false, edition, publicationRequest, editorialReceipt, withdrawals = { schemaVersion: 1, withdrawals: [] }, now = new Date() }) {
+function selectPublicationPlan({ event, workflow = '', date, attempts, slot = 'morning', retry = false, edition, publicationRequest, editorialReceipt, withdrawals = { schemaVersion: 1, withdrawals: [] }, now = new Date() }) {
   const collectionTrigger = event === 'workflow_run' && workflow === 'collect-news';
   if (collectionTrigger && (!morningCollectionWindow(now) || newsDay.editorialDay(now) !== date)) {
     return { run: false, slot: 'morning', retry: false };
@@ -121,6 +126,18 @@ export function publicationPlan({ event, workflow = '', date, attempts, slot = '
   return { run: event === 'schedule' || event === 'push' || collectionTrigger, slot, retry: false };
 }
 
+export function publicationPlan(args) {
+  const now = args.now || new Date();
+  const plan = selectPublicationPlan({ ...args, now });
+  // The schedule can arrive shortly after local midnight. Keep verification
+  // and accounting decisions intact, but never start an automatic paid run
+  // before the morning source window.
+  if (plan.run && args.event === 'schedule' && mexicoCityMinute(now) < FIRST_MORNING_MINUTE) {
+    return { run: false, slot: plan.slot, retry: false, early: true };
+  }
+  return plan;
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const data = new URL('../data/edition-attempts.json', import.meta.url);
   const now = new Date();
@@ -146,6 +163,7 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
     slot: process.env.REQUESTED_SLOT || 'morning', retry: process.env.REQUESTED_RECOVERY === 'true',
   });
   const output = `run=${plan.run}\nslot=${plan.slot}\nretry=${plan.retry ? '1' : '0'}\nverify=${Boolean(plan.verify)}\nheld=${Boolean(plan.held)}\neditorial_date=${edition.editorialDate}\nartifact_hash=${edition.artifactHash}\nrequested_date=${date}\n`;
+  if (plan.early) console.log('Timed trigger arrived before 06:05 Mexico City; no generation or model spend.');
   if (plan.held) {
     validateRetainedEdition(edition, withdrawals);
     const message = `Publication held for ${date}: ${plan.reason}. Last-good edition ${edition.editorialDate} retained; no new publication or model spend.`;
