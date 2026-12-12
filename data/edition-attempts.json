@@ -2,227 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-27",
-      "slot": "morning",
-      "candidateSignature": "e9381ec95fb727dec11a42c7f51a3dc9c0d49e412795c08f7454da70a74289ab",
-      "state": "failed",
-      "startedAt": "2026-10-27T12:09:57.169Z",
-      "completedAt": "2026-10-27T12:10:51.359Z",
-      "calls": 4,
-      "costUSD": 0.067727,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-837ee34b1a9e",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "Pemsa reported third quarter 2026 revenue of 55.4 million dollars and Ebitda of 14.7 million dollars after restarting four platforms that had been idled by Pemex nonpayment, yet sales remain 68.9 percent below 2024 levels.",
-              "es": "Pemsa reportó ingresos del tercer trimestre de 2026 de 55.4 millones de dólares y Ebitda de 14.7 millones de dólares tras reiniciar cuatro plataformas que habían sido paralizadas por falta de pago de Pemex, pero las ventas permanecen 68.9 por ciento por debajo de niveles de 2024.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported numbers: 2026, 55.4, 14.7, 68.9, 2024",
-                "Spanish unsupported numbers: 2026, 55.4, 14.7, 68.9, 2024"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-27T12:09:57.169Z",
-        "aliveSources": 70,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-27T12:08:23.802Z",
-          "completedAt": "2026-10-27T12:09:39.839Z",
-          "calls": 2,
-          "costUSD": 0.035048,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-4e3857f057f5",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-837ee34b1a9e",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "The United States collected 14 thousand 439 million dollars in tariffs on Mexican imports from January through August 2026, representing 8.3 percent of 173 thousand 500 million dollars in total U.S. tariff revenue during that period.",
-                  "es": "Estados Unidos recaudó 14 mil 439 millones de dólares en aranceles sobre importaciones mexicanas de enero a agosto de 2026, representando 8.3 por ciento de 173 mil 500 millones de dólares en ingresos arancelarios estadounidenses totales en ese período.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported number: 2026",
-                    "Spanish unsupported number: 2026"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40501487089",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "872bfff7-5161-4db3-9709-dd1bd92b65ef",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.051172,
-            "accountedUSD": 0.022023,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8828,
-              "output_tokens": 2639,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "76cc684c-a365-467e-b596-26223ade8c80",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.042218,
-            "accountedUSD": 0.013025,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9985,
-              "output_tokens": 608,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "7f8645ec-f2ed-4f70-8758-6bc5f269842d",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.051254,
-            "accountedUSD": 0.02348,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8850,
-              "output_tokens": 2926,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "000e68ae-98f3-4879-b209-adba68b92507",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.029003,
-            "accountedUSD": 0.009199,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6744,
-              "output_tokens": 491,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-27",
-      "slot": "noon",
-      "candidateSignature": "e9381ec95fb727dec11a42c7f51a3dc9c0d49e412795c08f7454da70a74289ab",
-      "state": "failed",
-      "startedAt": "2026-10-27T12:13:39.877Z",
-      "completedAt": "2026-10-27T12:13:48.085Z",
-      "calls": 1,
-      "costUSD": 0.021303,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.0890 + 0.0516 > 0.1935)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-27T12:13:39.877Z",
-        "aliveSources": 70,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-27T12:12:37.814Z",
-          "completedAt": "2026-10-27T12:13:17.890Z",
-          "calls": 1,
-          "costUSD": 0.021303,
-          "reason": "daily model budget would be exceeded (0.0890 + 0.0461 > 0.1935)",
-          "diagnostics": []
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40501944541",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "6340bf40-b149-48c5-8525-8c9118a3ce43",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.051172,
-            "accountedUSD": 0.021303,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8828,
-              "output_tokens": 2495,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-10-28",
       "slot": "morning",
       "candidateSignature": "db13267ede2d71d97edfd0e02e053461a3e8ad2a7fd2326855535ee1a4287c56",
@@ -9230,6 +9009,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-12",
+      "slot": "morning",
+      "candidateSignature": "d8f32d1f439e59a632976ce2271dfd6bf65e0c69c92b2b780a9b20e8dbb6fc6d",
+      "state": "started",
+      "startedAt": "2026-12-12T06:05:53.656Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.078752,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-12T06:05:53.656Z",
+        "aliveSources": 67,
+        "totalSources": 72,
+        "wireCount": 60,
+        "minimumAlive": 36,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "mexico-business-news",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "48939706047",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "5a366f9a-cd1d-47f4-b99a-3c3dded2d801",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.078752,
+            "accountedUSD": 0.078752,
+            "state": "reserved"
           }
         ]
       }
