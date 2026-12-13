@@ -2,320 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-28",
-      "slot": "morning",
-      "candidateSignature": "db13267ede2d71d97edfd0e02e053461a3e8ad2a7fd2326855535ee1a4287c56",
-      "state": "failed",
-      "startedAt": "2026-10-28T12:09:41.410Z",
-      "completedAt": "2026-10-28T12:10:48.559Z",
-      "calls": 4,
-      "costUSD": 0.078279,
-      "artifactHash": "",
-      "reason": "all story drafts failed the deterministic evidence gate: n-de4a2ef95cc6: headline: unsupported number: 77797; headline: numbers changed in Spanish; dek: unsupported number: 627194; dek: numbers changed in Spanish | n-ccc678b8780c: background: negation was introduced in Spanish; background: needs an independent source when one is available | n-a0f8f1bb1203: background: proposal or draf",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-de4a2ef95cc6",
-          "reasons": [],
-          "fields": {
-            "headline": {
-              "en": "Mexican exports surge 37.8% in September to 77,797 million dollars",
-              "es": "Exportaciones mexicanas se disparan 37.8% en septiembre a 77 mil 797 millones de dólares",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported number: 77797",
-                "numbers changed in Spanish"
-              ]
-            },
-            "dek": {
-              "en": "Non-automotive manufacturing exports jumped 53% annually and represented 74.1% of total manufacturing output. Mexico's third-quarter exports reached a record 627,194 million dollars through September, up 30.3% from 2010.",
-              "es": "Las exportaciones de manufactura no automotriz se dispararon 53% anual y representaron 74.1% de la producción manufacturera total. Las exportaciones del tercer trimestre de México alcanzaron un récord de 627 mil 194 millones de dólares hasta septiembre, con alza de 30.3% desde 2010.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported number: 627194",
-                "numbers changed in Spanish"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-ccc678b8780c",
-          "reasons": [],
-          "fields": {
-            "background": {
-              "en": "Shayna Feinman, age 38, was reported missing in rural Yavapai County, Arizona in March 2024 after failing to arrive at an acquaintance's home. Her car was found abandoned nearby with her wallet and identification inside, and her cellphone was recovered on nearby land.",
-              "es": "Shayna Feinman, de 38 años, fue reportada desaparecida en el condado rural de Yavapai, Arizona en marzo de 2024 después de no llegar a casa de un conocido. Su auto fue encontrado abandonado cerca con su cartera e identificación adentro, y su teléfono celular fue recuperado en tierra cercana.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "negation was introduced in Spanish",
-                "needs an independent source when one is available"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-a0f8f1bb1203",
-          "reasons": [],
-          "fields": {
-            "background": {
-              "en": "Mexico City's tourism promotion fund director proposed eliminating cash at hotels as part of the federal Digital Economy Law, which will expand digital payments starting with gas stations and toll booths. The secretariat of finance will define which other sectors adopt the measure.",
-              "es": "El director del fondo de promoción turística de la Ciudad de México propuso eliminar efectivo en hoteles como parte de la Ley de Economía Digital federal, que expandirá pagos digitales comenzando con gasolineras y casetas de peaje. La secretaría de finanzas definirá qué otros sectores adoptan la medida.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "proposal or draft described as a completed action"
-              ]
-            },
-            "view": {
-              "en": "Cash-free hotel payments would make lodging tax collection more transparent and prevent income underreporting. Hotels already identify guests and process transactions digitally, making implementation easier than for smaller merchants.",
-              "es": "Los pagos sin efectivo en hoteles harían la recaudación del impuesto sobre hospedaje más transparente y prevendrían el subregistro de ingresos. Los hoteles ya identifican huéspedes y procesan transacciones digitalmente, haciendo la implementación más fácil que para comercios más pequeños.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "negation was introduced in Spanish"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-28T12:09:41.410Z",
-        "aliveSources": 70,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-28T12:07:50.924Z",
-          "completedAt": "2026-10-28T12:09:26.271Z",
-          "calls": 2,
-          "costUSD": 0.039422,
-          "reason": "all story drafts failed the deterministic evidence gate: n-de4a2ef95cc6: watch: watch item is grammatically incomplete | n-ccc678b8780c: view: proposal or draft described as a completed action; watch: watch item is grammatically incomplete; background: needs an independent source when one is available | n-a0f8f1bb1203: watch: proposal or draft described as a completed action; watch: w",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-de4a2ef95cc6",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "If the United States and Mexico reach a new T-MEC agreement on steel, aluminum and automotive rules of origin, whether Mexico's export growth accelerates or slows will test whether the boom depends on sustained US demand or bilateral trade friction.",
-                  "es": "Si Estados Unidos y México alcanzan un nuevo acuerdo del T-MEC sobre acero, aluminio y reglas de origen automotriz, ya sea que el crecimiento de exportaciones de México se acelere o se desacelere probará si el auge depende de demanda estadounidense sostenida o fricción comercial bilateral.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "watch item is grammatically incomplete"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-ccc678b8780c",
-              "reasons": [],
-              "fields": {
-                "background": {
-                  "en": "Shayna Feinman, age 38, disappeared in rural Yavapai County, Arizona in March 2024 while walking to an acquaintance's home. Her car was found abandoned with her wallet and identification inside, and her cellphone was recovered on nearby land.",
-                  "es": "Shayna Feinman, de 38 años, desapareció en el condado rural de Yavapai, Arizona en marzo de 2024 mientras caminaba hacia la casa de un conocido. Su coche fue encontrado abandonado con su cartera e identificación adentro, y su teléfono celular fue recuperado en tierras cercanas.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "needs an independent source when one is available"
-                  ]
-                },
-                "view": {
-                  "en": "The case shows how unconfirmed social media reports and premature official statements can create false hope. The Yavapai County Sheriff's Office confirmed using physical evidence Tuesday that the woman located in Tijuana was not Feinman.",
-                  "es": "El caso muestra cómo reportes no confirmados en redes sociales y declaraciones oficiales prematuras pueden crear falsas esperanzas. La Oficina del Sheriff del Condado de Yavapai confirmó utilizando evidencia física el martes que la mujer localizada en Tijuana no era Feinman.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "proposal or draft described as a completed action"
-                  ]
-                },
-                "watch": {
-                  "en": "If Yavapai County authorities recover new physical evidence or locate additional witnesses, whether such findings narrow the search for Feinman or clarify her status will indicate the direction of the ongoing investigation.",
-                  "es": "Si las autoridades del Condado de Yavapai recuperan nueva evidencia física o localizan testigos adicionales, ya sea que tales hallazgos cierren la búsqueda de Feinman o aclaren su situación indicará la dirección de la investigación en curso.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "watch item is grammatically incomplete"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-a0f8f1bb1203",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "If Mexico's finance ministry formally designates hotels as required Digital Economy Law participants by end of 2026, whether hotels meet implementation deadlines and whether lodging sector tax revenue increases will test whether cashless mandates effectively reduce evasion.",
-                  "es": "Si la secretaría de hacienda de México designa formalmente hoteles como participantes requeridos de la Ley de Economía Digital antes de fin de 2026, ya sea que hoteles cumplan plazos de implementación e ingresos fiscales del sector hospedaje aumenten probará si mandatos sin efectivo reducen efectivamente la evasión.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "proposal or draft described as a completed action",
-                    "watch item is grammatically incomplete",
-                    "negation was introduced in Spanish"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40685384833",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "0928f652-0362-40ca-bfe4-1bb288254ce7",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.0507,
-            "accountedUSD": 0.022454,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8199,
-              "output_tokens": 2851,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "2c785572-2400-421f-94b8-9d8ef0d396df",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.053613,
-            "accountedUSD": 0.016968,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10698,
-              "output_tokens": 1254,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "7e18511c-79bb-4260-8507-f21b47e4d6e5",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.050781,
-            "accountedUSD": 0.023536,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8221,
-              "output_tokens": 3063,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "c99c89c7-59ec-4e64-ae6e-4fefd1f097a7",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.047806,
-            "accountedUSD": 0.015321,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10331,
-              "output_tokens": 998,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-10-28",
-      "slot": "noon",
-      "candidateSignature": "4cff0fe241bf1475914aef3c3519ad94aa619721f97e69e9358882b87a3c0a9f",
-      "state": "failed",
-      "startedAt": "2026-10-28T12:15:04.815Z",
-      "completedAt": "2026-10-28T12:15:23.159Z",
-      "calls": 1,
-      "costUSD": 0.019994,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.0983 + 0.0512 > 0.1935)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-28T12:15:04.815Z",
-        "aliveSources": 69,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "energiaadebate",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-28T12:13:59.521Z",
-          "completedAt": "2026-10-28T12:14:42.966Z",
-          "calls": 1,
-          "costUSD": 0.019994,
-          "reason": "daily model budget would be exceeded (0.0983 + 0.0464 > 0.1935)",
-          "diagnostics": []
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40686089850",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "6a1019ea-af0a-49e3-b8a3-58b8075b88b6",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.0507,
-            "accountedUSD": 0.019994,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8199,
-              "output_tokens": 2359,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-10-29",
       "slot": "morning",
       "candidateSignature": "809e1f03a81cf9acc760ab46faa6d8890d01cfc5ec74b425751324c38e895e6d",
@@ -9131,6 +8817,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-13",
+      "slot": "morning",
+      "candidateSignature": "a26abe44f71c306c1cf9c5324e1ff39ec88ba2c9b0ab76cb45561b38bfd36b8a",
+      "state": "started",
+      "startedAt": "2026-12-13T12:16:06.521Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.06672,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-13T12:16:06.521Z",
+        "aliveSources": 68,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "mexico-business-news",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "49108343085",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "f9281435-e9c0-4213-adb9-a6926704f90b",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.06672,
+            "accountedUSD": 0.06672,
+            "state": "reserved"
           }
         ]
       }
