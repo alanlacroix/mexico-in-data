@@ -8689,14 +8689,31 @@
       "editorialDate": "2026-12-14",
       "slot": "morning",
       "candidateSignature": "18a83da867f6b8fb058cb4d725c32903139f09f043e34ff1c60b67c593deb4f0",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-14T12:15:16.128Z",
-      "completedAt": "",
+      "completedAt": "2026-12-14T12:16:24.052Z",
       "calls": 2,
       "costUSD": 0.033344,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-c657b35a9df8",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-14T12:15:16.128Z",
         "aliveSources": 65,
