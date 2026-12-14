@@ -2,226 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-29",
-      "slot": "morning",
-      "candidateSignature": "809e1f03a81cf9acc760ab46faa6d8890d01cfc5ec74b425751324c38e895e6d",
-      "state": "published",
-      "startedAt": "2026-10-29T12:09:11.308Z",
-      "completedAt": "2026-10-29T12:27:47Z",
-      "calls": 5,
-      "costUSD": 0.090997,
-      "artifactHash": "506061cf270f4ddae999fc976e4a3e67bf9b1990f607113e96b182c85ac89774",
-      "reason": "Independently audited curated recovery after release rejection; no additional provider calls",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-10-29T12:09:11.308Z",
-        "aliveSources": 70,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-29T12:07:20.195Z",
-          "completedAt": "2026-10-29T12:08:52.577Z",
-          "calls": 2,
-          "costUSD": 0.042493,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-0e8e1085399f",
-              "reasons": [],
-              "fields": {
-                "view": {
-                  "en": "The permit requirement lets government track and channel investment into new automotive assembly capacity. By conditioning tariff-free access on prior approval, policymakers aim to direct production lines toward new or expanded facilities rather than allowing unrestricted duty savings to existing operations.",
-                  "es": "El requisito de permiso permite al gobierno rastrear y canalizar inversión hacia capacidad nueva de ensamble automotriz. Al condicionar el acceso libre de aranceles a aprobación previa, los formuladores de política buscan dirigir líneas de producción hacia instalaciones nuevas o expandidas en lugar de permitir ahorros de aranceles sin restricciones en operaciones existentes.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "negation was introduced in Spanish"
-                  ]
-                },
-                "watch": {
-                  "en": "If the government approves permits for assembly plants announced after October 13, whether new production lines begin construction and component imports increase within 12 months would confirm the incentive attracts or expands capacity rather than merely reducing costs for existing operations.",
-                  "es": "Si el gobierno aprueba permisos para plantas de ensamble anunciadas después del 13 de octubre, si las nuevas líneas de producción comienzan construcción e importaciones de componentes aumentan dentro de 12 meses confirmaría que el incentivo atrae o expande capacidad en lugar de meramente reducir costos para operaciones existentes.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "watch item is grammatically incomplete"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-5eef51168d7e",
-              "reasons": [],
-              "fields": {
-                "background": {
-                  "en": "Guadalajara's metro area has suffered service disruptions and contamination of drinking water sources. The first aqueduct runs 42 kilometers from Santa Cruz pump station to a tank at Cerro del Cuatro with capacity for 8,000 liters per second and costs 9,300 million pesos.",
-                  "es": "El área metropolitana de Guadalajara ha sufrido interrupciones de servicio y contaminación de fuentes de agua potable. El primer acueducto corre 42 kilómetros desde la planta de bombeo de Santa Cruz hasta un tanque en Cerro del Cuatro con capacidad de 8,000 litros por segundo y cuesta 9,300 millones de pesos.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "needs an independent source when one is available"
-                  ]
-                },
-                "view": {
-                  "en": "The infrastructure expansion addresses water stress affecting industrial output and household service in Mexico's second-largest metro region. Public operation by the state water utility avoids private-sector overhead but depends on sustained maintenance funding and tariff discipline to succeed.",
-                  "es": "La expansión de infraestructura aborda estrés hídrico que afecta la producción industrial y el servicio doméstico en la segunda región metropolitana más grande de México. La operación pública a cargo del organismo operador estatal evita sobrecostos del sector privado pero depende del financiamiento de mantenimiento sostenido y disciplina tarifaria para tener éxito.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported evidence qualifier: largest"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "40870790419",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "a7a9c2ae-be8e-42ff-a6cc-c7d0316d19b3",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.066155,
-            "accountedUSD": 0.027689,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 13749,
-              "output_tokens": 2788,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "eba54023-fb17-46ca-ac55-e47b572b6175",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.043971,
-            "accountedUSD": 0.014804,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9769,
-              "output_tokens": 1007,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "891f9ebd-8b34-40d1-8c13-e1e6c0c4145e",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.066236,
-            "accountedUSD": 0.029246,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 13771,
-              "output_tokens": 3095,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "cabb1a75-f6f5-4fc3-b880-222cd33e2ccc",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.020061,
-            "accountedUSD": 0.005722,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 4522,
-              "output_tokens": 240,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "b4ff4fb8-6574-4247-a188-f6f93b87ae3b",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.057801,
-            "accountedUSD": 0.013536,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 13306,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      },
-      "releaseFailures": [
-        {
-          "failedAt": "2026-10-29T12:10:36.961Z",
-          "artifactHash": "0fc1fe70001f08171ae5d6556c67629758fcd41b18d6defc535a94af7e4662dc",
-          "reason": "Exact site release validation failed; the last good public edition was retained",
-          "previousReason": "",
-          "diagnostics": []
-        }
-      ],
-      "heldEdition": {
-        "schemaVersion": 1,
-        "reason": "release-gate-failure",
-        "editorialDate": "2026-10-29",
-        "slot": "morning",
-        "artifactHash": "0fc1fe70001f08171ae5d6556c67629758fcd41b18d6defc535a94af7e4662dc",
-        "candidateSignature": "809e1f03a81cf9acc760ab46faa6d8890d01cfc5ec74b425751324c38e895e6d",
-        "generatedAt": "2026-10-29T12:09:11.308Z",
-        "generationCompletedAt": "2026-10-29T12:10:21.512Z",
-        "generationCalls": 5,
-        "generationCostUSD": 0.090997,
-        "heldAt": "2026-10-29T12:10:36.961Z",
-        "workflowRunId": "40870790419",
-        "workflowRunAttempt": "1"
-      },
-      "manualRecovery": {
-        "reviewedAt": "2026-10-29T12:26:48Z",
-        "method": "Independent field-by-field source and translation review, unchanged cited-evidence and public-edition validation, with exact artifact and review binding",
-        "artifactHash": "506061cf270f4ddae999fc976e4a3e67bf9b1990f607113e96b182c85ac89774",
-        "draftSHA256": "3640c947dbab56790db99271ab8d94a6e5a2681cedef28cf54db96a15399708a",
-        "auditSHA256": "3d5ad03a373e8842cf696a9b0d186349163d5b86ae047f067817a3eb86059a19",
-        "deterministicReviewSHA256": "e0e49bcaa973b941f8055f80f3920721168b6823243024688e322e7f3990f81d",
-        "sourceEvidenceSHA256": "7b5adabd7036f4fe6c979855856a63c397a567bd700967e650f77fc5d185542a",
-        "priorState": "failed",
-        "priorFailure": "Exact site release validation failed; the last good public edition was retained",
-        "priorDiagnostics": [],
-        "priorCompletedAt": "2026-10-29T12:10:21.512Z",
-        "priorArtifactHash": "",
-        "heldArtifactHash": "0fc1fe70001f08171ae5d6556c67629758fcd41b18d6defc535a94af7e4662dc",
-        "sourceProvenance": "Retained complete official DOF evidence for the two legal orders, with independent official indexed publication corroboration; freshly opened original El Economista reporting for Guadalajara water works. Full legal pages could not be freshly reopened. Original source dates and lead URLs retained.",
-        "generationProvenance": "Operator-curated recovery; zero additional provider generation or audit calls. All prior five calls, 0.090997 USD, five receipts, one paid recovery, held candidate and release-failure history retained. The original automated audit is not approval of these corrected bytes.",
-        "readerCopySHA256": "a1dd1f85042289d1e851e33e7c3088e1d07bc7a99e78e1b8a9d3f9c875a9e72c",
-        "renderedReviewScope": "Actual EN/ES homepage template text: 24 displayed headline, dek, background and view fields match the audited artifact. Six watch fields remain source-audited in the artifact and intentionally hidden by the preexisting optional-margin presentation contract."
-      }
-    },
-    {
       "editorialDate": "2026-10-30",
       "slot": "morning",
       "candidateSignature": "6ce93e7dfb34b91405e121118ce9d26b664e44782dbf7b2d1fac39106775851c",
@@ -8901,6 +8681,53 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-14",
+      "slot": "morning",
+      "candidateSignature": "18a83da867f6b8fb058cb4d725c32903139f09f043e34ff1c60b67c593deb4f0",
+      "state": "started",
+      "startedAt": "2026-12-14T12:15:16.128Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.049427,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-14T12:15:16.128Z",
+        "aliveSources": 65,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "elfin-mercados",
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx",
+          "gnews-merchant-crime",
+          "m4ec-mx",
+          "gcma"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "49283804329",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "155e7a36-4424-45e5-adbf-f6eff9436fa2",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.049427,
+            "accountedUSD": 0.049427,
+            "state": "reserved"
           }
         ]
       }
