@@ -8545,14 +8545,96 @@
       "editorialDate": "2026-12-15",
       "slot": "morning",
       "candidateSignature": "1829dc081b959387e5a3212e6a57edf5cf0f428c9669191eb5d91c516e226747",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-15T12:16:57.825Z",
-      "completedAt": "",
+      "completedAt": "2026-12-15T12:18:15.455Z",
       "calls": 4,
       "costUSD": 0.07817,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-c99ae6b7fa0a: dek: negation was introduced in Spanish; background: negation was introduced in Spanish; view: unsupported evidence qualifier: largest | n-91466ed4f96f: view: proposal or uncertainty became final in Spanish | n-0b7a26991dc6: headline: hacienda was introduced in Spanish; background: hacienda was introduced in Span",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-c99ae6b7fa0a",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "Trump attributed U.S. economic power to tariffs while Xi countered that protectionism cannot create new industries or jobs. The two leaders held their fourth meeting this year as a tariff truce between the world's largest economies expires next month.",
+              "es": "Trump atribuyó el poderío económico de Estados Unidos a los aranceles, mientras Xi respondió que el proteccionismo no puede crear nuevas industrias ni empleos. Los dos líderes sostuvieron su cuarto encuentro del año mientras la tregua arancelaria entre las dos mayores economías vence el próximo mes.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "background": {
+              "en": "Trump told leaders to adopt growth policies and praised tariffs as sources of U.S. strength. Xi, seated immediately to Trump's right, responded that protectionism cannot create industries or jobs and that tariff-free trade is fundamental to a healthy global economy. Trump praised Xi as amazing during the event.",
+              "es": "Trump exhortó a los líderes a adoptar políticas de crecimiento y elogió los aranceles como fuentes de fortaleza estadounidense. Xi, sentado inmediatamente a la derecha de Trump, respondió que el proteccionismo no puede crear industrias ni empleos y que el comercio sin trabas es fundamental para una economía mundial sana. Trump calificó a Xi de asombroso durante el evento.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "view": {
+              "en": "The clash highlights how tense the truce remains between the two largest economies with sharply different tariff philosophies. Canada and Mexico are negotiating separate tariff relief deals with the Trump administration ahead of a formal review of their three-country trade agreement, the USMCA.",
+              "es": "El choque subraya cuán tensa sigue siendo la tregua entre las dos mayores economías con filosofías arancelarias muy distintas. Canadá y México negocian por separado acuerdos de alivio arancelario con la administración Trump antes de revisar formalmente su tratado comercial tripartita, el T-MEC.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported evidence qualifier: largest"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-91466ed4f96f",
+          "reasons": [],
+          "fields": {
+            "view": {
+              "en": "Consultant Ansley expects little interest in a provisional agreement before the 2027 review. The base case assumes Section 232 tariffs remain in place and the USTR proposes measures under Section 301. A key question is whether eventual measures will exempt goods meeting the treaty's rules of origin.",
+              "es": "La consultora Ansley espera poco interés en alcanzar un acuerdo provisional antes de la revisión de 2027. El escenario base contempla que se mantengan los aranceles de la Sección 232 y que la USTR proponga medidas bajo la Sección 301. Una pregunta clave es si las eventuales medidas prevendrán una excepción para los bienes que cumplen las reglas de origen del tratado.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or uncertainty became final in Spanish"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-0b7a26991dc6",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico's public debt rises 30 percentage points of GDP in 26 years under 10 finance secretaries",
+              "es": "Deuda pública de México sube 30 puntos del PIB en 26 años bajo 10 secretarios de Hacienda",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "hacienda was introduced in Spanish"
+              ]
+            },
+            "background": {
+              "en": "From 2000 to December 2026, five Mexican presidents and ten finance secretaries have held office. During Felipe Calderón's presidency from 2006 to 2012, debt rose fastest, jumping from 17.9% to 32.4% of GDP, driven by the 2008 financial crisis, peso depreciation, and increased external debt.",
+              "es": "De 2000 a diciembre de 2026, cinco presidentes mexicanos y diez secretarios de Hacienda han ocupado el cargo. Durante la presidencia de Felipe Calderón de 2006 a 2012, la deuda se elevó más rápidamente, saltando de 17.9% a 32.4% del PIB, impulsada por la crisis financiera de 2008, depreciación del peso y aumento de deuda externa.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "hacienda was introduced in Spanish"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-15T12:16:57.825Z",
         "aliveSources": 64,
