@@ -339,3 +339,19 @@ for (const [english, spanish, expected] of [
   ['Exports rose without support.', 'Las exportaciones subieron.', /negation/],
   ['Exports rose.', 'Las exportaciones subieron sin apoyo.', /negation/],
 ]) assert.ok(bilingualFidelityFlags({ english, spanish }).some(flag => expected.test(flag)), english);
+
+// December 15: "cannot" is already an explicit negative, and "bajo la
+// Sección 301" is a legal reference rather than a decrease.
+for (const [english, spanish] of [
+  ['Xi said protectionism cannot create jobs.', 'Xi dijo que el proteccionismo no puede crear empleos.'],
+  ['The finding raises the risk of tariffs under Section 301.',
+    'La conclusión elevó el riesgo de aranceles bajo la Sección 301.'],
+  ['The finding raises the threat of new duties under Section 301.',
+    'La conclusión aumenta la amenaza de nuevos gravámenes bajo la Sección 301.'],
+]) assert.deepEqual(bilingualFidelityFlags({ english, spanish }), []);
+for (const [english, spanish, flag] of [
+  ['Xi said protectionism cannot create jobs.', 'Xi dijo que el proteccionismo puede crear empleos.', /negation was dropped/],
+  ['Xi said protectionism can create jobs.', 'Xi dijo que el proteccionismo no puede crear empleos.', /negation was introduced/],
+  ['The risk of new duties under Section 301 rose.', 'El riesgo de nuevos gravámenes bajo la Sección 301 bajó.', /direction reversed/],
+  ['Revenue rose.', 'Los ingresos bajaron.', /direction reversed/],
+]) assert.ok(bilingualFidelityFlags({ english, spanish }).some(reason => flag.test(reason)));
