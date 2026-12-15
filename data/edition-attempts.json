@@ -8545,14 +8545,32 @@
       "editorialDate": "2026-12-15",
       "slot": "morning",
       "candidateSignature": "1829dc081b959387e5a3212e6a57edf5cf0f428c9669191eb5d91c516e226747",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-15T12:15:19.990Z",
-      "completedAt": "",
+      "completedAt": "2026-12-15T12:16:31.463Z",
       "calls": 2,
       "costUSD": 0.03471,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-ded98ecdce02",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "The U.S. trade representative determined that Mexico sustains its export strength through low wages, labor informality, government incentives, and recurring tariff deferrals, raising the threat of new duties under Section 301.",
+              "es": "El representante comercial estadounidense determinó que México sostiene su fortaleza exportadora mediante salarios bajos, informalidad laboral, incentivos gubernamentales, y aplazamientos recurrentes de aranceles, elevando la amenaza de nuevos gravámenes bajo la Sección 301.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "increase/decrease direction reversed in Spanish"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-15T12:15:19.990Z",
         "aliveSources": 66,
