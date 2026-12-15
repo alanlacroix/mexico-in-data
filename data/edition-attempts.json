@@ -8545,35 +8545,17 @@
       "editorialDate": "2026-12-15",
       "slot": "morning",
       "candidateSignature": "1829dc081b959387e5a3212e6a57edf5cf0f428c9669191eb5d91c516e226747",
-      "state": "failed",
-      "startedAt": "2026-12-15T12:15:19.990Z",
-      "completedAt": "2026-12-15T12:16:31.463Z",
-      "calls": 2,
-      "costUSD": 0.03471,
+      "state": "started",
+      "startedAt": "2026-12-15T12:16:57.825Z",
+      "completedAt": "",
+      "calls": 3,
+      "costUSD": 0.087607,
       "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-ded98ecdce02",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "The U.S. trade representative determined that Mexico sustains its export strength through low wages, labor informality, government incentives, and recurring tariff deferrals, raising the threat of new duties under Section 301.",
-              "es": "El representante comercial estadounidense determinó que México sostiene su fortaleza exportadora mediante salarios bajos, informalidad laboral, incentivos gubernamentales, y aplazamientos recurrentes de aranceles, elevando la amenaza de nuevos gravámenes bajo la Sección 301.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "increase/decrease direction reversed in Spanish"
-              ]
-            }
-          }
-        }
-      ],
+      "reason": "",
+      "diagnostics": [],
       "collection": {
-        "collectedAt": "2026-12-15T12:15:19.990Z",
-        "aliveSources": 66,
+        "collectedAt": "2026-12-15T12:16:57.825Z",
+        "aliveSources": 64,
         "totalSources": 73,
         "wireCount": 60,
         "minimumAlive": 37,
@@ -8581,17 +8563,46 @@
         "failedSourceIds": [
           "guardian-mx",
           "ascoa",
-          "gnews-dof",
           "datoz",
           "insightcrime-mx",
+          "gnews-merchant-crime",
           "m4ec-mx",
+          "gnews-energy",
+          "gnews-infra",
           "gnews-ecommerce"
         ]
       },
-      "recoveries": [],
+      "recoveries": [
+        {
+          "startedAt": "2026-12-15T12:15:19.990Z",
+          "completedAt": "2026-12-15T12:16:31.463Z",
+          "calls": 2,
+          "costUSD": 0.03471,
+          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+          "diagnostics": [
+            {
+              "stage": "deterministic",
+              "storyId": "n-ded98ecdce02",
+              "reasons": [],
+              "fields": {
+                "dek": {
+                  "en": "The U.S. trade representative determined that Mexico sustains its export strength through low wages, labor informality, government incentives, and recurring tariff deferrals, raising the threat of new duties under Section 301.",
+                  "es": "El representante comercial estadounidense determinó que México sostiene su fortaleza exportadora mediante salarios bajos, informalidad laboral, incentivos gubernamentales, y aplazamientos recurrentes de aranceles, elevando la amenaza de nuevos gravámenes bajo la Sección 301.",
+                  "refs": [
+                    "article"
+                  ],
+                  "reasons": [
+                    "increase/decrease direction reversed in Spanish"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "modelAccounting": {
         "version": 1,
-        "runId": "49537631317",
+        "runId": "49537780446",
         "runAttempt": "1",
         "receipts": [
           {
@@ -8625,6 +8636,14 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          },
+          {
+            "id": "5c58d594-e3a3-4671-a520-c2b9d2acb472",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.052897,
+            "accountedUSD": 0.052897,
+            "state": "reserved"
           }
         ]
       }
