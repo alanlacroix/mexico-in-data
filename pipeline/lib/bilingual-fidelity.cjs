@@ -20,7 +20,7 @@ const ENTITIES = [
   { id: 'finance committee', aliases: [/\bfinance(?: and public credit)? committee\b/, /\bcomision de hacienda(?: y credito publico)?\b/] },
   { id: 'usmca', aliases: [/\busmca\b/, /\bt[-\s]?mec\b/] },
 ];
-const EN_NEGATION = /\b(?:no|not|never|without|neither|unchanged|unregistered)\b|\bnon[-\u2010\u2011](?=[a-z])/i;
+const EN_NEGATION = /\b(?:no|not|never|without|neither|cannot|unchanged|unregistered)\b|\bnon[-\u2010\u2011](?=[a-z])/i;
 // The punctuated discourse marker "sin embargo," means however, not without.
 // Remove only that marker from negation matching; other sin/no remain visible.
 const ES_NEGATION = /\b(?:no|nunca|sin(?!\s+embargo\s*,)|ningun[oa]?|tampoco|sin cambios)\b/i;
@@ -213,7 +213,13 @@ function bilingualFidelityFlags({ english = '', spanish = '', evidence = [] } = 
     const enPositive = action.enPositive.test(en);
     const enNegative = action.enNegative.test(en);
     const esPositive = action.esPositive.test(es);
-    const esNegative = action.esNegative.test(es);
+    // In numbered statutory citations, "bajo" means "under", not "fell".
+    // Only neutralize this preposition for direction, leaving other checks and
+    // genuine movement verbs in the same sentence intact.
+    const esDirection = action.label === 'increase/decrease'
+      ? es.replace(/\bbajo\s+la\s+seccion\s+(?=\d)/g, 'la seccion ')
+      : es;
+    const esNegative = action.esNegative.test(esDirection);
     if (enPositive && !enNegative && esNegative && !esPositive) flags.push(`${action.label} direction reversed in Spanish`);
     if (enNegative && !enPositive && esPositive && !esNegative) flags.push(`${action.label} direction reversed in Spanish`);
   }
