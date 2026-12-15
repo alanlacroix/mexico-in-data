@@ -2,238 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-10-30",
-      "slot": "morning",
-      "candidateSignature": "6ce93e7dfb34b91405e121118ce9d26b664e44782dbf7b2d1fac39106775851c",
-      "state": "published",
-      "startedAt": "2026-10-30T12:08:43.936Z",
-      "completedAt": "2026-10-30T12:24:33Z",
-      "calls": 4,
-      "costUSD": 0.076242,
-      "artifactHash": "bc44770fba76ffb4b8a2495b4f6d7b0ccc90036efa4fe7e62d4464141eff7a0a",
-      "reason": "Independently audited operator-curated recovery after automated pre-audit failures; no additional provider calls",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-bb000e4e2dab",
-          "reasons": [],
-          "fields": {
-            "watch": {
-              "en": "If apprehension levels remain low through the coming months and zero-release policy continues uninterrupted, as reported by U.S. Border Patrol statistics, it would confirm sustained enforcement of the bilateral security strategy.",
-              "es": "Si los niveles de detención permanecen bajos en próximos meses y la política de cero liberaciones continúa sin interrupción, según estadísticas reportadas por la Patrulla Fronteriza estadounidense, confirmaría aplicación sostenida de la estrategia de seguridad bilateral.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "negation was introduced in Spanish"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-10-30T12:08:43.936Z",
-        "aliveSources": 69,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-10-30T12:06:52.416Z",
-          "completedAt": "2026-10-30T12:08:20.936Z",
-          "calls": 2,
-          "costUSD": 0.039682,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-d18a2abe7599",
-              "reasons": [],
-              "fields": {
-                "headline": {
-                  "en": "Texas claims nine Rio Bravo islands; Mexico invokes 1970 border treaty and international commission",
-                  "es": "Texas reclama nueve islas en el Río Bravo; México invoca tratado de 1970 y comisión internacional",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "semicolon",
-                    "Spanish semicolon"
-                  ]
-                },
-                "dek": {
-                  "en": "Texas authorized its National Guard to access and patrol nine Rio Bravo islands it claims as state territory for border security. Mexico said the 1970 border treaty reserves island-ownership decisions to the bilateral International Boundary and Water Commission.",
-                  "es": "Texas autorizó a su Guardia Nacional acceder y patrullar nueve islas del Río Bravo que reclama como territorio estatal por seguridad fronteriza. México dijo que el tratado de 1970 reserva decisiones sobre propiedad de islas a la Comisión Internacional de Límites y Aguas bilateral.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "repeats the headline without adding context"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-6e6e379d75fe",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "Mexico's state power utility CFE reported labor obligations of 555,617 million pesos at September 30, 2026, up 25.7 percent from 441,903 million pesos a year earlier. CFE posted third-quarter losses of 23,310 million pesos, its worst performance since late 2024.",
-                  "es": "La empresa estatal de energía CFE de México reportó obligaciones laborales de 555,617 millones de pesos al 30 de septiembre de 2026, arriba de 441,903 millones de pesos hace un año. CFE registró pérdidas en el tercer trimestre de 23,310 millones de pesos, su peor desempeño desde fines de 2024.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "numbers changed in Spanish"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "41053006759",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "b3d4f006-69b6-4925-9229-59822b1909e5",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.055272,
-            "accountedUSD": 0.026472,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10057,
-              "output_tokens": 3283,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "79a368b5-f4b5-4c03-a668-be4894d465f0",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.037317,
-            "accountedUSD": 0.01321,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8090,
-              "output_tokens": 1024,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "a4e8c2c5-941a-47bf-8413-2fae97c18be4",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.049367,
-            "accountedUSD": 0.022264,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8354,
-              "output_tokens": 2782,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "40a0935c-839c-4645-aea7-691f12ab5b92",
-            "period": "2026-10",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.045035,
-            "accountedUSD": 0.014296,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10111,
-              "output_tokens": 837,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      },
-      "manualRecovery": {
-        "reviewedAt": "2026-10-30T12:23:04Z",
-        "recoveryKind": "operator-curated-after-preaudit-generation-failure",
-        "method": "Fresh independent field-by-field source and translation review, unchanged cited-evidence, public-edition and scheduled-coverage gates, exact artifact and review-input binding",
-        "artifactHash": "bc44770fba76ffb4b8a2495b4f6d7b0ccc90036efa4fe7e62d4464141eff7a0a",
-        "draftSHA256": "f4c62ca056c9be6444308e7278103c0e006ecd0cc071fe660e463b1bc228f225",
-        "auditSHA256": "4d861e3f8672999269b8f1212c4f16fe38eea2c348ea26c87ad22ab5153db533",
-        "deterministicReviewSHA256": "84d574a1d83f046c1ab06ed7517b0d84f1c90cc7f2718eaca3305ffe8c141899",
-        "reviewInputsSHA256": "26f27ac8eaf323e0e9fca6a2fe00b85eb709b08458e66cf9f526bd6f6856c035",
-        "priorState": "failed",
-        "priorFailure": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-        "priorDiagnostics": [
-          {
-            "stage": "deterministic",
-            "storyId": "n-bb000e4e2dab",
-            "reasons": [],
-            "fields": {
-              "watch": {
-                "en": "If apprehension levels remain low through the coming months and zero-release policy continues uninterrupted, as reported by U.S. Border Patrol statistics, it would confirm sustained enforcement of the bilateral security strategy.",
-                "es": "Si los niveles de detención permanecen bajos en próximos meses y la política de cero liberaciones continúa sin interrupción, según estadísticas reportadas por la Patrulla Fronteriza estadounidense, confirmaría aplicación sostenida de la estrategia de seguridad bilateral.",
-                "refs": [
-                  "article"
-                ],
-                "reasons": [
-                  "negation was introduced in Spanish"
-                ]
-              }
-            }
-          }
-        ],
-        "priorCompletedAt": "2026-10-30T12:10:08.747Z",
-        "priorArtifactHash": "",
-        "priorPublishedArtifactHash": "506061cf270f4ddae999fc976e4a3e67bf9b1990f607113e96b182c85ac89774",
-        "candidateSignatureProvenance": "Retained original shared candidate-universe signature from both automated runs. It is not a hash of curated prose or the expanded supporting evidence; those are separately bound above.",
-        "originalQuarantines": [
-          {
-            "kind": "initial",
-            "workflowRunId": 41052901078,
-            "artifactId": 12975801277,
-            "fileSHA256": "fa65148b4306e93dafecf000ce3903a01285b23ba9a166a6e223423426feaaab",
-            "audit": null,
-            "auditedPayloadHash": null,
-            "candidate": null,
-            "publicationAllowed": false
-          },
-          {
-            "kind": "recovery",
-            "workflowRunId": 41053006759,
-            "artifactId": 12975432483,
-            "fileSHA256": "5fcc3e95995c089fd11274149f0123bbd9ae297631ec55bb464ad1bb7726cb3c",
-            "audit": null,
-            "auditedPayloadHash": null,
-            "candidate": null,
-            "publicationAllowed": false
-          }
-        ],
-        "sourceProvenance": "Original full DOF steel-rule text, El CEO CFE reporting and El Pais border-islands reporting retained with original lead URLs and publication dates. Complete Texas GLO primary corroboration added for the existing islands story; unrelated CENACE context removed. Independent reviewer freshly opened the primary steel/GLO records and both original news articles.",
-        "generationProvenance": "Operator-curated source-backed recovery with zero additional provider generation or audit calls. Neither failed automated run reached its independent model audit or produced an approved candidate; original audit values remain null. All four prior calls, 0.076242 USD, four settled receipts, one paid recovery, diagnostics and collection history retained.",
-        "readerCopySHA256": "1d3e3637ee35e13004cf23c54d54957e087e37e744f1b8a13ef659eb6d04ebdb",
-        "renderedReviewScope": "Actual built English and Spanish DOM/text: all 24 visible headline, dek, background and view fields match the audited artifact; six optional watch fields remain intentionally hidden under the unchanged weekly-template contract. Browser and responsive QA are separate release-check CI gates."
-      }
-    },
-    {
       "editorialDate": "2026-10-31",
       "slot": "morning",
       "candidateSignature": "0000000000000000000000000000000000000000000000000000000000000000",
@@ -8769,6 +8537,52 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-15",
+      "slot": "morning",
+      "candidateSignature": "1829dc081b959387e5a3212e6a57edf5cf0f428c9669191eb5d91c516e226747",
+      "state": "started",
+      "startedAt": "2026-12-15T12:15:19.990Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.054434,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-15T12:15:19.990Z",
+        "aliveSources": 66,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "ascoa",
+          "gnews-dof",
+          "datoz",
+          "insightcrime-mx",
+          "m4ec-mx",
+          "gnews-ecommerce"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "49537631317",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "bfef2356-8416-493e-8e49-2569af433a7e",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.054434,
+            "accountedUSD": 0.054434,
+            "state": "reserved"
           }
         ]
       }
