@@ -8240,62 +8240,72 @@
       "editorialDate": "2026-12-16",
       "slot": "morning",
       "candidateSignature": "3c6281bd288ff49697a7ecc2d4cb61e8a33eabdc88c36413c57383109450aea2",
-      "state": "failed",
-      "startedAt": "2026-12-16T12:08:18.124Z",
-      "completedAt": "2026-12-16T12:09:28.933Z",
-      "calls": 2,
-      "costUSD": 0.04079,
+      "state": "started",
+      "startedAt": "2026-12-16T12:09:45.072Z",
+      "completedAt": "",
+      "calls": 3,
+      "costUSD": 0.09443,
       "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-cd07b45647e4",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "U.S. and Mexico ended the G-20 summit without a tariff deal after weeks of negotiations. The U.S. insisted Mexico keep aluminum and steel tariffs and limit Chinese imports, while Mexico sought permanent relief and refused to cede trade sovereignty.",
-              "es": "EE.UU. y México terminaron la cumbre del G-20 sin acuerdo arancelario tras semanas de negociaciones. EE.UU. insistió en mantener aranceles a aluminio y acero y limitar importaciones chinas, mientras México buscaba alivio permanente y rechazó ceder soberanía comercial.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "repeats the headline without adding context"
-              ]
-            },
-            "watch": {
-              "en": "",
-              "es": "",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "empty report text",
-                "watch item has no observable next test",
-                "Spanish translation is empty"
-              ]
-            }
-          }
-        }
-      ],
+      "reason": "",
+      "diagnostics": [],
       "collection": {
-        "collectedAt": "2026-12-16T12:08:18.124Z",
-        "aliveSources": 69,
+        "collectedAt": "2026-12-16T12:09:45.072Z",
+        "aliveSources": 68,
         "totalSources": 73,
         "wireCount": 60,
         "minimumAlive": 37,
         "ok": true,
         "failedSourceIds": [
+          "ceey",
           "guardian-mx",
           "ascoa",
           "datoz",
           "insightcrime-mx"
         ]
       },
-      "recoveries": [],
+      "recoveries": [
+        {
+          "startedAt": "2026-12-16T12:08:18.124Z",
+          "completedAt": "2026-12-16T12:09:28.933Z",
+          "calls": 2,
+          "costUSD": 0.04079,
+          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+          "diagnostics": [
+            {
+              "stage": "deterministic",
+              "storyId": "n-cd07b45647e4",
+              "reasons": [],
+              "fields": {
+                "dek": {
+                  "en": "U.S. and Mexico ended the G-20 summit without a tariff deal after weeks of negotiations. The U.S. insisted Mexico keep aluminum and steel tariffs and limit Chinese imports, while Mexico sought permanent relief and refused to cede trade sovereignty.",
+                  "es": "EE.UU. y México terminaron la cumbre del G-20 sin acuerdo arancelario tras semanas de negociaciones. EE.UU. insistió en mantener aranceles a aluminio y acero y limitar importaciones chinas, mientras México buscaba alivio permanente y rechazó ceder soberanía comercial.",
+                  "refs": [
+                    "article"
+                  ],
+                  "reasons": [
+                    "repeats the headline without adding context"
+                  ]
+                },
+                "watch": {
+                  "en": "",
+                  "es": "",
+                  "refs": [
+                    "article"
+                  ],
+                  "reasons": [
+                    "empty report text",
+                    "watch item has no observable next test",
+                    "Spanish translation is empty"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ],
       "modelAccounting": {
         "version": 1,
-        "runId": "49792931352",
+        "runId": "49793081552",
         "runAttempt": "1",
         "receipts": [
           {
@@ -8329,6 +8339,14 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          },
+          {
+            "id": "e8818215-0330-4010-917f-acecaa9906da",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.05364,
+            "accountedUSD": 0.05364,
+            "state": "reserved"
           }
         ]
       }
