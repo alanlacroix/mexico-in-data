@@ -9,6 +9,12 @@ import { publicationCoverage } from '../build-edition.mjs';
 const { scheduledReleaseState, dueScheduledRows, linkScheduledCandidate, seedScheduledCandidate } = scheduled;
 const row = JSON.parse(fs.readFileSync(new URL('../../data/events.json', import.meta.url))).events
   .find(event => event.id === 'banxico-policy-2026-11-05');
+const december = JSON.parse(fs.readFileSync(new URL('../../data/events.json', import.meta.url))).events
+  .find(event => event.id === 'banxico-policy-2026-12-17');
+assert.equal(december.releaseAt, '2026-12-17T19:00:00Z');
+assert.equal(december.releaseSourceUrl, row.releaseSourceUrl);
+assert.deepEqual(dueScheduledRows([december], december.date, december.date, new Date('2026-12-17T18:59:59Z')), []);
+assert.deepEqual(dueScheduledRows([december], december.date, december.date, new Date(december.releaseAt)), [december]);
 const before = new Date('2026-11-05T18:59:59.999Z');
 const exact = new Date('2026-11-05T19:00:00Z');
 const after = new Date('2026-11-05T19:00:00.001Z');
