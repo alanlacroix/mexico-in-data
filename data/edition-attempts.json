@@ -7985,17 +7985,17 @@
       "editorialDate": "2026-12-17",
       "slot": "morning",
       "candidateSignature": "0000000000000000000000000000000000000000000000000000000000000000",
-      "state": "failed",
-      "startedAt": "2026-12-17T12:09:03.267Z",
-      "completedAt": "2026-12-17T12:09:14.917Z",
-      "calls": 0,
-      "costUSD": 0,
+      "state": "started",
+      "startedAt": "2026-12-17T12:12:57.791Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.058204,
       "artifactHash": "",
-      "reason": "collection failed: required scheduled outcome unavailable: banxico-policy-2026-12-17",
+      "reason": "",
       "diagnostics": [],
       "collection": {
-        "collectedAt": "2026-12-17T12:09:03.267Z",
-        "aliveSources": 68,
+        "collectedAt": "2026-12-17T12:12:57.791Z",
+        "aliveSources": 69,
         "totalSources": 73,
         "wireCount": 60,
         "minimumAlive": 37,
@@ -8004,11 +8004,34 @@
           "guardian-mx",
           "ascoa",
           "datoz",
-          "insightcrime-mx",
-          "gnews-cnbv-actions"
+          "insightcrime-mx"
         ]
       },
-      "recoveries": []
+      "recoveries": [
+        {
+          "startedAt": "2026-12-17T12:09:03.267Z",
+          "completedAt": "2026-12-17T12:09:14.917Z",
+          "calls": 0,
+          "costUSD": 0,
+          "reason": "collection failed: required scheduled outcome unavailable: banxico-policy-2026-12-17",
+          "diagnostics": []
+        }
+      ],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "50050035296",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "ea6e0110-6025-475f-b8d0-f87455692e59",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.058204,
+            "accountedUSD": 0.058204,
+            "state": "reserved"
+          }
+        ]
+      }
     }
   ]
 }
