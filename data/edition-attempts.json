@@ -7301,14 +7301,101 @@
       "editorialDate": "2026-12-19",
       "slot": "morning",
       "candidateSignature": "61ba1ec8a99e368435ba999bee8c27517041d2c50fefe650555348f34ea9de7d",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-19T12:16:07.048Z",
-      "completedAt": "",
+      "completedAt": "2026-12-19T12:17:38.835Z",
       "calls": 2,
       "costUSD": 0.03883,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: banxico-policy-2026-12-17: dek: unsupported number: 1; dek: Spanish unsupported number: 1 | n-f8f4d3f0dfa3: background: proposal or draft described as a completed action; view: proposal or draft described as a completed action; watch: empty report text; watch: watch item has no observable next test; watch: Spanish translation is",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "banxico-policy-2026-12-17",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "Mexico's central bank held its benchmark rate at 6.25% in a 4-1 vote, with one board member voting for a 25-basis-point increase. The bank projects inflation will reach its 3% target by late 2027.",
+              "es": "El banco central de México mantuvo su tasa de referencia en 6.25% en una votación de 4-1, con un consejero votando a favor de un aumento de 25 puntos base. El banco proyecta que la inflación alcanzará su meta del 3% a fines de 2027.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 1",
+                "Spanish unsupported number: 1"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-f8f4d3f0dfa3",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "The investigational import permit (COFEPRIS-01-010-A) has a legal maximum of 10 business days and 180-day validity. COFEPRIS reformed its procedures in 2025 and 2026, reducing total procedures from 340 to 125 and cutting average response times from 100 to 24 days.",
+              "es": "El permiso de importación de investigación (COFEPRIS-01-010-A) tiene un máximo legal de 10 días hábiles y validez de 180 días calendario. COFEPRIS reformó sus procedimientos en 2025 y 2026, reduciendo procedimientos totales de 340 a 125 y reduciendo tiempos promedio de respuesta de 100 a 24 días.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action"
+              ]
+            },
+            "view": {
+              "en": "Faster protocol review makes the sequential import permit process more visible. Sponsors, contract research organizations, and importers of record now prepare sanitary licenses, supply forecasts, and customs documentation before COFEPRIS approves the protocol to prevent the permit from becoming the new constraint on first-patient dosing.",
+              "es": "La revisión más rápida del protocolo hace que el proceso secuencial del permiso de importación sea más visible. Los patrocinadores, organizaciones de investigación por contrato e importadores autorizados ahora preparan licencias sanitarias, pronósticos de suministro y documentación aduanal antes de que COFEPRIS apruebe el protocolo para evitar que el permiso se convierta en la nueva restricción en la dosificación del primer paciente.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-b2d854cc84f7",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "Bilateral trade talks had advanced toward a tariff mitigation agreement when the US Trade Representative launched a Section 301 investigation into alleged Mexican manufacturing overcapacity. Mexican assembly plants incorporate nearly US$70 billion annually in US-made components and comply with USMCA rules of origin.",
+              "es": "Las negociaciones comerciales bilaterales habían avanzado hacia un acuerdo de mitigación arancelaria cuando el Representante de Comercio de EE.UU. lanzó una investigación de la Sección 301 sobre supuesta sobreoferta de manufactura mexicana. Las plantas de ensamble mexicanas incorporan aproximadamente US$70 mil millones anuales en componentes fabricados en EE.UU. y cumplen con las reglas de origen del TLCAN.",
+              "refs": [
+                "article",
+                "history:n-041fc4d18918"
+              ],
+              "reasons": [
+                "usmca was dropped in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "Watch whether Mexico and the United States reach a tariff agreement during USMCA review discussions, or whether Section 301 and Section 232 tariffs remain in place, as announced by Mexico's Ministry of Economy or reflected in trade filings.",
+              "es": "Observe si México y Estados Unidos alcanzan un acuerdo arancelario durante las discusiones de revisión del TLCAN, o si los aranceles de la Sección 301 y la Sección 232 permanecen en vigor, según se anuncie por el Ministerio de Economía de México o se refleje en presentaciones comerciales.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "usmca was dropped in Spanish"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-19T12:16:07.048Z",
         "aliveSources": 60,
