@@ -125,8 +125,15 @@ for (const ending of ['.', '...', '…', '?', '!', '.”', '']) {
     assert.deepEqual(brief.stories.map(story => story.title), expected,
       `${locale} daily brief must preserve reviewed headline punctuation: ${JSON.stringify(ending)}`);
     const rendered = renderSectionFixture(artifact, locale);
-    assert.deepEqual(Array.from(rendered.stories, story => story.title), expected,
+    // The homepage intentionally groups sections before rendering; the daily
+    // brief above still checks artifact order. Match each reviewed title to its
+    // story ID, so a mixed-lane edition cannot fail the punctuation assertion.
+    const expectedById = new Map(artifact.stories.map(story => [story.id, story[locale].headline]));
+    const actualById = new Map(Array.from(rendered.stories, story => [story.id, story.title]));
+    assert.equal(rendered.stories.length, expectedById.size);
+    assert.deepEqual(actualById, expectedById,
       `${locale} homepage feed must preserve reviewed headline punctuation: ${JSON.stringify(ending)}`);
+    assertDatedSections(rendered, artifact);
   }
   assert.equal(JSON.stringify(artifact), artifactBeforeRendering, 'rendering must not mutate the reviewed artifact');
 }
