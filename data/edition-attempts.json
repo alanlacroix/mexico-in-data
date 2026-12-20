@@ -7116,14 +7116,82 @@
       "editorialDate": "2026-12-20",
       "slot": "morning",
       "candidateSignature": "73332e1366c58ffda91e5799de83ab9c1f0c62b997cf878a5feaa789afa5868c",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-20T12:07:44.176Z",
-      "completedAt": "",
+      "completedAt": "2026-12-20T12:09:19.694Z",
       "calls": 2,
       "costUSD": 0.043497,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "banxico-policy-2026-12-17",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico's Central Bank Holds Interest Rate at 6.25% to Close 2026",
+              "es": "Banco de México mantiene tasa de interés en 6.25% para cerrar 2026",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "banxico was introduced in Spanish"
+              ]
+            },
+            "dek": {
+              "en": "Banxico kept its benchmark rate unchanged in a 4-1 vote, with one board member pushing for a 25-basis-point increase. The bank raised its inflation forecasts for late 2026 and early 2027 but expects the 3% target by year-end 2027.",
+              "es": "Banxico mantuvo sin cambios su tasa de referencia en votación 4-1, con un consejero a favor de un aumento de 25 puntos base. El banco revisó al alza sus pronósticos de inflación para finales de 2026 e inicio de 2027 pero espera cumplir la meta de 3% antes de fin de 2027.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 1",
+                "start/stop direction reversed in Spanish",
+                "Spanish unsupported number: 1"
+              ]
+            },
+            "background": {
+              "en": "Banxico's governing board voted to maintain the reference rate at 6.25% on December 17, 2026. Subgovernor Galia Borja, who had voted with Heath on rate decisions since March 2026, joined the majority to hold steady.",
+              "es": "La Junta de Gobierno de Banxico votó para mantener la tasa de referencia en 6.25% el 17 de diciembre de 2026. La subgobernadora Galia Borja, quien había votado con Heath en decisiones de tasas desde marzo de 2026, se sumó a la mayoría para mantener sin cambios.",
+              "refs": [
+                "article",
+                "schedule:banxico-policy-2026-12-17"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-f8f4d3f0dfa3",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "Mexico's pharmaceutical regulator COFEPRIS has streamlined its procedures. Protocol authorizations that once took nine months now resolve in about 30 days. The import permit for unregistered investigational medicines, COFEPRIS-01-010-A, requires COFEPRIS protocol authorization first and carries a legal 10-business-day review window and 180-day validity, extendable once.",
+              "es": "El regulador farmacéutico mexicano COFEPRIS ha simplificado sus procedimientos. Autorizaciones de protocolo que antes tomaban nueve meses ahora se resuelven en aproximadamente 30 días. El permiso de importación para medicinas investigacionales no registradas, COFEPRIS-01-010-A, requiere autorización previa de protocolo de COFEPRIS y conlleva una ventana legal de revisión de 10 días hábiles y validez de 180 días, extensible una vez.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action"
+              ]
+            },
+            "watch": {
+              "en": "Watch whether sponsors complete import permit applications, customs pre-approval, and logistics planning before COFEPRIS issues the protocol authorization, confirming whether regulatory reforms reduce total start-up time before first-patient-in as intended.",
+              "es": "Observe si los patrocinadores completan solicitudes de permiso de importación, pre-aprobación aduanal y planificación logística antes de que COFEPRIS emita la autorización de protocolo, confirmando si las reformas regulatorias reducen el tiempo total de inicio antes de primera dosis como se pretendía.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-20T12:07:44.176Z",
         "aliveSources": 68,
