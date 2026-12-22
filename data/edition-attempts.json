@@ -6979,14 +6979,69 @@
       "editorialDate": "2026-12-22",
       "slot": "morning",
       "candidateSignature": "38e5b6335481321e91bc1f5182b10b6e4ab852b36f4101e09f9365b65a776f74",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-22T12:14:47.568Z",
-      "completedAt": "",
+      "completedAt": "2026-12-22T12:16:00.156Z",
       "calls": 2,
       "costUSD": 0.037034,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-72d90fd5f343: watch: empty report text; watch: watch item has no observable next test; watch: Spanish translation is empty | n-b7b14011d278: watch: inegi was introduced in Spanish | n-2cfc50eaf79f: background: proposal or draft described as a completed action",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-72d90fd5f343",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-b7b14011d278",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "Whether Mexico's Energy Ministry completes the municipal-level energy poverty measurement, now under development with Mexico's National College and statistics agency, will confirm progress on identifying households dependent on firewood or charcoal.",
+              "es": "Si la Secretaría de Energía de México completa la medición de pobreza energética a escala municipal, actualmente en desarrollo con El Colegio de México y el instituto Inegi, confirmará progreso en identificar hogares dependientes de leña o carbón.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "inegi was introduced in Spanish"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-2cfc50eaf79f",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "Mexico's national government operates under a system where the Finance Ministry (SHCP) manages federal debt projections. During the first two years of President Sheinbaum's administration from 2024 through 2026, the government faces competing pressures to expand spending and reduce deficits.",
+              "es": "El gobierno nacional de México opera bajo un sistema en el que la Secretaría de Hacienda (SHCP) gestiona proyecciones de deuda federal. Durante los primeros dos años de la administración Sheinbaum de 2024 a 2026, el gobierno enfrenta presiones opuestas de expandir el gasto y reducir déficits.",
+              "refs": [
+                "history:n-9451998cfd4b",
+                "article"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-22T12:14:47.568Z",
         "aliveSources": 68,
