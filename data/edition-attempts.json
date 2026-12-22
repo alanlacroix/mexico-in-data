@@ -2,129 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-06",
-      "slot": "morning",
-      "candidateSignature": "d5fd6d762dea059c07859c913823720f5df52ac8ce88d673889878c656c500b2",
-      "state": "failed",
-      "startedAt": "2026-11-06T12:16:53.398Z",
-      "completedAt": "2026-11-06T12:17:48.504Z",
-      "calls": 2,
-      "costUSD": 0.112334,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.1123 + 0.0420 > 0.2000)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-06T12:16:53.398Z",
-        "aliveSources": 69,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ascoa",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-06T12:15:35.198Z",
-          "completedAt": "2026-11-06T12:16:35.710Z",
-          "calls": 1,
-          "costUSD": 0.089679,
-          "reason": "model call 1 returned no usable result",
-          "diagnostics": []
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "42216379026",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "a8ecde4d-61ed-453e-8afa-de330ef2b73e",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.139461,
-            "accountedUSD": 0.089679,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9893,
-              "output_tokens": 4000,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "max_tokens"
-          },
-          {
-            "id": "3cf77010-2642-4f0c-a68a-e84a85f20334",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.046554,
-            "accountedUSD": 0.022655,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7500,
-              "output_tokens": 3031,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-11-06",
-      "slot": "noon",
-      "candidateSignature": "bc5ae43d02673f2f1f47e37c71d61a24c4543eab063eb26a0272be28e39d4f2f",
-      "state": "published",
-      "startedAt": "2026-11-06T12:30:46.000Z",
-      "completedAt": "2026-11-06T12:30:46.000Z",
-      "calls": 0,
-      "costUSD": 0,
-      "artifactHash": "81be3278522b417e711f5ed291d3b0ce8b60ba9ef4fdb1a4b51b5f7ec626f0bc",
-      "reason": "",
-      "diagnostics": [],
-      "collection": null,
-      "recoveries": [],
-      "manualRecovery": {
-        "recoveryKind": "operator-curated-independent-source-and-translation-review",
-        "method": "Zero additional pipeline provider calls. Exact candidate promoted after independent field-by-field source and bilingual audit. Full release, browser and exact-head CI required before merge.",
-        "artifactHash": "81be3278522b417e711f5ed291d3b0ce8b60ba9ef4fdb1a4b51b5f7ec626f0bc",
-        "candidateHash": "1a0677be22588db73d829a78de267fcdd7c1c39d158c48b6430ecf65a2c86246",
-        "reviewedAt": "2026-11-06T12:30:09Z",
-        "draftSHA256": "ae8c6203e928cfa53052c426b09ac38005bcc7c69bc2c55d72d25c62425e261a",
-        "auditSHA256": "9252537e86c70f433ae09c94822cfa9b457f432aa42328cc3c0b71a2e35c0b3e",
-        "reviewInputsSHA256": "81914945967d6dd97a5c8f12741cc6eaaf4bf32ca9a636011117a71aab80849d",
-        "deterministicReviewSHA256": "8fc54e4025fa645a2a82a146ea2bf01eecdee0828019023259ed8732e4166750",
-        "sourceManifestSHA256": "63ef09bf3dc0847c4d53af9146e9a1767feb11a60f30a0baa4b6891cfc90225d",
-        "priorFailedMorning": {
-          "state": "failed",
-          "calls": 2,
-          "costUSD": 0.112334,
-          "runId": "42216379026",
-          "recoveryCount": 1
-        },
-        "originalFailureRuns": [
-          "42216269219",
-          "42216379026"
-        ],
-        "originalDiagnosticArtifacts": [
-          {
-            "runId": "42216379026",
-            "artifactId": "13501506730",
-            "publicationAllowed": false
-          }
-        ],
-        "generationProvenance": "Three November 6 source-backed stories. The original failed morning, bounded recovery, both settled receipts and USD 0.112334 remain unchanged. The unused noon slot records curated recovery with zero additional calls or spend; no budget or cap reset.",
-        "sourceProvenance": "CFE transmission reporting, Nezahualcoyotl development-zone studies and Banxico November 5 decision effective November 6. Publisher articles plus official Banxico statement and November 19 minutes calendar independently verified. All 12 inherited weekly snippets rechecked against original sources in both languages. CFE and Edomex retain verified date-only precision; inherited pension timestamp reduced to verified November 5 date-only precision. No inherited prose changed.",
-        "candidateSignatureProvenance": "Curated source-row identity, separate from the final artifact and independent audit hashes."
-      }
-    },
-    {
       "editorialDate": "2026-11-07",
       "slot": "morning",
       "candidateSignature": "95c84c1de4c545e0d3c86e37bde375f01ef42d194c310d3693920c89ec09619d",
@@ -7094,6 +6971,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-22",
+      "slot": "morning",
+      "candidateSignature": "38e5b6335481321e91bc1f5182b10b6e4ab852b36f4101e09f9365b65a776f74",
+      "state": "started",
+      "startedAt": "2026-12-22T12:14:47.568Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.05439,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-22T12:14:47.568Z",
+        "aliveSources": 68,
+        "totalSources": 73,
+        "wireCount": 54,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx",
+          "gcma"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "51054701572",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "4f01e831-3df6-4fe2-b834-4926edfddac0",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.05439,
+            "accountedUSD": 0.05439,
+            "state": "reserved"
           }
         ]
       }
