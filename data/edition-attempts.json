@@ -2,314 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-07",
-      "slot": "morning",
-      "candidateSignature": "95c84c1de4c545e0d3c86e37bde375f01ef42d194c310d3693920c89ec09619d",
-      "state": "failed",
-      "startedAt": "2026-11-07T12:10:15.350Z",
-      "completedAt": "2026-11-07T12:11:46.685Z",
-      "calls": 4,
-      "costUSD": 0.106124,
-      "artifactHash": "",
-      "reason": "all story drafts failed the deterministic evidence gate: banxico-policy-2026-11-05: headline: banxico was introduced in Spanish; background: needs an independent source when one is available | n-225836562ec8: dek: unsupported number: 225; dek: Spanish unsupported number: 225 | n-e1eaac7e483c: headline: unsupported number: 750; headline: Spanish unsupported number: 750; dek: unsupporte",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "banxico-policy-2026-11-05",
-          "reasons": [],
-          "fields": {
-            "headline": {
-              "en": "Mexico's central bank cuts benchmark rate to 6.25%, surprising markets amid peso pressure",
-              "es": "Banco de México baja tasa de referencia a 6.25%, sorprendiendo mercados ante presión del peso",
-              "refs": [
-                "article",
-                "coverage:3d78ffad"
-              ],
-              "reasons": [
-                "banxico was introduced in Spanish"
-              ]
-            },
-            "background": {
-              "en": "The Banco de México reduced its key rate by 25 basis points on November 5, 2026, splitting its board when the inflation forecast for the fourth quarter rose to 3.7 percent from 3.5 percent. The central bank expects the inflation index to reach its 3 percent target by the end of 2027.",
-              "es": "El Banco de México redujo su tasa clave 25 puntos base el 5 de noviembre de 2026, dividiendo su consejo cuando el pronóstico de inflación para el cuarto trimestre subió a 3.7 por ciento desde 3.5 por ciento. El banco central espera que el índice de precios llegue a su objetivo de 3 por ciento a finales de 2027.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "needs an independent source when one is available"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-225836562ec8",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "The rate cut narrowed the interest gap between Mexico and the United States to a new low of 225 basis points, discouraging investment in pesos and pressuring the currency downward.",
-              "es": "El recorte de tasas estrechó la brecha de tasas entre México y Estados Unidos a un nuevo mínimo de 225 puntos base, desalentando inversión en pesos y presionando la moneda a la baja.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported number: 225",
-                "Spanish unsupported number: 225"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-e1eaac7e483c",
-          "reasons": [],
-          "fields": {
-            "headline": {
-              "en": "Mexico approves 750 million dollar solar permits for six private photovoltaic projects",
-              "es": "México aprueba permisos solares de 750 millones de dólares para seis proyectos fotovoltaicos privados",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported number: 750",
-                "Spanish unsupported number: 750"
-              ]
-            },
-            "dek": {
-              "en": "The Energy Ministry granted permits for 649 megawatts of solar capacity to Cox, Invex and Viva el Sol on November 5, with operations beginning in 2028 and 2029 toward a 38 percent renewable generation target by 2030.",
-              "es": "La Secretaría de Energía otorgó permisos para 649 megavatios de capacidad solar a Cox, Invex y Viva el Sol el 5 de noviembre, con operaciones comenzando en 2028 y 2029 hacia un objetivo de 38 por ciento de generación renovable para 2030.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported numbers: 649, 2028, 2029, 38, 2030",
-                "Spanish unsupported numbers: 649, 2028, 2029, 38, 2030"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-11-07T12:10:15.350Z",
-        "aliveSources": 66,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ciep",
-          "ascoa",
-          "insightcrime-mx",
-          "justice-in-mexico",
-          "iad-dialogue",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-07T12:08:33.617Z",
-          "completedAt": "2026-11-07T12:09:59.577Z",
-          "calls": 2,
-          "costUSD": 0.076799,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "banxico-policy-2026-11-05",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "Banxico's board split 3-2 to cut the benchmark rate 25 basis points to 6.25% on November 5, its lowest since 2022, defying most analyst forecasts for a hold. Governor Victoria Rodríguez Ceja led the majority favoring the cut.",
-                  "es": "La Junta de Banxico se dividió 3-2 para recortar 25 puntos base la tasa de referencia a 6.25% el 5 de noviembre, la más baja desde 2022, contra el pronóstico de la mayoría de analistas. La gobernadora Victoria Rodríguez Ceja lideró la mayoría que favoreció el recorte.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported number: 2",
-                    "Spanish unsupported number: 2"
-                  ]
-                },
-                "background": {
-                  "en": "The board has repeatedly split between Governor Victoria Rodríguez Ceja, José Gabriel Cuadra García and Omar Mejía Castelazo, who favor cuts, and Galia Borja Gómez and Jonathan Heath, who prefer holding. The rate differential with the US fell to a new low of 225 basis points after the Fed held steady in October.",
-                  "es": "La Junta se ha dividido repetidamente entre la gobernadora Victoria Rodríguez Ceja, José Gabriel Cuadra García y Omar Mejía Castelazo, que favorecen recortes, y Galia Borja Gómez y Jonathan Heath, que prefieren mantener. El diferencial de tasas con EU cayó a un nuevo mínimo de 225 puntos base tras que la Fed no se movió en octubre.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "negation was introduced in Spanish",
-                    "needs an independent source when one is available"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-e1eaac7e483c",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "Mexico granted permits dated November 5 to subsidiaries of Cox, Invex and Viva el Sol for six solar projects totaling 649 megawatts and about $750 million in investment, part of a second private-sector tender.",
-                  "es": "México otorgó permisos con fecha 5 de noviembre a filiales de Cox, Invex y Viva el Sol para seis proyectos solares que suman 649 megawatts y cerca de $750 millones de inversión, parte de una segunda convocatoria al sector privado.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported numbers: 649, 750",
-                    "Spanish unsupported numbers: 649, 750"
-                  ]
-                },
-                "background": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "Spanish translation is empty"
-                  ]
-                },
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "42371217601",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "c3fd1a56-8afb-4bea-ae23-30350506a34e",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.129172,
-            "accountedUSD": 0.063972,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8709,
-              "output_tokens": 2523,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "daaf5eb9-8213-4608-aa6f-c2e8d5d04d95",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.037417,
-            "accountedUSD": 0.012827,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7952,
-              "output_tokens": 975,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "c2d1edfe-6e71-43ad-b2a2-eba196847749",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.043124,
-            "accountedUSD": 0.018098,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6578,
-              "output_tokens": 2304,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "6ca58148-75a1-4025-a8f2-39437d40a1e5",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.035393,
-            "accountedUSD": 0.011227,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8127,
-              "output_tokens": 620,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-11-07",
-      "slot": "noon",
-      "candidateSignature": "5d0a09850f928880300265d0bd1081fe9bc9e7face52ef35f437c0f6b9019c89",
-      "state": "published",
-      "startedAt": "2026-11-07T12:19:29.876Z",
-      "completedAt": "2026-11-07T12:19:29.876Z",
-      "calls": 0,
-      "costUSD": 0,
-      "artifactHash": "12127d1a2ac46ca2a5185fc80dbd678588e2be4fcf37530ba60cf4949e6f3d6d",
-      "reason": "",
-      "diagnostics": [],
-      "collection": null,
-      "recoveries": [],
-      "manualRecovery": {
-        "recoveryKind": "operator-curated-independent-source-and-translation-review",
-        "method": "Zero additional pipeline provider calls. Exact candidate promoted after independent field-by-field source and bilingual review. Full release and exact-head hosted browser CI required before merge.",
-        "artifactHash": "12127d1a2ac46ca2a5185fc80dbd678588e2be4fcf37530ba60cf4949e6f3d6d",
-        "candidateHash": "723218f23b0348436d3fb723c699e4025a00eff860b78a227d1b5141c7d671c7",
-        "reviewedAt": "2026-11-07T12:19:11.837301+00:00",
-        "candidateFileSHA256": "414b11732e72cffb2ff5abaa1fc47b7b47ed9dec8507f3e6b86cde9bb974fbb0",
-        "auditSHA256": "f534422f832bf06a53c8297b0e3c7a8664096e43233b08c2b016650dc835186f",
-        "reviewInputsSHA256": "ba42c7f3ebcf18dc6c9b7057699813f1c56bc30f70f37df1c4b3341dab68cfb1",
-        "sourceManifestSHA256": "1ab507f7b2e4ee04f2148c30da7c8aa98292c72f61ed9dbe0653a4521231f1ec",
-        "priorFailedMorning": {
-          "state": "failed",
-          "calls": 4,
-          "costUSD": 0.106124,
-          "runId": "42371217601",
-          "recoveryCount": 1
-        },
-        "originalFailureRuns": [
-          "42371144900",
-          "42371217601"
-        ],
-        "originalDiagnosticArtifacts": [
-          {
-            "runId": "42371144900",
-            "artifactId": "13574205184",
-            "publicationAllowed": false
-          },
-          {
-            "runId": "42371217601",
-            "artifactId": "13574150720",
-            "publicationAllowed": false
-          }
-        ],
-        "generationProvenance": "Three independently reviewed November 6 follow-ups for the November 7 weekend edition. Original failed morning, bounded recovery, four settled receipts and USD 0.106124 remain unchanged. No budget reset or cap change.",
-        "sourceProvenance": "Original El CEO, T21 and DPL News lead URLs retained. Customs official decree resolves chronology and threshold qualifications. Digital-payment sector coverage and transition clocks remain conditional. FCC requirements are attributed, with effective date unspecified and consultation prospective. Complete bounded cited records and all inherited public weekly fields independently reviewed."
-      }
-    },
-    {
       "editorialDate": "2026-11-08",
       "slot": "morning",
       "candidateSignature": "8491487fbccb749e7f5f2f8a69340a644435057bedfc4fd487e687d27454d530",
@@ -7094,6 +6786,55 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-23",
+      "slot": "morning",
+      "candidateSignature": "7c2becabb34c5329703d57615a565078672a7be38cf470ac784a74554096400d",
+      "state": "started",
+      "startedAt": "2026-12-23T12:10:39.720Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.051706,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-23T12:10:39.720Z",
+        "aliveSources": 63,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "ciep",
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx",
+          "m4ec-mx",
+          "justice-in-mexico",
+          "iad-dialogue",
+          "mexico-evalua",
+          "gcma"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "51328728102",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "e9c00128-ab76-4f22-81e1-c4256ac82f9e",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.051706,
+            "accountedUSD": 0.051706,
+            "state": "reserved"
           }
         ]
       }
