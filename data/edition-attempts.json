@@ -6794,14 +6794,90 @@
       "editorialDate": "2026-12-23",
       "slot": "morning",
       "candidateSignature": "7c2becabb34c5329703d57615a565078672a7be38cf470ac784a74554096400d",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-23T12:10:39.720Z",
-      "completedAt": "",
+      "completedAt": "2026-12-23T12:11:36.731Z",
       "calls": 2,
       "costUSD": 0.034342,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "all story drafts failed the deterministic evidence gate: n-d7c3af0da3f5: dek: unsupported number: 23; dek: Spanish unsupported number: 23; watch: invalid evidence references; watch: invalid repair evidence references | n-6b9696fe4de0: watch: invalid evidence references; watch: invalid repair evidence references | n-683d3421e3c7: dek: 53 words (cap 45); dek: numbers changed in Spanish;",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-d7c3af0da3f5",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "Mexico's Federal Consumer Protection Agency modified operating procedures for the public registry of pawn shops on December 23, 2026, to align with broader administrative simplification requirements announced in March 2026.",
+              "es": "La Procuraduría Federal del Consumidor de México modificó los procedimientos operativos del registro público de casas de empeño el 23 de diciembre de 2026, para alinearse con requisitos de simplificación administrativa más amplios anunciados en marzo de 2026.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 23",
+                "Spanish unsupported number: 23"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-6b9696fe4de0",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-683d3421e3c7",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "A Barclays survey finds nearly three-quarters of investors expect AI infrastructure spending to reach its maximum within two years, with more than one-third predicting the peak by late 2027. Fifty-seven percent of investors believe AI infrastructure returns will exceed capital costs, but 40 percent cite demand and monetization as the primary profitability risk.",
+              "es": "Una encuesta de Barclays encontró que casi tres cuartas partes de los inversionistas esperan que el gasto en infraestructura de IA alcance su máximo dentro de dos años, con más de un tercio prediciendo el pico para finales de 2027. El 57 por ciento de los inversionistas cree que los rendimientos de la infraestructura de IA superarán los costos de capital, pero el 40 por ciento cita la demanda y la monetización como el riesgo principal de rentabilidad.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "53 words (cap 45)",
+                "numbers changed in Spanish",
+                "Spanish 78 words (cap 65)"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-23T12:10:39.720Z",
         "aliveSources": 63,
