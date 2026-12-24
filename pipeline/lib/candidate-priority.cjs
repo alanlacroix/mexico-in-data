@@ -22,6 +22,9 @@ const ECONOMIC_MEASURE_RX = /\b(?:productividad(?: laboral)?|labor productivity|
 const OBSERVED_MEASURE_RX = /\b(?:crecio|crecieron|repunto|repuntaron|subio|subieron|cayo|cayeron|contrajo|contrajeron|aumento|aumentaron|disminuyo|disminuyeron|rose|grew|fell|declined|increased|decreased|fue el sector con el aumento)\b/i;
 const PERIOD_RX = /\b(?:trimestre|quarter|interanual|anual|mensual|year-over-year|monthly|quarterly|annually)\b/i;
 const routineAnnualClosureNotice = /^disposiciones de caracter general que senalan los dias del ano \d{4} en los que las administradoras de fondos para el retiro\b/i;
+// Annual agency closure calendars for transparency and personal-data requests
+// are administrative timetables, not changes to access rights or regulation.
+const routineTransparencyClosureNotice = /^(?:acuerdo por el que se establece el calendario oficial de dias inhabiles para la atencion de solicitudes de acceso a la informacion publica y para el ejercicio de los derechos de acceso|disposicion por la que se establece el calendario oficial de dias inhabiles correspondiente a \d{4} de la autoridad garante del banco de mexico, para efectos de los actos y procedimientos previstos en)\b/i;
 const FORMAL_ACTION_RX = /\b(?:introduces?|files?|submits?|approves?|approved|adopts?|signs?|orders?|announces?|presenta (?:iniciativa|reforma)|somete|aprueba|aprobo|ordena|instruye|anuncia|emite|publica|firma|da(?:n)? luz verde|dio luz verde|(?:da|dan|dio) (?:su |el )?visto bueno)\b/i;
 
 function candidateText(candidate) {
@@ -51,7 +54,7 @@ function attentionSignal(candidate) {
   // filings, not nationally consequential decisions. Retain the ledger and other
   // religious-policy news; the public Brief must not spend a story unit here.
   const routineRegistrationNotice = /^aviso por el que se da a conocer el extracto de la solicitud de registro constitutivo como asociacion religiosa\b/i;
-  if (ROUTINE_RX.test(text) || routineRegistrationNotice.test(text) || routineAnnualClosureNotice.test(text)) return -1;
+  if (ROUTINE_RX.test(text) || routineRegistrationNotice.test(text) || routineAnnualClosureNotice.test(text) || (routineTransparencyClosureNotice.test(text) && /^https:\/\/(?:www\.)?(?:diariooficial|dof)\.gob\.mx\//i.test(candidate?.url || ''))) return -1;
   return Math.max(observedEconomicRelease(text) ? 2 : 0, Number(STATE_CHANGE_RX.test(text)) + Number(CONSEQUENCE_RX.test(text) || TRADE_RX.test(text) || hasUsReference(text)));
 }
 
