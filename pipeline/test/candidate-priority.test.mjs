@@ -226,3 +226,21 @@ assert.equal(attentionSignal(actualProductivity),2,'periodic data needs assessme
 assert.ok(total(fallbackImportanceComponents(actualProductivity))>total(fallbackImportanceComponents(borderRhetoric)), 'reported productivity with a quantified period should outrank bare political rhetoric');
 assert.ok(total(fallbackImportanceComponents(actualRegional))>total(fallbackImportanceComponents(borderRhetoric)), 'quantified regional activity release should receive business impact');
 assert.equal(fallbackImportanceComponents({title:'México: se estima que el crecimiento económico sea 2.0% el próximo trimestre',tier:2}).modelImpact,0,'forecast-only text is not an observed economic release');
+
+// Dec 24: routine annual transparency calendars displaced substantive outcomes.
+// Keep the notices on the wire, and preserve actual regulatory changes.
+const transparencyCalendar = {title:'Acuerdo por el que se establece el calendario oficial de días inhábiles para la atención de solicitudes de acceso a la información pública y para el ejercicio de los derechos de acceso, rectificación, cancelación y oposición al tratamiento de datos personales (ARCO), del Banco de México y sus sujetos obligados coordinados, para el 2027.',tier:1,url:'https://diariooficial.gob.mx/nota_detalle.php?codigo=5808931&fecha=24/12/2026'};
+const guaranteeCalendar = {title:'Disposición por la que se establece el calendario oficial de días inhábiles correspondiente a 2027 de la Autoridad Garante del Banco de México, para efectos de los actos y procedimientos previstos en la Ley General de Transparencia y Acceso a la Información Pública, así como en la Ley General de Protección de Datos Personales en Posesión de Sujetos Obligados.',tier:1,url:'https://diariooficial.gob.mx/nota_detalle.php?codigo=5808932&fecha=24/12/2026'};
+const observedTruncatedCalendar = {...guaranteeCalendar,title:"Disposición por la que se establece el calendario oficial de días inhábiles correspondiente a 2027 de la Autoridad Garante del Banco de México, para efectos de los actos y procedimientos previstos en…"};
+for (const notice of [transparencyCalendar, guaranteeCalendar, observedTruncatedCalendar]) {
+  assert.equal(attentionSignal(notice), -1);
+  assert.equal(total(fallbackImportanceComponents(notice)), 0);
+}
+for (const title of [
+  'Banco de México aprueba nuevas reglas sobre derechos de acceso a datos personales',
+  'Acuerdo por el que se modifican las reglas aplicables a las solicitudes de acceso a la información pública',
+  'Banco de México suspende operaciones por fallas en el sistema de pagos',
+  'Aviso relativo a la habilitación de días inhábiles para realizar diligencias y trámites urgentes',
+]) {
+  assert.ok(attentionSignal({title,tier:1})>=0, title);
+}
