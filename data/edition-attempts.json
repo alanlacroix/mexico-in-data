@@ -6782,14 +6782,53 @@
       "editorialDate": "2026-12-24",
       "slot": "morning",
       "candidateSignature": "9682d5f8a21ccbc8e844ac23d87fabffa1577dce1e4d7a0bf1c2ce2affa47e1f",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-24T12:12:31.315Z",
-      "completedAt": "",
+      "completedAt": "2026-12-24T12:13:32.530Z",
       "calls": 2,
       "costUSD": 0.035656,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-6b3a9111380f",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico's Banking Authority sets 2027 non-working calendar for transparency and data requests",
+              "es": "La Autoridad Bancaria de México establece el calendario de días inhábiles 2027 para solicitudes de transparencia y datos",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was dropped in Spanish"
+              ]
+            },
+            "dek": {
+              "en": "Mexico's central bank authority designated specific date ranges in 2027 as non-working days for processing freedom of information and personal data protection requests under federal transparency laws.",
+              "es": "La Autoridad Garante de Banco de México designó rangos de fechas específicos en 2027 como días inhábiles para procesar solicitudes de libertad de información y protección de datos personales bajo leyes federales de transparencia.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was dropped in Spanish",
+                "banxico was introduced in Spanish",
+                "repeats the headline without adding context"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-24T12:12:31.315Z",
         "aliveSources": 65,
