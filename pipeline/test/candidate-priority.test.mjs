@@ -151,6 +151,21 @@ assert.equal(commentaryOnlyCandidate({
   dek: 'La presidenta propone cambios al Congreso.',
 }), false, 'a current decision-maker formally filing a proposal is a development');
 
+const christmasPrescription = {
+  title: 'Cárteles como terroristas: México debería seguir a EU en el combate al sistema financiero',
+  dek: 'Al catalogar a los cárteles como terroristas, Estados Unidos redirigió su estrategia antinarcóticos hacia la supervisión estricta del sistema financiero',
+  url: 'https://elceo.com/politica/carteles-como-terroristas-mexico-deberia-seguir-a-eu-en-el-combate-al-sistema-financiero/',
+};
+assert.equal(commentaryOnlyCandidate(christmasPrescription), true,
+  'unattributed policy prescription about a historic U.S. decision is not a fresh Mexican action');
+assert.equal(commentaryOnlyCandidate({title:'México debería adoptar nuevas reglas de supervisión financiera', dek:'Un investigador plantea una recomendación.'}), true);
+assert.equal(commentaryOnlyCandidate({title:'Congreso aprueba una reforma: México debería seguir el modelo de Estados Unidos', dek:'Los legisladores aprobaron la nueva ley.'}), false,
+  'a concrete legislative decision must not be suppressed by a normative phrase');
+assert.equal(commentaryOnlyCandidate({title:'México debería adoptar nuevas reglas de supervisión financiera', dek:'La Secretaría presenta iniciativa al Congreso.'}), false,
+  'a concrete formal submission remains eligible');
+assert.equal(commentaryOnlyCandidate({title:'Registro de jornada laboral dará al SAT más herramientas para fiscalizar a las empresas'}), false,
+  'business follow-up reporting remains eligible');
+
 const cfeInvestigation = {
   title: 'CFE: Plazas pirata, sueldos inflados y señalamientos de nepotismo',
   dek: 'Trabajadores denuncian usurpación de plazas, nepotismo y sueldos inflados. La publicación CFE: Plazas pirata, sueldos inflados y señalamientos de nepotismo apareció primero en EL CEO .',
