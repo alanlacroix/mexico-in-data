@@ -39,6 +39,12 @@ const hasUsReference = (text) => US_REFERENCE_RX.test(text) || /\bUS\b/.test(tex
 
 function commentaryOnlyCandidate(candidate) {
   const text = candidateText(candidate);
+  const title = candidateText({ title: candidate?.title });
+  // A publication's unattributed policy prescription is not an announcement.
+  // The Christmas cartel-finance article used “México debería seguir a EU”;
+  // historical policy actions in its dek are not fresh Mexican decisions.
+  const unattributedPrescription = /(?:^|:\s*)mexico (?:deberia|should) (?:seguir|follow|adoptar|adopt|imitar|emulate)\b/i.test(title);
+  if (unattributedPrescription && !FORMAL_ACTION_RX.test(title) && !FORMAL_ACTION_RX.test(text)) return true;
   return ADVOCACY_RX.test(text) && !FORMAL_ACTION_RX.test(text);
 }
 
