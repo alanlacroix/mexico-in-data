@@ -197,3 +197,6 @@ assert.match(repairStrategies('dek',['em-dash','Spanish em-dash']).join(' '),/Re
 assert.match(repairStrategies('headline',['negation was dropped in Spanish']).join(' '),/days when deadlines do not run \/ días en que no corren los plazos.*not an assertion that the office closes/);
 assert.match(repairStrategies('dek',['cfe was introduced in Spanish']).join(' '),/same source-backed institution acronym in both languages/);
 assert.match(repairStrategies('background',['empty report text','Spanish translation is empty']).join(' '),/independent context record.*article body if no independent record.*exact evidence ID/);
+
+// December 26: a rejected watch combined labor rules, projected headcount and an unsupported causal inference. Repair guidance must select one sourced observable instead of restating enactment status.
+assert.match(repairStrategies('watch',['proposal or draft described as a completed action']).join(' '),/Discard the compound rejected watch.*next published reading.*Do not repeat an unverified legal stage.*cannot establish how employers absorbed labor costs.*same evidence reference and conditional status.*leave it empty for rejection/);
