@@ -81,6 +81,23 @@ export function unsupportedNumericTokens(text = '', inputs = []) {
   return [...new Set(numericTokens(text).filter((token) => !allowed.has(token)))];
 }
 
+// Petroleum reporting uses Mbd/Mb/d inconsistently across publishers. For
+// example, a Dec 2026 source used 322Mb/d to mean 322 thousand barrels/day,
+// while a bilingual draft expanded it to 322 million. Literal numeral
+// matching alone cannot catch this. Demand explicitly spelled-out evidence
+// before a million-barrel daily rate is inferred from a single-M shorthand.
+export function ambiguousOilRateFlags(text = '', inputs = []) {
+  const evidence = (Array.isArray(inputs) ? inputs : [inputs]).join(' ');
+  const shorthand = new Set([...evidence.matchAll(/\b(\d+(?:[.,]\d+)*)\s*M(?:b\/d|bd)\b/gi)]
+    .map(match => canonicalNumericToken(match[1])));
+  if (!shorthand.size) return [];
+  const millionRates = value => new Set([...String(value).matchAll(/\b(\d+(?:[.,]\d+)*)\s*(?:millions?(?:\s+of)?\s+barrels?\s+(?:per\s+day|a\s+day|daily)|millones?\s+de\s+barriles?\s+(?:diarios?|al\s+d[ií]a|por\s+d[ií]a))\b/gi)]
+    .map(match => canonicalNumericToken(match[1])));
+  const spelledOut = millionRates(evidence);
+  const unsupported = [...millionRates(text)].filter(value => shorthand.has(value) && !spelledOut.has(value));
+  return unsupported.length ? ['ambiguous oil rate magnitude: single-M daily barrels does not establish millions'] : [];
+}
+
 const CONTEXT_STOP = new Set(['a', 'an', 'and', 'at', 'by', 'for', 'from', 'in', 'is', 'its', 'of', 'on', 'since', 'the', 'to']);
 const contextTokens = (value) => String(value || '').toLowerCase()
   .replace(/annual price growth/g, 'inflation')
@@ -277,6 +294,7 @@ export function lintReportText({ text = '', inputs = [], maxWords = 45, maxSente
   if (checkNumbers) {
     const unsupported = unsupportedNumericTokens(clean, inputs);
     if (unsupported.length) flags.push(`unsupported number${unsupported.length === 1 ? '' : 's'}: ${unsupported.join(', ')}`);
+    flags.push(...ambiguousOilRateFlags(clean, inputs));
   }
   return { ok: flags.length === 0, flags };
 }

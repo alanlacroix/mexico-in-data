@@ -200,3 +200,6 @@ assert.match(repairStrategies('background',['empty report text','Spanish transla
 
 // December 26: a rejected watch combined labor rules, projected headcount and an unsupported causal inference. Repair guidance must select one sourced observable instead of restating enactment status.
 assert.match(repairStrategies('watch',['proposal or draft described as a completed action']).join(' '),/Discard the compound rejected watch.*next published reading.*Do not repeat an unverified legal stage.*cannot establish how employers absorbed labor costs.*same evidence reference and conditional status.*leave it empty for rejection/);
+
+assert.match(repairStrategies('dek',['ambiguous oil rate magnitude: single-M daily barrels does not establish millions']).join(' '),/omit the ambiguous quantity.*distinct explicitly sourced comparison/);
+assert.match(repairStrategies('background',['proposal or draft described as a completed action']).join(' '),/Discard the rejected multi-policy paragraph.*non-stage context fact.*do not repeat a disputed implementation date/);
