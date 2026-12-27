@@ -2,188 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-11",
-      "slot": "morning",
-      "candidateSignature": "ee6cc2a5497ccd2d556c1a0a1764dfeca22f0eabd7d80ce55e54df8185c7066e",
-      "state": "published",
-      "startedAt": "2026-11-11T12:10:03.500Z",
-      "completedAt": "2026-11-11T12:10:58.448Z",
-      "calls": 5,
-      "costUSD": 0.094072,
-      "artifactHash": "18d852d5633a64c573e01f2f5c2c76eba9327665d16c114d5ae2bcee1e239c2f",
-      "reason": "",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-11T12:10:03.500Z",
-        "aliveSources": 66,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "mexico-evalua",
-          "nexos",
-          "gcma"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-11T12:08:39.211Z",
-          "completedAt": "2026-11-11T12:09:44.504Z",
-          "calls": 2,
-          "costUSD": 0.036657,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-54373211a46a",
-              "reasons": [],
-              "fields": {
-                "background": {
-                  "en": "Mexico's Defense and Navy secretaries initiated helicopter purchases after floods in five states last year required intensive emergency response. President Claudia Sheinbaum said she requested both secretaries acquire additional aircraft after witnessing that emergency's scale.",
-                  "es": "Las secretarías de Defensa y Marina iniciaron compras de helicópteros tras inundaciones en cinco estados hace un año que requirieron respuesta intensiva de emergencia. La presidenta Claudia Sheinbaum dijo que solicitó a ambos secretarios adquirir aeronaves adicionales tras presenciar la escala de esa emergencia.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "proposal or draft described as a completed action"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-ec252a4aeb3a",
-              "reasons": [],
-              "fields": {
-                "headline": {
-                  "en": "Mexico's prosecutor's office establishes non-working days for 2027 transparency requests",
-                  "es": "Oficina de fiscalía mexicana establece días inhábiles para solicitudes de transparencia en 2027",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "negation was dropped in Spanish"
-                  ]
-                },
-                "dek": {
-                  "en": "The internal control office set five official holidays and additional discretionary non-working days when it will not process public information or personal data protection requests during 2027. The rules take effect November 12, 2026.",
-                  "es": "La oficina de control interno estableció cinco días festivos oficiales y días inhábiles adicionales discrecionales cuando no procesará solicitudes de información pública o protección de datos personales durante 2027. Las reglas entran en vigor el 12 de noviembre de 2026.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported number: 12",
-                    "Spanish unsupported number: 12"
-                  ]
-                },
-                "watch": {
-                  "en": "If the prosecutor's office exercises discretion to add further non-working days beyond the five mandated holidays, it would test whether the agency uses this power sparingly or expands delays beyond statutory minimums.",
-                  "es": "Si la oficina de fiscalía ejerce discreción para añadir más días inhábiles más allá de los cinco días festivos mandatados, probaría si la agencia usa este poder con moderación o expande retrasos más allá de mínimos estatutarios.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "negation was dropped in Spanish"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "43017907393",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "ff2ac300-35b6-4634-adad-885fb6cf1bf0",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.055966,
-            "accountedUSD": 0.02126,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9945,
-              "output_tokens": 2263,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "5e72ca53-5f7f-40b3-ba86-42c0708c9515",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.051725,
-            "accountedUSD": 0.015397,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 11477,
-              "output_tokens": 784,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "69a3486b-ca3d-4fcd-9472-205d59d6d590",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.056047,
-            "accountedUSD": 0.020772,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9967,
-              "output_tokens": 2161,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "d684feca-61f9-4eec-a4dd-4e69fbf7d37a",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.072778,
-            "accountedUSD": 0.026883,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7826,
-              "output_tokens": 227,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "c9edbd1a-0289-4021-8bdd-33b09d81e2b0",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.047668,
-            "accountedUSD": 0.00976,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9530,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-11-12",
       "slot": "morning",
       "candidateSignature": "4f9ac8e7680ab7c5acab8495a0f15f38270ec05d26064a9142459fe0bc72078f",
@@ -6587,6 +6405,61 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-27",
+      "slot": "morning",
+      "candidateSignature": "e705b1d70180e99824cb3cca5d8d12cd7cff0d6c4e085ade6241436c12fc5576",
+      "state": "started",
+      "startedAt": "2026-12-27T12:15:56.047Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.067816,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-27T12:15:56.047Z",
+        "aliveSources": 57,
+        "totalSources": 73,
+        "wireCount": 54,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "elfin-empresas",
+          "elfin-economia",
+          "elfin-mercados",
+          "gnews-eleconomista",
+          "ciep",
+          "guardian-mx",
+          "ascoa",
+          "gnews-politics",
+          "gnews-security",
+          "datoz",
+          "insightcrime-mx",
+          "m4ec-mx",
+          "justice-in-mexico",
+          "iad-dialogue",
+          "mexico-evalua",
+          "gcma"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "52107025284",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "57aa69de-7ad2-4f42-a98c-3d80d54892ed",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.067816,
+            "accountedUSD": 0.067816,
+            "state": "reserved"
           }
         ]
       }
