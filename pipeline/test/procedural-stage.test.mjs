@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { lintAnalysisText } from '../lib/lint.js';
+import { lintAnalysisText, lintReportText } from '../lib/lint.js';
 
 const stageFlags = (text, inputs) => lintAnalysisText({
   text, inputs, role: 'background', maxWords: 100, maxSentences: 4, checkNumbers: false,
@@ -98,3 +98,23 @@ const emptyWatch = lintAnalysisText({ text: '', inputs: ['Water infrastructure r
 assert.ok(emptyWatch.flags.includes('empty report text'));
 assert.ok(emptyWatch.flags.includes('watch item has no observable next test'));
 console.log('procedural-stage: claim-bound enactment, mixed instruments, nonfinal evidence and retained false-positive limits pass');
+
+// Dec 27: a source conflated industry shorthand and metric prefixes. The
+// same digits and bilingual agreement do not prove the expanded magnitude.
+const oil = ['PEMEX expects to export 322Mb/d in 2027, representing a 32% cut.'];
+const wrong = 'PEMEX plans to cut crude exports 32% to 322 million barrels daily in 2027.';
+const wrongEs = 'PEMEX planea reducir sus exportaciones a 322 millones de barriles diarios en 2027.';
+const oilFlag = 'ambiguous oil rate magnitude: single-M daily barrels does not establish millions';
+for (const text of [wrong,wrongEs]) {
+  assert.ok(lintReportText({text,inputs:oil}).flags.includes(oilFlag));
+  assert.ok(lintAnalysisText({text,inputs:oil,role:'background'}).flags.includes(oilFlag));
+}
+assert.ok(lintReportText({text:wrongEs,inputs:['Pemex proyecta exportar 322 Mbd en 2027.']}).flags.includes(oilFlag));
+for (const [text,src] of [
+  ['PEMEX expects a 32% cut in exports in 2027.',oil],
+  ['Mexico expects 322 million barrels per day.',['The study estimates 322 million barrels per day.']],
+  ['PEMEX expects 322 thousand barrels per day.',['PEMEX expects 322 thousand barrels per day.']],
+  ['Mexico expects 322 million barrels daily.',['The report estimates 322MMb/d.']],
+  ['PEMEX expects 322 million barrels daily.',['322 Mb/d. The report explicitly says 322 million barrels per day.']],
+  ['A 322 million peso investment was announced.',['322 Mbd was forecast. The 322 million peso investment was announced.']],
+]) assert.ok(!lintReportText({text,inputs:src}).flags.includes(oilFlag),text);
