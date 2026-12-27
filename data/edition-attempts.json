@@ -6413,14 +6413,51 @@
       "editorialDate": "2026-12-27",
       "slot": "morning",
       "candidateSignature": "e705b1d70180e99824cb3cca5d8d12cd7cff0d6c4e085ade6241436c12fc5576",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-27T12:15:56.047Z",
-      "completedAt": "",
+      "completedAt": "2026-12-27T12:17:25.651Z",
       "calls": 2,
       "costUSD": 0.052341,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-2c015baffe1c",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "PEMEX plans to cut crude exports 32% to 322 million barrels daily in 2027 while October 2026 refinery runs hit a 13-year monthly high, deepening the gap between rising domestic refining and falling production.",
+              "es": "PEMEX planea reducir las exportaciones de crudo 32% a 322 millones de barriles diarios en 2027 mientras que el rendimiento de las refinerías en octubre de 2026 alcanza su máximo mensual en 13 años, ampliando la brecha entre la refinación doméstica en aumento y la producción en declive.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "repeats the headline without adding context"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-775148e8b937",
+          "reasons": [],
+          "fields": {
+            "background": {
+              "en": "Congress approved a constitutional amendment reducing the workweek from 48 to 46 hours beginning January 1, 2027, then shrinking by two hours annually until 2030, affecting more than 13 million workers. The National Minimum Wage Commission set the daily minimum at MX$348.12, equivalent to US$17.44, a 10.5% increase.",
+              "es": "El Congreso aprobó una enmienda constitucional reduciendo la jornada laboral de 48 a 46 horas a partir del 1 de enero de 2027, disminuyendo luego dos horas anualmente hasta 2030, afectando a más de 13 millones de trabajadores. La Comisión Nacional de Salarios Mínimos estableció el salario mínimo diario en MX$348.12, equivalente a US$17.44, un aumento de 10.5%.",
+              "refs": [
+                "article",
+                "history:n-3eb2452e9c30",
+                "standing:std-usmca-review"
+              ],
+              "reasons": [
+                "proposal or draft described as a completed action"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-27T12:15:56.047Z",
         "aliveSources": 57,
