@@ -6444,14 +6444,59 @@
       "editorialDate": "2026-12-28",
       "slot": "morning",
       "candidateSignature": "b54d70a16fea6ecffa103d4ac6e00fdd55f6c5b53b29b4769b85212c4df8759b",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-28T12:10:04.581Z",
-      "completedAt": "",
+      "completedAt": "2026-12-28T12:11:18.308Z",
       "calls": 2,
       "costUSD": 0.035355,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-c5e0c10cae73",
+          "reasons": [],
+          "fields": {
+            "dek": {
+              "en": "The Institute of Administration and Appraisals of National Assets opened administrative procedures to place 11 land parcels totaling 159,536 square meters along a 10.05-kilometer elevated viaduct under federal public domain, allocated to the Infrastructure Ministry for public services.",
+              "es": "El Instituto de Administración y Avalúos de Bienes Nacionales abrió procedimientos administrativos para colocar 11 fracciones de terreno por 159,536 metros cuadrados a lo largo de un viaducto elevado de 10.05 kilómetros bajo dominio público federal, asignadas a la Secretaría de Infraestructura para servicios públicos.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 159536",
+                "Spanish unsupported number: 159536"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-4764b2af214c",
+          "reasons": [],
+          "fields": {
+            "view": {
+              "en": "Unresolved tariff disputes discourage manufacturers from committing capital to new Mexican plants, since future rules remain uncertain. The auto sector is Mexico's largest contributor to GDP by value added and faced reduced export momentum throughout 2026 from these tariffs.",
+              "es": "Las disputas arancelarias sin resolver desalientan que fabricantes comprometan capital en nuevas plantas mexicanas, pues las reglas futuras permanecen inciertas. El sector automotriz es el mayor contribuyente a la economía nacional en valor agregado y enfrentó dinamismo exportador reducido a lo largo de 2026 por estos aranceles.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "increase/decrease direction reversed in Spanish"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-28T12:10:04.581Z",
         "aliveSources": 64,
