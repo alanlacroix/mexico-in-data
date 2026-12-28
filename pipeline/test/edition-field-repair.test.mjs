@@ -203,3 +203,22 @@ assert.match(repairStrategies('watch',['proposal or draft described as a complet
 
 assert.match(repairStrategies('dek',['ambiguous oil rate magnitude: single-M daily barrels does not establish millions']).join(' '),/omit the ambiguous quantity.*distinct explicitly sourced comparison/);
 assert.match(repairStrategies('background',['proposal or draft described as a completed action']).join(' '),/Discard the rejected multi-policy paragraph.*non-stage context fact.*do not repeat a disputed implementation date/);
+
+// December 28: the Tijuana viaduct notice states TOTAL 159,536.48 m2,
+// not a rounded 159,536, and expressly grants ten business days for submissions.
+// Preserve the opening-of-proceedings stage and ask about the final declaration.
+assert.match(repairStrategies('dek',['unsupported number: 159536']).join(' '),/Do not round an exact decimal total, sum table rows/);
+assert.match(repairStrategies('watch',['invalid evidence references','invalid repair evidence references']).join(' '),/administrative proceeding.*comment or objection period.*final named decision.*relative business-day deadline/);
+assert.match(repairStrategies('view',['increase/decrease direction reversed in Spanish']).join(' '),/one supported business consequence.*Omit unrelated static rankings/);
+const parcelEvidence = [{id:'article',kind:'article-body',text:'Inicio del procedimiento para la emisión de la Declaratoria de Sujeción al Régimen de Dominio Público de la Federación respecto de 11 fracciones de terreno del Viaducto Elevado Tijuana. TOTAL 159,536.48. Se concede a los interesados un plazo de diez días hábiles contados a partir del día siguiente de la publicación para que manifiesten lo que a su derecho convenga.'}];
+const parcelTestDraft={...original,dek:'The notice starts a procedure involving 11 parcels along the Tijuana elevated viaduct.',es:{...original.es,dek:'La notificación inicia un procedimiento relativo a 11 fracciones de terreno del Viaducto Elevado Tijuana.'},dekRefs:['article'],watch:'Watch whether the federal public domain declaration is issued after the stated ten business day period for submissions.',watchRefs:['article']};
+parcelTestDraft.es.watch='Observar si se emite la declaratoria de dominio público federal después del plazo señalado de diez días hábiles para presentar manifestaciones.';
+assert.deepEqual(deterministicDraftCheck({evidence:parcelEvidence},parcelTestDraft).filter(f=>/^(dek|watch):/.test(f)),[]);
+const roundedParcel=structuredClone(parcelTestDraft);roundedParcel.dek='The 11 parcels cover 159,536 square meters.';roundedParcel.es.dek='Las 11 fracciones abarcan 159,536 metros cuadrados.';
+assert.ok(deterministicDraftCheck({evidence:parcelEvidence},roundedParcel).some(f=>f.includes('unsupported number: 159536')));
+const tariffEvidence=[{id:'article',kind:'article-body',text:'Las negociaciones comerciales no han logrado destrabar la reducción de tarifas arancelarias con la administración de Donald Trump, lo que genera incertidumbre sobre las decisiones de las empresas para inyectar capital fresco al país y expandir su presencia. Las discusiones se han concentrado en la industria automotriz, los aranceles al acero y aluminio.'}];
+const tariffDraft={...original,view:'Manufacturers weighing investment in Mexico still face uncertainty about tariff treatment.',es:{...original.es,view:'Los fabricantes que evalúan invertir en México siguen enfrentando incertidumbre sobre el trato arancelario.'},viewRefs:['article']};
+assert.deepEqual(deterministicDraftCheck({evidence:tariffEvidence},tariffDraft).filter(f=>f.startsWith('view:')),[]);
+const rejectedTariff=structuredClone(tariffDraft);rejectedTariff.view="Unresolved tariff disputes discourage manufacturers from committing capital to new Mexican plants, since future rules remain uncertain. The auto sector is Mexico's largest contributor to GDP by value added and faced reduced export momentum throughout 2026 from these tariffs.";
+rejectedTariff.es.view='Las disputas arancelarias sin resolver desalientan que fabricantes comprometan capital en nuevas plantas mexicanas, pues las reglas futuras permanecen inciertas. El sector automotriz es el mayor contribuyente a la economía nacional en valor agregado y enfrentó dinamismo exportador reducido a lo largo de 2026 por estos aranceles.';
+assert.ok(deterministicDraftCheck({evidence:tariffEvidence},rejectedTariff).some(f=>f.includes('increase/decrease direction reversed in Spanish')));
