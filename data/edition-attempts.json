@@ -2,91 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-12",
-      "slot": "morning",
-      "candidateSignature": "4f9ac8e7680ab7c5acab8495a0f15f38270ec05d26064a9142459fe0bc72078f",
-      "state": "published",
-      "startedAt": "2026-11-12T12:10:40.673Z",
-      "completedAt": "2026-11-12T12:11:38.529Z",
-      "calls": 3,
-      "costUSD": 0.095868,
-      "artifactHash": "755c0448a53f639b923d3b661275d391383c96a5f52d97d4c4b10caa96147290",
-      "reason": "",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-12T12:10:40.673Z",
-        "aliveSources": 66,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "mexico-business-news",
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "mexico-evalua",
-          "nexos"
-        ]
-      },
-      "recoveries": [],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "43215497516",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "c2496cae-e2a8-49b1-8bff-4e645ee5d76b",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.140646,
-            "accountedUSD": 0.070536,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9927,
-              "output_tokens": 2717,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "50fbf6b8-ed19-45cc-b753-e2bae56fd792",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.048786,
-            "accountedUSD": 0.018309,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 5028,
-              "output_tokens": 215,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "fea7170c-bdc8-4695-adfa-7dd31eb8d107",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.036519,
-            "accountedUSD": 0.007023,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6793,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-11-13",
       "slot": "morning",
       "candidateSignature": "044ef015ab216f8313cfb6a7c4dd38ac0574a510e9dcaac56613cc723a8e85d6",
@@ -6521,6 +6436,54 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-28",
+      "slot": "morning",
+      "candidateSignature": "b54d70a16fea6ecffa103d4ac6e00fdd55f6c5b53b29b4769b85212c4df8759b",
+      "state": "started",
+      "startedAt": "2026-12-28T12:10:04.581Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.053425,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-28T12:10:04.581Z",
+        "aliveSources": 64,
+        "totalSources": 73,
+        "wireCount": 40,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "ciep",
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx",
+          "gnews-cnbv-actions",
+          "m4ec-mx",
+          "justice-in-mexico",
+          "iad-dialogue"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "52291870313",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "095de719-5a5f-4d7f-af24-2fb859b00c67",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.053425,
+            "accountedUSD": 0.053425,
+            "state": "reserved"
           }
         ]
       }
