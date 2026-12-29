@@ -6452,14 +6452,62 @@
       "editorialDate": "2026-12-29",
       "slot": "morning",
       "candidateSignature": "005548e6daebf1a70f1240cf339860ae5c44cf2d9b649ae8d81760064882e68b",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-29T12:14:25.926Z",
-      "completedAt": "",
+      "completedAt": "2026-12-29T12:15:27.776Z",
       "calls": 2,
       "costUSD": 0.036322,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-57e9b5f6707d",
+          "reasons": [],
+          "fields": {
+            "view": {
+              "en": "Importers using Rule 8a. will now face a new compliance requirement: declaring the specific tariff chapter (1–97) of goods actually imported, using the identifier in Appendix 8 of the SAT's Rule 22 Annex.",
+              "es": "Los importadores que usen la Regla 8a. enfrentarán ahora una nueva obligación de cumplimiento: declarar el capítulo arancelario específico (1–97) de las mercancías efectivamente importadas, usando el identificador en el Apéndice 8 del Anexo 22 de las Reglas del SAT.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "em-dash",
+                "Spanish em-dash"
+              ]
+            },
+            "watch": {
+              "en": "The watch depends on when the Tax Administration Service (SAT) publishes modifications to Appendix 8 of Rule 22 in the Official Gazette, as this agreement takes effect when that SAT modification does.",
+              "es": "La vigencia de este acuerdo depende de cuándo el Servicio de Administración Tributaria (SAT) publique modificaciones al Apéndice 8 del Anexo 22 en el Diario Oficial, ya que este acuerdo entra en vigor cuando lo haga la modificación del SAT.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "watch item has no observable next test",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-6cc7d46c4de6",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico's Economy Ministry adds tariff classification requirement for authorized imports under Rule 8a.",
+              "es": "Secretaría de Economía de México añade obligación de clasificación arancelaria para importaciones autorizadas bajo Regla 8a.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 8",
+                "Spanish unsupported number: 8"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-29T12:14:25.926Z",
         "aliveSources": 68,
