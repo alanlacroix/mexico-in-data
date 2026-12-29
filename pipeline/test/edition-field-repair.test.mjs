@@ -222,3 +222,18 @@ assert.deepEqual(deterministicDraftCheck({evidence:tariffEvidence},tariffDraft).
 const rejectedTariff=structuredClone(tariffDraft);rejectedTariff.view="Unresolved tariff disputes discourage manufacturers from committing capital to new Mexican plants, since future rules remain uncertain. The auto sector is Mexico's largest contributor to GDP by value added and faced reduced export momentum throughout 2026 from these tariffs.";
 rejectedTariff.es.view='Las disputas arancelarias sin resolver desalientan que fabricantes comprometan capital en nuevas plantas mexicanas, pues las reglas futuras permanecen inciertas. El sector automotriz es el mayor contribuyente a la economía nacional en valor agregado y enfrentó dinamismo exportador reducido a lo largo de 2026 por estos aranceles.';
 assert.ok(deterministicDraftCheck({evidence:tariffEvidence},rejectedTariff).some(f=>f.includes('increase/decrease direction reversed in Spanish')));
+
+// December 29: a tariff rule requires the specific classification, not just
+// the chapter; effectiveness is linked to a separate instrument. Preserve
+// factual checks while providing the writer an actual observable filing test.
+assert.match(repairStrategies('headline',['unsupported number: 8']).join(' '),/Regla 8a.*supported descriptive measure.*specific tariff classification for its chapter/);
+assert.match(repairStrategies('watch',['watch item has no observable next test','invalid repair evidence references']).join(' '),/once the linked instrument takes effect.*affected declarations contain the required classification.*literal article evidence ID.*leave refs empty/);
+assert.match(repairStrategies('view',['em-dash','Spanish em-dash']).join(' '),/avoid an en dash or other typographic dash in ranges/);
+const ruleEvidence=[{id:'article',kind:'article-body',text:'La Regla 8a. permite la importación de insumos, materiales y componentes. Se deberá declarar en el pedimento la fracción arancelaria de la mercancía que corresponda, de los Capítulos 01 al 97 de la Tarifa, en el identificador aplicable, conforme al apéndice 8 del Anexo 22 de las Reglas del SAT. El presente Acuerdo entrará en vigor el mismo día en que entre en vigor la modificación al Apéndice 8 del Anexo 22 de las Reglas Generales de Comercio Exterior.'}];
+const rule29Draft={...original,headline:'Mexico adds customs declaration requirement for authorized imports',es:{...original.es,headline:'México agrega un requisito de declaración aduanera para las importaciones autorizadas'},headlineRefs:['article'],watch:'Once the corresponding modification to Appendix 8 of Annex 22 takes effect, watch whether affected customs declarations identify the goods’ specific tariff classifications.',watchRefs:['article']};
+rule29Draft.es.watch='Una vez que entre en vigor la modificación correspondiente al Apéndice 8 del Anexo 22, atención a si los pedimentos afectados identifican las fracciones arancelarias específicas de las mercancías.';
+assert.deepEqual(deterministicDraftCheck({evidence:ruleEvidence},rule29Draft).filter(f=>/^(headline|watch):/.test(f)),[]);
+const rejectedRule=structuredClone(rule29Draft);
+rejectedRule.watch='The watch depends on when the Tax Administration Service (SAT) publishes modifications to Appendix 8 of Rule 22 in the Official Gazette, as this agreement takes effect when that SAT modification does.';
+rejectedRule.es.watch='La vigencia de este acuerdo depende de cuándo el Servicio de Administración Tributaria (SAT) publique modificaciones al Apéndice 8 del Anexo 22 en el Diario Oficial, ya que este acuerdo entra en vigor cuando lo haga la modificación del SAT.';
+assert.ok(deterministicDraftCheck({evidence:ruleEvidence},rejectedRule).some(f=>f.includes('watch item has no observable next test')));
