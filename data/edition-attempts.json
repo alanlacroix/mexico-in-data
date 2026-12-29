@@ -2,115 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-13",
-      "slot": "morning",
-      "candidateSignature": "044ef015ab216f8313cfb6a7c4dd38ac0574a510e9dcaac56613cc723a8e85d6",
-      "state": "failed",
-      "startedAt": "2026-11-13T12:11:09.117Z",
-      "completedAt": "2026-11-13T12:12:19.993Z",
-      "calls": 2,
-      "costUSD": 0.04871,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "n-e6189eedccbd",
-          "reasons": [],
-          "fields": {
-            "headline": {
-              "en": "US auto suppliers urge keeping USMCA tariff-free treatment",
-              "es": "Proveedores de EU piden mantener el T-MEC sin aranceles",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "negation was introduced in Spanish"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-11-13T12:11:09.117Z",
-        "aliveSources": 68,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-13T12:10:20.908Z",
-          "completedAt": "2026-11-13T12:10:38.479Z",
-          "calls": 0,
-          "costUSD": 0,
-          "reason": "only 2 strong sourced developments available; need at least 3 without padding",
-          "diagnostics": []
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "43422997822",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "9a79d7c4-badc-4507-b36a-007e98e4403c",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.04979,
-            "accountedUSD": 0.020393,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8248,
-              "output_tokens": 2429,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "7bef78ef-20b5-4799-a076-80d66b9280a1",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.06406,
-            "accountedUSD": 0.028317,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 5349,
-              "output_tokens": 818,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-11-13",
-      "slot": "noon",
-      "candidateSignature": "f39c46693b58cc1ad0449757d503fee2c69baa1c20062586926b90943389481a",
-      "state": "published",
-      "startedAt": "2026-11-13T12:14:53.162Z",
-      "completedAt": "2026-11-13T12:17:24.050343+00:00",
-      "calls": 0,
-      "costUSD": 0,
-      "artifactHash": "626a46e60d9183f2085a46f58d53bd0c5f029aa073906408c59fe10c4e154c93",
-      "reason": "Independent primary-source curated recovery; failed morning model calls and receipts retained unchanged. Full relevant-provision and bilingual audit passed.",
-      "diagnostics": [],
-      "collection": null,
-      "recoveries": []
-    },
-    {
       "editorialDate": "2026-11-14",
       "slot": "morning",
       "candidateSignature": "dead1df21fd754b17b71df41edd38c520a9403e7346013ab77acd8377558026c",
@@ -6553,6 +6444,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-29",
+      "slot": "morning",
+      "candidateSignature": "005548e6daebf1a70f1240cf339860ae5c44cf2d9b649ae8d81760064882e68b",
+      "state": "started",
+      "startedAt": "2026-12-29T12:14:25.926Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.061896,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-29T12:14:25.926Z",
+        "aliveSources": 68,
+        "totalSources": 73,
+        "wireCount": 52,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "contxto",
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "52518241872",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "f241c6a1-9e59-4eaf-8414-f1249af71601",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.061896,
+            "accountedUSD": 0.061896,
+            "state": "reserved"
           }
         ]
       }
