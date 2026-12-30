@@ -237,3 +237,20 @@ const rejectedRule=structuredClone(rule29Draft);
 rejectedRule.watch='The watch depends on when the Tax Administration Service (SAT) publishes modifications to Appendix 8 of Rule 22 in the Official Gazette, as this agreement takes effect when that SAT modification does.';
 rejectedRule.es.watch='La vigencia de este acuerdo depende de cuándo el Servicio de Administración Tributaria (SAT) publique modificaciones al Apéndice 8 del Anexo 22 en el Diario Oficial, ya que este acuerdo entra en vigor cuando lo haga la modificación del SAT.';
 assert.ok(deterministicDraftCheck({evidence:ruleEvidence},rejectedRule).some(f=>f.includes('watch item has no observable next test')));
+
+// December 30: the rejected headline imported a commercial-bank sustainability
+// requirement into a savings and loan cooperative accounting authorization notice.
+const cooperativeBody = 'Resolución modificatoria de las Disposiciones aplicables a las actividades de las sociedades cooperativas de ahorro y préstamo. La solicitud de autorización deberá enviarse a la Comisión conforme al formato contenido en el Anexo V. La Comisión resolverá la solicitud dentro de un plazo de sesenta días hábiles contado a partir del día siguiente a su recepción. Transcurrido dicho plazo sin resolución, se entenderá en sentido negativo y se tendrá por desestimada la solicitud.';
+const crossNotice = structuredClone(original);
+crossNotice.headline='Mexico requires banks to disclose climate and sustainability risks annually starting 2028.';
+crossNotice.es.headline='México exige a bancos divulgar riesgos climáticos y de sostenibilidad anualmente desde 2028.';
+crossNotice.watch=''; crossNotice.es.watch='';
+const cooperativeEvidence=[{id:'article',kind:'article-body',text:cooperativeBody}];
+const cooperativePlan=createFieldRepairPlan([{index:0,evidence:cooperativeEvidence,draft:crossNotice,rejection:{reasons:[],fields:{headline:{reasons:['unsupported number: 2028','Spanish unsupported number: 2028']},watch:{reasons:['empty report text','watch item has no observable next test','Spanish translation is empty']}}}}]);
+assert.match(cooperativePlan.inputs[0].repairFields.headline.rewriteStrategies.join(' '),/exact regulated entity and action/);
+assert.match(cooperativePlan.inputs[0].repairFields.headline.rewriteStrategies.join(' '),/replace the subject and action, not just the date/);
+assert.match(cooperativePlan.inputs[0].repairFields.watch.rewriteStrategies.join(' '),/decision period, its start event, and the stated consequence of no decision/);
+const cooperativePatch={headline:{en:'Mexico updates accounting authorization rules for savings and loan cooperatives',es:'México actualiza reglas de autorización contable para sociedades cooperativas de ahorro y préstamo',refs:['article']},watch:{en:'Watch whether the commission decides applications within the stated sixty business days from the day after receipt.',es:'Atención a si la Comisión resuelve las solicitudes en el plazo indicado de sesenta días hábiles a partir del día siguiente a su recepción.',refs:['article']}};
+const revisedCooperative=mergeFieldRepairs(cooperativePlan,{repairs:{s0:cooperativePatch}}).stories.s0;
+assert.ok(deterministicDraftCheck({evidence:cooperativeEvidence},crossNotice).some(f=>f.includes('unsupported number: 2028')));
+assert.deepEqual(deterministicDraftCheck({evidence:cooperativeEvidence},revisedCooperative).filter(f=>f.startsWith('headline:')||f.startsWith('watch:')),[]);
