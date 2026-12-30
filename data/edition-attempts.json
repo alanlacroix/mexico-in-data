@@ -6424,14 +6424,45 @@
       "editorialDate": "2026-12-30",
       "slot": "morning",
       "candidateSignature": "55070bd5e68a536f58e77c0da05f0612b4ebdfd642f6df7c04ad5a2c341e35ef",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-30T12:10:39.869Z",
-      "completedAt": "",
+      "completedAt": "2026-12-30T12:11:51.514Z",
       "calls": 2,
       "costUSD": 0.040827,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-3d3caec8f43a",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Mexico requires banks to disclose climate and sustainability risks annually starting 2028.",
+              "es": "México exige a bancos divulgar riesgos climáticos y de sostenibilidad anualmente desde 2028.",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "unsupported number: 2028",
+                "Spanish unsupported number: 2028"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "empty report text",
+                "watch item has no observable next test",
+                "Spanish translation is empty"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-30T12:10:39.869Z",
         "aliveSources": 68,
