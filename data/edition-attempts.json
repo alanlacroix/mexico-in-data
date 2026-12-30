@@ -2,150 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-14",
-      "slot": "morning",
-      "candidateSignature": "dead1df21fd754b17b71df41edd38c520a9403e7346013ab77acd8377558026c",
-      "state": "published",
-      "startedAt": "2026-11-14T12:25:45.283Z",
-      "completedAt": "2026-11-14T12:27:10.353Z",
-      "calls": 5,
-      "costUSD": 0.096623,
-      "artifactHash": "508b6e6bd1501eb3f36837e60bb9c55dbf2f325a85d74d755a01fad5de1df88f",
-      "reason": "",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-14T12:25:45.283Z",
-        "aliveSources": 68,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-14T12:21:54.473Z",
-          "completedAt": "2026-11-14T12:23:29.538Z",
-          "calls": 2,
-          "costUSD": 0.047385,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-f813cbad4fc6",
-              "reasons": [],
-              "fields": {
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "43594745423",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "b9d98183-f338-47a6-b170-4be06f6993b9",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.056028,
-            "accountedUSD": 0.030408,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 11918,
-              "output_tokens": 3698,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "d4d3ccdb-7557-408b-92f7-94c50861f5b8",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.04936,
-            "accountedUSD": 0.016977,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 13637,
-              "output_tokens": 668,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "fabd09b8-75b0-4b64-bcc2-f7191844cc15",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.056109,
-            "accountedUSD": 0.02559,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 11940,
-              "output_tokens": 2730,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "1b34b84f-aa42-44a0-8924-5f663ae17cef",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.038263,
-            "accountedUSD": 0.012796,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 11456,
-              "output_tokens": 268,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "74a6d368-63a3-4299-95d4-fc6378c96134",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.044958,
-            "accountedUSD": 0.010852,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10622,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-11-15",
       "slot": "morning",
       "candidateSignature": "d9326954ab3002186012fa565293eb50690f1f0ab91ffadbffd541f1b8f3b09f",
@@ -6560,6 +6416,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-30",
+      "slot": "morning",
+      "candidateSignature": "55070bd5e68a536f58e77c0da05f0612b4ebdfd642f6df7c04ad5a2c341e35ef",
+      "state": "started",
+      "startedAt": "2026-12-30T12:10:39.869Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.064177,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-30T12:10:39.869Z",
+        "aliveSources": 68,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "contxto",
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "52747093159",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "e02ce418-2847-432a-bb16-e8ed2e111fce",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.064177,
+            "accountedUSD": 0.064177,
+            "state": "reserved"
           }
         ]
       }
