@@ -118,3 +118,14 @@ for (const [text,src] of [
   ['PEMEX expects 322 million barrels daily.',['322 Mb/d. The report explicitly says 322 million barrels per day.']],
   ['A 322 million peso investment was announced.',['322 Mbd was forecast. The 322 million peso investment was announced.']],
 ]) assert.ok(!lintReportText({text,inputs:src}).flags.includes(oilFlag),text);
+
+// Dec 31: the source mentions past unbilled work in 2024, not a term end.
+const termEvidence=['El IMCO resaltó que 52.9% de la deuda financiera de Pemex tendrá que pagarse después de que concluya el gobierno de Sheinbaum Pardo. Servicios concluidos desde 2024 no han sido facturados.'];
+const termFlag='unsupported political term end year: 2024';
+for (const text of ["52.9% of Pemex’s debt matures after Sheinbaum's term ends in 2024.",'El 52.9% de la deuda de Pemex vence después de que termine el mandato de Sheinbaum en 2024.']) {
+  assert.ok(lintAnalysisText({text,inputs:termEvidence}).flags.includes(termFlag));
+}
+assert.ok(lintReportText({text:'El mandato de Sheinbaum termina en 2024.',inputs:termEvidence}).flags.includes(termFlag));
+assert.ok(!lintReportText({text:'52.9% of Pemex’s debt matures after the Sheinbaum administration concludes.',inputs:termEvidence}).flags.some(f=>f.startsWith('unsupported political term end year')));
+assert.ok(!lintReportText({text:'The administration ends in 2030.',inputs:['La administración concluye en 2030.']}).flags.some(f=>f.startsWith('unsupported political term end year')));
+assert.ok(!lintReportText({text:'The loan term ends in 2027.',inputs:['The loan matures in 2027.']}).flags.some(f=>f.startsWith('unsupported political term end year')));
