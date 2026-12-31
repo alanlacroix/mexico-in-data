@@ -6302,7 +6302,7 @@
       "startedAt": "2026-12-31T12:13:05.436Z",
       "completedAt": "",
       "calls": 3,
-      "costUSD": 0.076425,
+      "costUSD": 0.044353,
       "artifactHash": "",
       "reason": "",
       "diagnostics": [],
@@ -6364,8 +6364,16 @@
             "period": "2026-12",
             "model": "claude-haiku-4-5",
             "reservedUSD": 0.04113,
-            "accountedUSD": 0.04113,
-            "state": "reserved"
+            "accountedUSD": 0.009058,
+            "state": "settled",
+            "usage": {
+              "input_tokens": 8268,
+              "output_tokens": 158,
+              "cache_creation_input_tokens": 0,
+              "cache_read_input_tokens": 0
+            },
+            "responseModel": "claude-haiku-4-5-20251001",
+            "stopReason": "end_turn"
           }
         ]
       }
