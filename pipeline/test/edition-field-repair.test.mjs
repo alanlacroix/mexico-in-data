@@ -254,3 +254,6 @@ const cooperativePatch={headline:{en:'Mexico updates accounting authorization ru
 const revisedCooperative=mergeFieldRepairs(cooperativePlan,{repairs:{s0:cooperativePatch}}).stories.s0;
 assert.ok(deterministicDraftCheck({evidence:cooperativeEvidence},crossNotice).some(f=>f.includes('unsupported number: 2028')));
 assert.deepEqual(deterministicDraftCheck({evidence:cooperativeEvidence},revisedCooperative).filter(f=>f.startsWith('headline:')||f.startsWith('watch:')),[]);
+
+// A year token elsewhere in the body does not establish the presidential term date.
+assert.match(repairStrategies('view',['unsupported political term end year: 2024']).join(' '),/relative timing after the named administration concludes.*omit any explicit year.*Do not replace the rejected year with a guessed one/);
