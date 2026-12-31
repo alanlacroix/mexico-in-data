@@ -98,6 +98,18 @@ export function ambiguousOilRateFlags(text = '', inputs = []) {
   return unsupported.length ? ['ambiguous oil rate magnitude: single-M daily barrels does not establish millions'] : [];
 }
 
+// A year elsewhere in an article is not evidence for the end of a
+// political term. Require the year in the term-ending clause itself.
+// The independent evidence audit remains responsible for the actor and facts.
+export function termEndYearFlags(text = '', inputs = []) {
+  const normalize = value => String(value || '').normalize('NFD').replace(/\p{M}/gu, '');
+  const years = value => [...normalize(value).matchAll(/\b(?:(?:[a-z]+['’]s|presidential|political|elected)\s+term|administration|mandato|sexenio|administracion|gobierno)\b[^.;!?]{0,70}\b(?:ends?|ended|concludes?|concluded|termina(?:ra|te|do)?|termine|conclu(?:ye|ya|ira|yo)|finaliza(?:ra|do)?|finalice)\s+(?:in|en|el ano)\s+(20\d{2})\b/gi), ...normalize(value).matchAll(/\b(?:termine|concluya|finalice)\s+(?:(?:el|la)\s+)?(?:mandato|sexenio|administracion|gobierno)\b[^.;!?]{0,45}\ben\s+(20\d{2})\b/gi)].map(m => m[1]);
+  const claimed = years(text);
+  if (!claimed.length) return [];
+  const supported = new Set((Array.isArray(inputs) ? inputs : [inputs]).flatMap(years));
+  return [...new Set(claimed.filter(y => !supported.has(y)))].map(y => 'unsupported political term end year: '+y);
+}
+
 const CONTEXT_STOP = new Set(['a', 'an', 'and', 'at', 'by', 'for', 'from', 'in', 'is', 'its', 'of', 'on', 'since', 'the', 'to']);
 const contextTokens = (value) => String(value || '').toLowerCase()
   .replace(/annual price growth/g, 'inflation')
@@ -295,6 +307,7 @@ export function lintReportText({ text = '', inputs = [], maxWords = 45, maxSente
     const unsupported = unsupportedNumericTokens(clean, inputs);
     if (unsupported.length) flags.push(`unsupported number${unsupported.length === 1 ? '' : 's'}: ${unsupported.join(', ')}`);
     flags.push(...ambiguousOilRateFlags(clean, inputs));
+    flags.push(...termEndYearFlags(clean, inputs));
   }
   return { ok: flags.length === 0, flags };
 }
