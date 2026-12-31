@@ -6298,14 +6298,64 @@
       "editorialDate": "2026-12-31",
       "slot": "morning",
       "candidateSignature": "4e25035901281b1dd0351a26da31724946374ad8b8ec7b82edd0b992663efd06",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2026-12-31T12:13:05.436Z",
-      "completedAt": "",
+      "completedAt": "2026-12-31T12:14:09.711Z",
       "calls": 3,
       "costUSD": 0.044353,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "only 2 stories passed every editorial gate; need at least 3 without padding",
+      "diagnostics": [
+        {
+          "stage": "independent-audit",
+          "storyId": "n-076acf0afaa4",
+          "reasons": [
+            "The 'view' field states Sheinbaum's term ends in 2024, but the evidence and other fields indicate her term runs through 2030. The article states '52.9% of Pemex's financial debt...will have to be paid after the Sheinbaum Pardo government concludes,' and the Spanish correctly identifies this as after her administration ends, not in 2024. This is a factual error about the presidential term end date that appears only in the English 'view' field."
+          ],
+          "fields": {
+            "headline": {
+              "en": "Pemex debt falls 8.92 percent in 2026 but stays dependent on state transfers",
+              "es": "Deuda de Pemex cae 8.92 por ciento en 2026 pero sigue dependiendo de transferencias estatales",
+              "refs": [
+                "article"
+              ],
+              "reasons": []
+            },
+            "dek": {
+              "en": "Pemex's financial debt fell to 77,600 million dollars at September 2026 from 85,200 million at year-end 2025, a reduction of 8.92 percent that analysts attribute to Finance Ministry transfers rather than operational improvement.",
+              "es": "La deuda financiera de Pemex cayó a 77,600 millones de dólares a septiembre de 2026 desde 85,200 millones al cierre de 2025, una reducción de 8.92 por ciento que analistas atribuyen a transferencias de Hacienda más que a mejora operativa.",
+              "refs": [
+                "article"
+              ],
+              "reasons": []
+            },
+            "background": {
+              "en": "Pemex's improvement stemmed from Finance Ministry transfers rather than operational gains, according to analysts cited by El CEO.",
+              "es": "La mejora de Pemex provino de transferencias de Hacienda más que de ganancias operativas, según analistas citados por El CEO.",
+              "refs": [
+                "article"
+              ],
+              "reasons": []
+            },
+            "view": {
+              "en": "The Mexican Institute for Competitiveness noted that 52.9 percent of Pemex's financial debt, roughly 731,500 million pesos, matures after Sheinbaum's term ends in 2024, shifting repayment burden to the next administration.",
+              "es": "El Instituto Mexicano para la Competitividad notó que 52.9 por ciento de la deuda financiera de Pemex, aproximadamente 731,500 millones de pesos, vence después de que termine el mandato de Sheinbaum en 2024, desplazando la carga de reembolso a la siguiente administración.",
+              "refs": [
+                "article"
+              ],
+              "reasons": []
+            },
+            "watch": {
+              "en": "Whether Pemex's financial debt measured in the fourth quarter 2026 or first quarter 2027 filing shows whether government transfers continue as stated in the 2027 budget allocating 81,100 million pesos for debt amortization.",
+              "es": "Si la deuda financiera de Pemex medida en la declaración del cuarto trimestre 2026 o primer trimestre 2027 muestra si las transferencias gubernamentales continúan según se establece en el presupuesto 2027 que asigna 81,100 millones de pesos para amortización de deuda.",
+              "refs": [
+                "article"
+              ],
+              "reasons": []
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2026-12-31T12:13:05.436Z",
         "aliveSources": 68,
