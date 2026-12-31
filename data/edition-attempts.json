@@ -2,231 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-15",
-      "slot": "morning",
-      "candidateSignature": "d9326954ab3002186012fa565293eb50690f1f0ab91ffadbffd541f1b8f3b09f",
-      "state": "failed",
-      "startedAt": "2026-11-15T12:23:38.660Z",
-      "completedAt": "2026-11-15T12:25:19.677Z",
-      "calls": 4,
-      "costUSD": 0.094143,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "inegi-cpi-2026-11-09",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "The budget passed 352-130 on November 11, allocating 1.3 percent real growth and directing 2.6 percent of GDP to federal priority programs including education, health and housing.",
-              "es": "El presupuesto pasó 352-130 el 11 de noviembre, asignando crecimiento real de 1.3 por ciento y dirigiendo 2.6 por ciento del PIB a programas prioritarios federales incluyendo educación, salud y vivienda.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "unsupported numbers: 352, 130, 1.3, 2.6",
-                "Spanish unsupported numbers: 352, 130, 1.3, 2.6"
-              ]
-            },
-            "background": {
-              "en": "",
-              "es": "",
-              "refs": [
-                "article",
-                "article"
-              ],
-              "reasons": [
-                "empty report text",
-                "Spanish translation is empty"
-              ]
-            }
-          }
-        },
-        {
-          "stage": "deterministic",
-          "storyId": "n-f813cbad4fc6",
-          "reasons": [],
-          "fields": {
-            "watch": {
-              "en": "",
-              "es": "",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "empty report text",
-                "watch item has no observable next test",
-                "Spanish translation is empty"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-11-15T12:23:38.660Z",
-        "aliveSources": 68,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-15T12:21:50.903Z",
-          "completedAt": "2026-11-15T12:23:20.754Z",
-          "calls": 2,
-          "costUSD": 0.046419,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "federal-spending-budget-2027-2026-11-15",
-              "reasons": [],
-              "fields": {
-                "background": {
-                  "en": "Congress approved the spending decree and sent it to the executive for signature. Public debt has risen from 52.0 percent of GDP in 2024 to 53.2 percent in 2025 and is projected near 54.7 percent in 2026, limiting fiscal room as pensions and interest payments displace spending on electricity, water, security and health.",
-                  "es": "El Congreso aprobó el decreto de gasto y lo envió al Ejecutivo para firma. La deuda pública ha subido de 52.0 por ciento del PIB en 2024 a 53.2 por ciento en 2025 y se proyecta cerca de 54.7 por ciento en 2026, limitando espacio fiscal mientras pensiones y pagos de intereses desplazan gasto en electricidad, agua, seguridad y salud.",
-                  "refs": [
-                    "article",
-                    "history:federal-revenue-law-2027-2026-10-31",
-                    "standing:std-fiscal-path"
-                  ],
-                  "reasons": [
-                    "vague newsroom phrase: \"fiscal room\""
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-f813cbad4fc6",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "Priority federal programs will receive 1 billones 25 mil 400 million pesos, equal to 2.6 percent of GDP, and public investment of 1 billones 133 mil 613.2 million pesos focuses on education, health and housing in historically excluded regions.",
-                  "es": "Programas prioritarios federales recibirán 1 billones 25 mil 400 millones de pesos, equivalentes a 2.6 por ciento del PIB, e inversión pública de 1 billones 133 mil 613.2 millones de pesos se enfoca en educación, salud y vivienda en regiones históricamente excluidas.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported numbers: 1, 25, 400, 2.6, 133, 613.2",
-                    "Spanish unsupported numbers: 1, 25, 400, 2.6, 133, 613.2"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "43713564814",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "4c75c32b-d024-4fef-91e9-37ac319df5b7",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.060743,
-            "accountedUSD": 0.027394,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 13384,
-              "output_tokens": 2802,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "4b0aa7fe-464b-47f4-83cc-ad1c84a3c762",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.053941,
-            "accountedUSD": 0.019025,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 15375,
-              "output_tokens": 730,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "54ef2de6-d2d3-4caf-a325-cc32078f63cd",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.060823,
-            "accountedUSD": 0.029521,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 13406,
-              "output_tokens": 3223,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "4455c7b4-4208-4ee7-9073-14c7ca36f33f",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.053638,
-            "accountedUSD": 0.018203,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 15433,
-              "output_tokens": 554,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-11-15",
-      "slot": "noon",
-      "candidateSignature": "d9326954ab3002186012fa565293eb50690f1f0ab91ffadbffd541f1b8f3b09f",
-      "state": "failed",
-      "startedAt": "2026-11-15T12:42:38.452Z",
-      "completedAt": "2026-11-15T12:43:34.656Z",
-      "calls": 0,
-      "costUSD": 0,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.0941 + 0.0611 > 0.2000)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-15T12:42:38.452Z",
-        "aliveSources": 67,
-        "totalSources": 72,
-        "wireCount": 60,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "m4ec-mx",
-          "nexos"
-        ]
-      },
-      "recoveries": []
-    },
-    {
       "editorialDate": "2026-11-16",
       "slot": "morning",
       "candidateSignature": "945d74ebe30230e90286d531eff8e529db5630d673712e25d886730c92740c14",
@@ -6515,6 +6290,50 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2026-12-31",
+      "slot": "morning",
+      "candidateSignature": "4e25035901281b1dd0351a26da31724946374ad8b8ec7b82edd0b992663efd06",
+      "state": "started",
+      "startedAt": "2026-12-31T12:13:05.436Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.053467,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2026-12-31T12:13:05.436Z",
+        "aliveSources": 68,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "contxto",
+          "guardian-mx",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "52962455998",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "c6ef45c0-1561-4adf-84d0-37ed5df69fd4",
+            "period": "2026-12",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.053467,
+            "accountedUSD": 0.053467,
+            "state": "reserved"
           }
         ]
       }
