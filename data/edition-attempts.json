@@ -2,183 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-16",
-      "slot": "morning",
-      "candidateSignature": "945d74ebe30230e90286d531eff8e529db5630d673712e25d886730c92740c14",
-      "state": "failed",
-      "startedAt": "2026-11-16T13:03:19.284Z",
-      "completedAt": "2026-11-16T13:04:31.797Z",
-      "calls": 5,
-      "costUSD": 0.085126,
-      "artifactHash": "",
-      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-      "diagnostics": [
-        {
-          "stage": "deterministic",
-          "storyId": "federal-spending-budget-2027-2026-11-15",
-          "reasons": [],
-          "fields": {
-            "dek": {
-              "en": "The budget passed with 352 votes in favor and 130 against on November 11, four days before the constitutional deadline. Total spending includes 1 billón 25 mil 400 millones pesos for priority programs and 1 billón 133 mil 613.2 millones for public investment in education, health and housing.",
-              "es": "El presupuesto fue aprobado con 352 votos a favor y 130 en contra el 11 de noviembre, cuatro días antes del plazo constitucional. El gasto total incluye 1 billón 25 mil 400 millones de pesos para programas prioritarios e 1 billón 133 mil 613.2 millones para inversión pública en educación, salud y vivienda.",
-              "refs": [
-                "article"
-              ],
-              "reasons": [
-                "48 words (cap 45)",
-                "unsupported number: 1",
-                "completed action was introduced in Spanish",
-                "Spanish unsupported number: 1"
-              ]
-            }
-          }
-        }
-      ],
-      "collection": {
-        "collectedAt": "2026-11-16T13:03:19.284Z",
-        "aliveSources": 66,
-        "totalSources": 72,
-        "wireCount": 57,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "elfin-empresas",
-          "elfin-mercados",
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "mexiconow"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-16T13:01:35.766Z",
-          "completedAt": "2026-11-16T13:02:58.139Z",
-          "calls": 3,
-          "costUSD": 0.047474,
-          "reason": "invalid edition: stories[0] key-development must be from the previous day; weekStories[2].date falls outside the edition week",
-          "diagnostics": []
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "43871918127",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "935f5ae7-d969-4aa2-924b-f0f23fac785a",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.058817,
-            "accountedUSD": 0.024549,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10679,
-              "output_tokens": 2774,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "59d2d5fd-31bd-4da3-ade3-2085c4879544",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.040972,
-            "accountedUSD": 0.012399,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9724,
-              "output_tokens": 535,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "b467ed16-f92b-4c7e-9c13-f5d44e49a925",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.051006,
-            "accountedUSD": 0.010526,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 10296,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "ee6ce163-1ce7-4ef3-9ec0-536424e5681f",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.054135,
-            "accountedUSD": 0.021778,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 9453,
-              "output_tokens": 2465,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "b246d39e-c33e-4ffb-bfa2-633578df59ab",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.049803,
-            "accountedUSD": 0.015874,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 11228,
-              "output_tokens": 929,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
-      "editorialDate": "2026-11-16",
-      "slot": "noon",
-      "candidateSignature": "5523fc34067afdbdfb05a12ccaed1bc96864662bde6d9b017c9f7e8fdabb0b92",
-      "state": "failed",
-      "startedAt": "2026-11-16T13:11:24.069Z",
-      "completedAt": "2026-11-16T13:11:36.713Z",
-      "calls": 0,
-      "costUSD": 0,
-      "artifactHash": "",
-      "reason": "daily model budget would be exceeded (0.0851 + 0.0583 > 0.2000)",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-16T13:11:24.069Z",
-        "aliveSources": 66,
-        "totalSources": 72,
-        "wireCount": 57,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "elfin-empresas",
-          "elfin-mercados",
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "mexiconow"
-        ]
-      },
-      "recoveries": []
-    },
-    {
       "editorialDate": "2026-11-17",
       "slot": "morning",
       "candidateSignature": "d2318d5ed3a49eac9e4b58a16f304c93c9899cc8eebcc109f29a9c9b6c6d10c8",
@@ -6424,6 +6247,52 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2027-01-01",
+      "slot": "morning",
+      "candidateSignature": "5160d74fc12a1b07eec9a4dc08a282afb2658790fd1ef7a0c37a2065fe4c4808",
+      "state": "started",
+      "startedAt": "2027-01-01T12:12:18.901Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.067605,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2027-01-01T12:12:18.901Z",
+        "aliveSources": 66,
+        "totalSources": 73,
+        "wireCount": 60,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "contxto",
+          "guardian-mx",
+          "mexico-business-news",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx",
+          "mexiconow"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "53136690058",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "0cc80fd4-2531-4f57-8f75-69837be47955",
+            "period": "2027-01",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.067605,
+            "accountedUSD": 0.067605,
+            "state": "reserved"
           }
         ]
       }
