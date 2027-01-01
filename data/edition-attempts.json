@@ -6255,14 +6255,57 @@
       "editorialDate": "2027-01-01",
       "slot": "morning",
       "candidateSignature": "5160d74fc12a1b07eec9a4dc08a282afb2658790fd1ef7a0c37a2065fe4c4808",
-      "state": "started",
+      "state": "failed",
       "startedAt": "2027-01-01T12:12:18.901Z",
-      "completedAt": "",
+      "completedAt": "2027-01-01T12:13:19.720Z",
       "calls": 2,
       "costUSD": 0.040674,
       "artifactHash": "",
-      "reason": "",
-      "diagnostics": [],
+      "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
+      "diagnostics": [
+        {
+          "stage": "deterministic",
+          "storyId": "n-c6a9fd3720de",
+          "reasons": [],
+          "fields": {
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        },
+        {
+          "stage": "deterministic",
+          "storyId": "n-fb30c1e6ae9b",
+          "reasons": [],
+          "fields": {
+            "headline": {
+              "en": "Unlicensed psychiatrist in Mexico State treated hundreds with forged credentials and controlled drugs",
+              "es": "Psiquiatra sin licencia en Estado de México atendió a cientos con credenciales falsificadas y medicamentos controlados",
+              "refs": [
+                "article"
+              ],
+              "reasons": [
+                "negation was introduced in Spanish"
+              ]
+            },
+            "watch": {
+              "en": "",
+              "es": "",
+              "refs": [],
+              "reasons": [
+                "invalid evidence references",
+                "invalid repair evidence references"
+              ]
+            }
+          }
+        }
+      ],
       "collection": {
         "collectedAt": "2027-01-01T12:12:18.901Z",
         "aliveSources": 66,
