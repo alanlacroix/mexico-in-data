@@ -257,3 +257,7 @@ assert.deepEqual(deterministicDraftCheck({evidence:cooperativeEvidence},revisedC
 
 // A year token elsewhere in the body does not establish the presidential term date.
 assert.match(repairStrategies('view',['unsupported political term end year: 2024']).join(' '),/relative timing after the named administration concludes.*omit any explicit year.*Do not replace the rejected year with a guessed one/);
+
+// January 1: unlicensed/sin licencia lexical negation and empty watch refs.
+assert.match(repairStrategies('headline',['negation was introduced in Spanish']).join(' '),/professional without a license \/ profesional sin licencia.*exact occupation, jurisdiction and attribution.*do not imply a conviction/);
+assert.match(repairStrategies('watch',['invalid evidence references','invalid repair evidence references']).join(' '),/next named procedural action.*only if the article identifies.*one exact evidence ID.*keep the unit rejected/);
