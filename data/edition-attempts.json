@@ -2,193 +2,6 @@
   "schemaVersion": 1,
   "attempts": [
     {
-      "editorialDate": "2026-11-17",
-      "slot": "morning",
-      "candidateSignature": "d2318d5ed3a49eac9e4b58a16f304c93c9899cc8eebcc109f29a9c9b6c6d10c8",
-      "state": "review-required",
-      "startedAt": "2026-11-17T12:18:29.799Z",
-      "completedAt": "2026-11-17T12:19:29.487Z",
-      "calls": 5,
-      "costUSD": 0.104555,
-      "artifactHash": "3f4c369394ab24604a25b80d0b8e92a448a69289ca37347ebf32f760f9a72bfa",
-      "reason": "",
-      "diagnostics": [],
-      "collection": {
-        "collectedAt": "2026-11-17T12:18:29.799Z",
-        "aliveSources": 65,
-        "totalSources": 72,
-        "wireCount": 47,
-        "minimumAlive": 36,
-        "ok": true,
-        "failedSourceIds": [
-          "ciep",
-          "ascoa",
-          "datoz",
-          "insightcrime-mx",
-          "m4ec-mx",
-          "justice-in-mexico",
-          "iad-dialogue"
-        ]
-      },
-      "recoveries": [
-        {
-          "startedAt": "2026-11-17T12:17:06.751Z",
-          "completedAt": "2026-11-17T12:18:01.767Z",
-          "calls": 2,
-          "costUSD": 0.072486,
-          "reason": "drafts cannot meet the 3–5 story, exact-day and scheduled-outcome requirements; refusing an unusable paid audit",
-          "diagnostics": [
-            {
-              "stage": "deterministic",
-              "storyId": "n-c609e834ee5d",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "Mexico's environment ministry published a study backing a proposed protected area covering 197,337-18-88.73 hectares at Laguna de Cuyutlán in Armería and Manzanillo, Colima. The public can submit comments for 30 days starting the day after the November 17, 2026 publication.",
-                  "es": "La Semarnat publicó un estudio que respalda un área natural protegida propuesta de 197,337-18-88.73 hectáreas en la Laguna de Cuyutlán, en Armería y Manzanillo, Colima. El público puede presentar comentarios durante 30 días naturales a partir del día siguiente a la publicación del 17 de noviembre de 2026.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported numbers: 30, 17",
-                    "Spanish unsupported numbers: 30, 17"
-                  ]
-                },
-                "background": {
-                  "en": "The proposal would create a flora and fauna protection area under Mexico's general ecological balance law. The national protected areas commission (Conanp) prepared the study required to justify the decree, which remains pending approval.",
-                  "es": "La propuesta crearía un área de protección de flora y fauna bajo la Ley General del Equilibrio Ecológico. La Conanp elaboró el estudio requerido para justificar el decreto, que sigue pendiente de aprobación.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "proposal or draft described as a completed action"
-                  ]
-                },
-                "watch": {
-                  "en": "",
-                  "es": "",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "empty report text",
-                    "watch item has no observable next test",
-                    "Spanish translation is empty"
-                  ]
-                }
-              }
-            },
-            {
-              "stage": "deterministic",
-              "storyId": "n-8ac5f05045f7",
-              "reasons": [],
-              "fields": {
-                "dek": {
-                  "en": "Mexico ranked fourth in APEC in 2025 with high and medium-tech manufactured goods representing 70.6% of its product exports, surpassed only by Taiwan, Hong Kong and South Korea among the region's 21 member economies.",
-                  "es": "México ocupó el cuarto lugar de la APEC en 2025 con bienes manufacturados de tecnología media y alta representando 70.6% de sus exportaciones de productos, superado solo por Taiwán, Hong Kong y Corea del Sur entre las 21 economías miembros de la región.",
-                  "refs": [
-                    "article"
-                  ],
-                  "reasons": [
-                    "unsupported number: 21",
-                    "Spanish unsupported number: 21",
-                    "repeats the headline without adding context"
-                  ]
-                }
-              }
-            }
-          ]
-        }
-      ],
-      "modelAccounting": {
-        "version": 1,
-        "runId": "44081779143",
-        "runAttempt": "1",
-        "receipts": [
-          {
-            "id": "d7ad3289-6da4-48b5-a96e-f8da5559bd99",
-            "period": "2026-11",
-            "model": "claude-sonnet-5",
-            "reservedUSD": 0.129309,
-            "accountedUSD": 0.061464,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 8423,
-              "output_tokens": 2413,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-sonnet-5",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "b98e514a-07be-4407-852a-dd3a32d30f37",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.035009,
-            "accountedUSD": 0.011022,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 7477,
-              "output_tokens": 709,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "6f2fa8df-ca71-40c2-838d-cd33d48192cb",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.04317,
-            "accountedUSD": 0.018767,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 6392,
-              "output_tokens": 2475,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "a289b747-6aae-4560-862e-841a5538f524",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.023136,
-            "accountedUSD": 0.007163,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 4793,
-              "output_tokens": 474,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          },
-          {
-            "id": "ba18b081-8bb5-4235-85fe-863139bd98f8",
-            "period": "2026-11",
-            "model": "claude-haiku-4-5",
-            "reservedUSD": 0.034257,
-            "accountedUSD": 0.006139,
-            "state": "settled",
-            "usage": {
-              "input_tokens": 5909,
-              "output_tokens": 46,
-              "cache_creation_input_tokens": 0,
-              "cache_read_input_tokens": 0
-            },
-            "responseModel": "claude-haiku-4-5-20251001",
-            "stopReason": "end_turn"
-          }
-        ]
-      }
-    },
-    {
       "editorialDate": "2026-11-18",
       "slot": "morning",
       "candidateSignature": "82c1a95be879df25b391fa017ff576a39d8574f2fc1e59d35dbdab4b3e49076d",
@@ -6360,6 +6173,53 @@
             },
             "responseModel": "claude-haiku-4-5-20251001",
             "stopReason": "end_turn"
+          }
+        ]
+      }
+    },
+    {
+      "editorialDate": "2027-01-02",
+      "slot": "morning",
+      "candidateSignature": "825052e2b5fb46e19b9c842f4448335edc483bb5696aa4be796c5fd09841b7b7",
+      "state": "started",
+      "startedAt": "2027-01-02T12:10:40.791Z",
+      "completedAt": "",
+      "calls": 1,
+      "costUSD": 0.078073,
+      "artifactHash": "",
+      "reason": "",
+      "diagnostics": [],
+      "collection": {
+        "collectedAt": "2027-01-02T12:10:40.791Z",
+        "aliveSources": 65,
+        "totalSources": 73,
+        "wireCount": 58,
+        "minimumAlive": 37,
+        "ok": true,
+        "failedSourceIds": [
+          "elfin-empresas",
+          "ceey",
+          "contxto",
+          "guardian-mx",
+          "mexico-business-news",
+          "ascoa",
+          "datoz",
+          "insightcrime-mx"
+        ]
+      },
+      "recoveries": [],
+      "modelAccounting": {
+        "version": 1,
+        "runId": "53295427860",
+        "runAttempt": "1",
+        "receipts": [
+          {
+            "id": "69883778-bef8-4939-b990-59e1bbb7ad63",
+            "period": "2027-01",
+            "model": "claude-haiku-4-5",
+            "reservedUSD": 0.078073,
+            "accountedUSD": 0.078073,
+            "state": "reserved"
           }
         ]
       }
