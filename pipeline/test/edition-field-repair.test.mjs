@@ -261,3 +261,29 @@ assert.match(repairStrategies('view',['unsupported political term end year: 2024
 // January 1: unlicensed/sin licencia lexical negation and empty watch refs.
 assert.match(repairStrategies('headline',['negation was introduced in Spanish']).join(' '),/professional without a license \/ profesional sin licencia.*exact occupation, jurisdiction and attribution.*do not imply a conviction/);
 assert.match(repairStrategies('watch',['invalid evidence references','invalid repair evidence references']).join(' '),/next named procedural action.*only if the article identifies.*one exact evidence ID.*keep the unit rejected/);
+
+// January 2: the rejected repair repeated the lead wage figures and used only
+// article despite independent context, and recast an hourly-cost scenario.
+const jan2Background = repairStrategies('background',['proposal or draft described as a completed action','needs an independent source when one is available']).join(' ');
+assert.match(jan2Background,/one explicitly attributed fact.*backgroundContextIds.*not the minimum-wage amount.*exact record.*preserve the possibility and attribution/);
+assert.match(repairStrategies('view',['proposal or draft described as a completed action']).join(' '),/do not repeat a workweek reduction.*conditional hourly-cost estimate.*combined base and variable earnings.*explicitly described by the cited source/);
+assert.ok(!repairStrategies('headline',['proposal or draft described as a completed action']).join(' ').includes('payroll comparison'));
+assert.ok(!repairStrategies('background',['unsupported number: 348.12']).join(' ').includes('timekeeping could'));
+const payEvidence=[
+  {id:'article',kind:'article-body',source:'Mexico Business News',url:'https://mexicobusiness.news/talent/news/mexicos-2027-minimum-wage-rules-piece-rate-commission-pay',text:'Mexico’s 2027 minimum wage of MX348.12 per day, or MX462.91 in the Northern Border Free Zone, also sets the floor for piece-rate and commission pay under the Federal Labor Law. Employers should compare the minimum with total earnings, adding base salary and variable payments together. A base salary below the minimum is therefore not decisive on its own, but a shortfall in the combined amount is. Mexico’s ordinary weekly limit moves from 48 to 46 hours in 2027. At a constant hourly pace, two fewer hours reduce weekly output by about 4.2%. If the unit rate does not change, weekly earnings decline by the same proportion. Keeping weekly earnings level would require a rate increase of about 4.3%. The CONASAMI resolution does not address the 46-hour week.'},
+  {id:'history:payroll',kind:'prior-article-body',source:'El CEO',url:'https://elceo.com/negocios/registro-jornada-laboral-aumentara-presion-fiscal-sat/',text:'De acuerdo con el especialista, a partir de ahora, la autoridad tributaria podrá revisar cuántas horas extra trabaja realmente un empleado y, con ello, determinar si la compañía paga los impuestos correspondientes. Las empresas estarán más expuestas a las revisiones del Servicio de Administración Tributaria (SAT).'}
+];
+const payrollRejected=structuredClone(original);
+payrollRejected.background='Starting January 1, 2027, Mexico’s daily minimum wage becomes MX348.12 nationally and MX462.91 at the Northern Border Free Zone. The Federal Labor Law requires that piece-rate and commission wages meet this statutory floor.';
+payrollRejected.es.background='A partir del 1 de enero de 2027, el salario mínimo diario de México es MX348.12 a nivel nacional y MX462.91 en la Zona Libre de la Frontera Norte. La Ley Federal del Trabajo requiere que los salarios por destajo y comisión cumplan con este piso estatutario.';
+payrollRejected.backgroundRefs=['article'];
+payrollRejected.view='The wage adjustment coincides with a shorter workweek that falls from 48 to 46 hours in 2027. For time-based pay, this raises hourly costs for minimum-wage workers on full schedules by about 15.3% according to analysis cited in the resolution.';
+payrollRejected.es.view='El ajuste salarial coincide con una jornada laboral que se reduce de 48 a 46 horas en 2027. Para el pago basado en tiempo, esto aumenta los costos por hora para los trabajadores con salario mínimo en jornadas completas aproximadamente 15.3% según el análisis citado en la resolución.';
+payrollRejected.viewRefs=['article'];
+const rejectedFlags=deterministicDraftCheck({evidence:payEvidence},payrollRejected);
+assert.ok(rejectedFlags.some(f=>f.startsWith('background:')&&f.includes('proposal or draft')));
+assert.ok(rejectedFlags.some(f=>f.startsWith('view:')&&f.includes('proposal or draft')));
+const payrollPlan=createFieldRepairPlan([{index:0,evidence:payEvidence,draft:payrollRejected,rejection:{reasons:[],fields:{background:{reasons:['proposal or draft described as a completed action','needs an independent source when one is available']},view:{reasons:['proposal or draft described as a completed action']}}}}]);
+const payrollPatch={background:{en:'An expert interviewed by El CEO said electronic working-time records could let the tax authority compare actual overtime with the payroll tax reported by employers.',es:'Un especialista entrevistado por El CEO dijo que los registros electrónicos del tiempo de trabajo podrían permitir a la autoridad tributaria comparar las horas extra trabajadas con los impuestos sobre la nómina declarados por los empleadores.',refs:['history:payroll']},view:{en:'For commission pay, the comparison is between total earnings, including base salary and variable payments, and the applicable minimum.',es:'Para el pago por comisiones, la comparación es entre los ingresos totales, incluido el salario base y los pagos variables, y el mínimo aplicable.',refs:['article']}};
+const payrollRepaired=mergeFieldRepairs(payrollPlan,{repairs:{s0:payrollPatch}}).stories.s0;
+assert.deepEqual(deterministicDraftCheck({evidence:payEvidence},payrollRepaired).filter(f=>f.startsWith('background:')||f.startsWith('view:')),[]);
